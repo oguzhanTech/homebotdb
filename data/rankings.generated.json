@@ -5,7 +5,7 @@
     "description": "Buy Now and Pre-order home robots, ranked by readiness and reality. Companions lead. The first cart humanoid is Unitree G1.",
     "summary": "The robots you can order today, ranked by readiness and reality. Companions lead. Unitree G1 is the first humanoid with a cart.",
     "publishedAt": "2026-11-10T18:00:00.000Z",
-    "updatedAt": "2026-11-10T20:00:00.000Z",
+    "updatedAt": "2026-11-22T20:40:00.000Z",
     "list": "buyable",
     "order": 1,
     "compareSlugs": [
@@ -26,15 +26,15 @@
         "a": "Not all of them. Reachy Mini lists at $399+ and EMO at $279. mirumi is $149.99. LOVOT lists at $3,850+."
       }
     ],
-    "content": "LOVOT, Reachy Mini, and EMO lead the robots you can order. Unitree G1 is the first humanoid with a cart, at $13,500. NEO Gamma is a $20,000 pre-order. Optimus Gen 2 is still Coming Soon, so it stays off this list.\n\n## LOVOT, Reachy Mini, and EMO\n\nLOVOT is Buy Now at $3,850+, and the robot page notes a monthly care plan on top of that. Reachy Mini ties it on readiness at $399+ and stays on a desk. EMO is $279 and does not walk the house. mirumi is $149.99. Loona is $409 with no subscription for core play. Robot pets are on /rankings/best-robot-pets.\n\n## Unitree G1 and NEO Gamma\n\nUnitree G1 is $13,500 and often backordered. NEO Gamma is the US pre-order at $20,000, or $499 a month. PM01 is Buy Now at $26,000 and is aimed at developers more than families. Compare the two home humanoids on /compare/neo-gamma-vs-unitree-g1. The full humanoid set, including robots you cannot buy, is on /rankings/best-humanoid-robots.\n\n## Buy Now and Pre-order only\n\nThe table sorts by the two scores added together. Coming Soon, Limited, and Discontinued stay off, so Figure 02 is absent. A high score is not a promise that the robot will do chores. The lowest confirmed prices are on /rankings/cheapest-home-robots. The Robot Matchmaker is at /wizard, and the catalog starts at /robots."
+    "content": "LOVOT, Reachy Mini, and EMO lead the robots you can order. Unitree G1 is the first humanoid with a cart, at $13,500. NEO Gamma is a $20,000 pre-order. Optimus Gen 2 is still Coming Soon, so it stays off this list.\n\n## LOVOT, Reachy Mini, and EMO\n\nLOVOT is Buy Now at $3,850+. The Japan page lists the 3.0 basic color at ¥599,500, tax included, plus a care plan from ¥9,900 a month. Reachy Mini ties it on readiness at $399+ and stays on a desk. EMO is $279 and does not walk the house. mirumi is $149.99. Loona's catalog price is $409. The KEYi Premium page shows $404, with $529 crossed out, and core play has no subscription. Robot pets are on /rankings/best-robot-pets.\n\n## Unitree G1 and NEO Gamma\n\nUnitree G1 is $13,500 and often backordered. NEO Gamma is the US pre-order at $20,000, or $499 a month. PM01 is Buy Now at $26,000 and is aimed at developers more than families. Compare the two home humanoids on /compare/neo-gamma-vs-unitree-g1. The full humanoid set, including robots you cannot buy, is on /rankings/best-humanoid-robots.\n\n## Buy Now and Pre-order only\n\nThe table sorts by the two scores added together. Coming Soon, Limited, and Discontinued stay off, so Figure 02 is absent. A high score is not a promise that the robot will do chores. The lowest confirmed prices are on /rankings/cheapest-home-robots. The Robot Matchmaker is at /wizard, and the catalog starts at /robots."
   },
   {
     "title": "Best humanoid robots in 2026",
     "slug": "best-humanoid-robots",
     "description": "Every humanoid in the HomeBotRadar catalog, ranked by readiness and reality. Unitree G1 leads. Optimus is still not for sale.",
-    "summary": "All 17 humanoids we track. Unitree G1 leads and is Buy Now. Optimus Gen 2 and Figure 02 stay on the list with their real status.",
+    "summary": "All 18 humanoids we track. Unitree G1 leads and is Buy Now. Mobo is Pre-order with no price. Optimus Gen 2 and Figure 02 stay on the list with their real status.",
     "publishedAt": "2026-11-10T18:05:00.000Z",
-    "updatedAt": "2026-11-10T19:06:00.000Z",
+    "updatedAt": "2026-11-22T20:40:00.000Z",
     "list": "humanoid",
     "order": 2,
     "compareSlugs": [
@@ -55,7 +55,7 @@
         "a": "No. Figure 02 is Discontinued. Most of the fleet is gone. NEO Gamma is the US home humanoid pre-order we list, at $20,000."
       }
     ],
-    "content": "Unitree G1 leads on the two scores added together, and it is Buy Now at $13,500. Reachy 2 is next and is Limited, around $70,000 for labs. NEO Gamma is the home pre-order at $20,000. Optimus Gen 2 is Coming Soon, and Figure 02 is Discontinued. Both stay on the table so the status is visible.\n\n## Unitree G1 and NEO Gamma\n\nUnitree G1 is about 132 cm tall, sold mainly for research and education, and the shop is often backordered. EDU pricing is quote-only. NEO Gamma early access is $20,000, or $499 a month, with a $200 deposit on the order page cited on the robot profile. It is a US pre-order. Compare them on /compare/neo-gamma-vs-unitree-g1.\n\n## Reachy 2 and PM01\n\nReachy 2 is Limited and starts around $70,000 for labs. It ranks above NEO Gamma because reality is part of the total, not a tiebreaker. PM01 is Buy Now at $26,000. Treat it as a developer humanoid, not a family appliance.\n\n## Optimus Gen 2 and Figure 02\n\nOptimus Gen 2 has no list price and no reservation. The $20,000 to $30,000 figure is a target, not a store price. Figure 02 is Discontinued. Figure said on September 30, 2026 that most of that fleet is gone. See the gap against a robot you can buy on /compare/optimus-gen2-vs-unitree-g1.\n\n## Status stays on the row\n\nEvery humanoid is included. The order is readiness plus reality. A Limited or Coming Soon row is context, not an offer. Robots you can order, including non-humanoids, are on /rankings/best-home-robots. Prices are on /rankings/cheapest-home-robots. The humanoid filter is /robots/humanoid. The Robot Matchmaker is at /wizard."
+    "content": "Unitree G1 leads on the two scores added together, and it is Buy Now at $13,500. Reachy 2 is next and is Limited, around $70,000 for labs. NEO Gamma is the home pre-order at $20,000. Optimus Gen 2 is Coming Soon, and Figure 02 is Discontinued. Both stay on the table so the status is visible.\n\n## Unitree G1 and NEO Gamma\n\nUnitree G1 is about 132 cm tall, sold mainly for research and education, and the shop is often backordered. EDU pricing is quote-only. NEO Gamma early access is $20,000, or $499 a month, with a $200 deposit on the order page cited on the robot profile. It is a US pre-order. Compare them on /compare/neo-gamma-vs-unitree-g1.\n\n## Reachy 2 and PM01\n\nReachy 2 is Limited and starts around $70,000 for labs. It ranks above NEO Gamma because reality is part of the total, not a tiebreaker. PM01 is Buy Now at $26,000. Treat it as a developer humanoid, not a family appliance.\n\n## Optimus Gen 2 and Figure 02\n\nOptimus Gen 2 has no list price and no reservation. The $20,000 to $30,000 figure is a target, not a store price. Figure 02 is Discontinued. Figure said on September 30, 2026 that most of that fleet is gone. See the gap against a robot you can buy on /compare/optimus-gen2-vs-unitree-g1.\n\n## Status stays on the row\n\nEvery humanoid is included. That is 18 rows. Mobo is Pre-order and the catalog price is Unknown, below XPENG IRON. The order is readiness plus reality. A Limited or Coming Soon row is context, not an offer. Robots you can order, including non-humanoids, are on /rankings/best-home-robots. Prices are on /rankings/cheapest-home-robots. The humanoid filter is /robots/humanoid. The Robot Matchmaker is at /wizard."
   },
   {
     "title": "Best robot pets you can buy in 2026",
@@ -63,7 +63,7 @@
     "description": "Animal-like home robots ranked by readiness and reality, plus Vector 2.0. LOVOT leads. Loona is the lower-priced pet you can buy.",
     "summary": "LOVOT leads the robot pets you can buy. Loona is $409. aibo is $3,199.99. Vector 2.0 is here because people shop for it as a pet.",
     "publishedAt": "2026-11-10T18:10:00.000Z",
-    "updatedAt": "2026-11-10T19:58:00.000Z",
+    "updatedAt": "2026-11-22T20:40:00.000Z",
     "list": "pets",
     "order": 3,
     "compareSlugs": [
@@ -84,7 +84,7 @@
         "a": "No. Spot is a Limited enterprise quadruped. The last public kit figure was about $74,500, and it is not sold as a living-room pet."
       }
     ],
-    "content": "LOVOT leads the animal-like robots you can buy, at $3,850+. Loona is $409. aibo is $3,199.99. Vector 2.0 is here because people shop for it as a pet, even though it stays on a desk.\n\n## LOVOT and Loona\n\nLOVOT rolls slowly, asks for contact, and returns to a Nest dock. The robot page notes a monthly care plan besides the body price. Loona follows, plays, and docks itself, with no subscription for core play. The catalog price is $409. The KEYi page crosses out $529. A second US shop still lists $639. Compare that pet with the desk robot on /compare/loona-vs-vector-2.\n\n## aibo, MarsCat, and Microduck\n\naibo includes three years of the cloud plan. After that, renewal is about $300 a year, and Sony does not ship to Illinois or Baltimore. MarsCat lists at $1,199 and is marked Buy Now. The two scores put aibo just ahead of it. The robot page says the store has shown the bundles sold out, so recheck the cart. Microduck, the $399 pre-order from the Reachy Mini team, sits just after MarsCat.\n\n## Vector 2.0 and Spot\n\nVector 2.0 is $249.99. Voice, cloud, and ChatGPT need $11.99 a month or $99.99 a year. EMO is the other desk companion people compare it with, on /compare/emo-companion-vs-vector-2. Spot is a Limited enterprise quadruped, not a living-room pet. CORLEO is Coming Soon and has no price.\n\n## Animal-like, plus one desk pet\n\nThe table is every animal-like robot, plus Vector 2.0. The order is the two scores added together. Coming Soon and Limited rows stay, with status on the row. Cheap robots that are not pets are on /rankings/cheapest-home-robots. Every buyable robot is on /rankings/best-home-robots. The animal-like filter is /robots/zoomorphic, and the Robot Matchmaker is at /wizard."
+    "content": "LOVOT leads the animal-like robots you can buy, at $3,850+. Loona is $409. aibo is $3,199.99. Vector 2.0 is here because people shop for it as a pet, even though it stays on a desk.\n\n## LOVOT and Loona\n\nLOVOT rolls slowly, asks for contact, and returns to a Nest dock. The catalog price is $3,850+. The Japan page lists LOVOT 3.0 in the basic color at ¥599,500, tax included, and a care plan from ¥9,900 a month. Loona follows, plays, and docks itself, with no subscription for core play. The catalog price is $409. The KEYi Premium page shows $404, with $529 crossed out. Compare that pet with the desk robot on /compare/loona-vs-vector-2.\n\n## aibo, Microduck, and MarsCat\n\naibo includes three years of the cloud plan. After that, renewal is about $300 a year, and Sony does not ship to Illinois or Baltimore. Microduck, the $399 pre-order, is the next animal-like row. MarsCat is Discontinued at $1,199. The shop still shows that list price and no longer takes an order, so it sits near the bottom of this table.\n\n## Vector 2.0 and Spot\n\nVector 2.0 is $249.99. Voice, cloud, and ChatGPT need $11.99 a month or $99.99 a year. EMO is the other desk companion people compare it with, on /compare/emo-companion-vs-vector-2. Spot is a Limited enterprise quadruped, not a living-room pet. CORLEO is Coming Soon and has no price.\n\n## Animal-like, plus one desk pet\n\nThe table is every animal-like robot, plus Vector 2.0. The order is the two scores added together. Coming Soon and Limited rows stay, with status on the row. Cheap robots that are not pets are on /rankings/cheapest-home-robots. Every buyable robot is on /rankings/best-home-robots. The animal-like filter is /robots/zoomorphic, and the Robot Matchmaker is at /wizard."
   },
   {
     "title": "Cheapest home robots you can buy in 2026",
@@ -92,7 +92,7 @@
     "description": "Buy Now and Pre-order home robots with a confirmed price, cheapest first. mirumi leads at $149.99. Unknown prices stay off.",
     "summary": "Confirmed prices only, lowest first. mirumi is $149.99. Vector 2.0 is $249.99 before the voice plan. Humanoids start at $13,500.",
     "publishedAt": "2026-11-10T18:15:00.000Z",
-    "updatedAt": "2026-11-10T19:59:00.000Z",
+    "updatedAt": "2026-11-22T20:40:00.000Z",
     "list": "cheapest",
     "order": 4,
     "compareSlugs": [
@@ -106,14 +106,14 @@
       },
       {
         "q": "Does the cheapest robot need a subscription?",
-        "a": "mirumi's catalog price is the hardware. Vector 2.0's voice plan is $11.99 a month or $99.99 a year. ElliQ's $250 figure is a lease start plus a monthly membership, not a one-time sale."
+        "a": "mirumi's catalog price is the hardware. Vector 2.0's voice plan is $11.99 a month or $99.99 a year. ElliQ's catalog figure is $250. The membership page bills $249 to start, then a monthly plan. That is a lease, not a one-time sale."
       },
       {
         "q": "Where are the cheap humanoids?",
         "a": "They are not at the top. Unitree G1 is $13,500. NEO Gamma is $20,000. Both are on this list because the price is confirmed. Optimus Gen 2 has no store price, so it is excluded."
       }
     ],
-    "content": "mirumi is the lowest confirmed price, at $149.99. Vector 2.0 is $249.99, and the voice features need a paid plan. ElliQ shows $250, and that number is a lease start, not the whole cost. EMO is $279 and is sold as hardware.\n\n## mirumi, Vector 2.0, and ElliQ\n\nmirumi is a small companion, not a humanoid and not a pet that patrols the house. Vector 2.0 is Buy Now on anki.bot. The first 28 days of the voice plan have been included. After that, Hey Vector and ChatGPT need $11.99 a month or $99.99 a year. See it next to EMO on /compare/emo-companion-vs-vector-2. ElliQ's $250 is an initiation fee plus a monthly membership, hardware included while you pay, US only.\n\n## EMO and the $399 group\n\nEMO stays on a desk. Ropet KAMOMO is $349. Three robots tie at $399: Microduck as a pre-order, Misa, and Reachy Mini. Loona is $409 with no subscription for core play. Compare that pet with the desk robot on /compare/loona-vs-vector-2.\n\n## Humanoids further down\n\nUnitree G1 is $13,500. UWORLD U1 is $17,600+. NEO Gamma is $20,000. PM01 is $26,000. They are here because the price is confirmed and the status is Buy Now or Pre-order. Optimus Gen 2 has no store price, so it is absent. Atom's $27,500+ figure is an estimate, so it is absent too.\n\n## Confirmed prices only\n\nUnknown prices and estimates stay off. A plus sign is a starting price, and the sort uses that number. Cheapest is not best. Score order for robots you can order is on /rankings/best-home-robots. Humanoids, including ones with no price, are on /rankings/best-humanoid-robots. Pets are on /rankings/best-robot-pets. The catalog is at /robots, and the Robot Matchmaker is at /wizard."
+    "content": "mirumi is the lowest confirmed price, at $149.99. Vector 2.0 is $249.99, and the voice features need a paid plan. ElliQ shows $250, and that number is a lease start, not the whole cost. EMO is $279 and is sold as hardware.\n\n## mirumi, Vector 2.0, and ElliQ\n\nmirumi is a small companion, not a humanoid and not a pet that patrols the house. Vector 2.0 is Buy Now on anki.bot. The first 28 days of the voice plan have been included. After that, Hey Vector and ChatGPT need $11.99 a month or $99.99 a year. See it next to EMO on /compare/emo-companion-vs-vector-2. ElliQ's catalog price is $250. The membership page bills $249 to start, then a monthly plan, hardware included while you pay, US only.\n\n## EMO and the $399 group\n\nEMO stays on a desk. Ropet KAMOMO is $349. Three robots tie at $399: Microduck as a pre-order, Misa, and Reachy Mini. Loona's catalog price is $409. The KEYi Premium page shows $404, with $529 crossed out, and core play has no subscription. Compare that pet with the desk robot on /compare/loona-vs-vector-2.\n\n## Humanoids further down\n\nUnitree G1 is $13,500. UWORLD U1 is $17,600+. NEO Gamma is $20,000. PM01 is $26,000. They are here because the price is confirmed and the status is Buy Now or Pre-order. Optimus Gen 2 has no store price, so it is absent. Atom's $27,500+ figure is an estimate, so it is absent too.\n\n## Confirmed prices only\n\nUnknown prices and estimates stay off. A plus sign is a starting price, and the sort uses that number. Cheapest is not best. Score order for robots you can order is on /rankings/best-home-robots. Humanoids, including ones with no price, are on /rankings/best-humanoid-robots. Pets are on /rankings/best-robot-pets. The catalog is at /robots, and the Robot Matchmaker is at /wizard."
   },
   {
     "title": "Best elder care robots in 2026",
@@ -208,7 +208,7 @@
     "description": "Buy Now and Pre-order robots that are not humanoids, Stretch 4, or Isaac 1. LOVOT leads. The order is readiness plus reality.",
     "summary": "Robots you can order for a flat. Humanoids, Stretch 4, and Isaac 1 are off. LOVOT leads. Reachy Mini is the desk kit at $399+.",
     "publishedAt": "2026-11-10T19:16:00.000Z",
-    "updatedAt": "2026-11-10T20:01:00.000Z",
+    "updatedAt": "2026-11-22T20:40:00.000Z",
     "list": "apartment",
     "order": 8,
     "compareSlugs": [
@@ -229,6 +229,93 @@
         "a": "No. This list only drops humanoids, Stretch 4, and Isaac 1. Read the robot page for height before you pay. Loona is a wheeled pet at $409. EMO stays on a desk at $279."
       }
     ],
-    "content": "LOVOT leads the robots you can order once humanoids are removed. Reachy Mini ties that score at $399+ and stays on a desk. EMO is $279. This is not a measurement of your hallway.\n\n## LOVOT, Reachy Mini, and EMO\n\nLOVOT is Buy Now at $3,850+, plus a monthly care plan on the robot page. Reachy Mini is the desk kit. EMO does not walk the house. If you want a pet that moves through rooms, Loona is $409 with no subscription for core play. Compare that pet with the desk robot on /compare/loona-vs-vector-2.\n\n## Left off on purpose\n\nHumanoids are off, including Unitree G1 and NEO Gamma. Stretch 4 is off because it is a tall helper at $29,950. Isaac 1 is off because the body rises to about 175 cm while it works, even though the base rolls. The full set you can order, including those three groups, is on /rankings/best-home-robots.\n\n## A filter, not a floor plan\n\nThe cut is Buy Now or Pre-order, then everything except humanoids, Stretch 4, and Isaac 1. The order is the two scores added together. A high score does not promise the robot fits a studio. Pets are on /rankings/best-robot-pets. The catalog starts at /robots, and the Robot Matchmaker is at /wizard."
+    "content": "LOVOT leads the robots you can order once humanoids are removed. Reachy Mini ties that score at $399+ and stays on a desk. EMO is $279. This is not a measurement of your hallway.\n\n## LOVOT, Reachy Mini, and EMO\n\nLOVOT is Buy Now at $3,850+. The Japan page lists the 3.0 basic color at ¥599,500, tax included, plus a care plan from ¥9,900 a month. Reachy Mini is the desk kit. EMO does not walk the house. If you want a pet that moves through rooms, Loona's catalog price is $409. The KEYi Premium page shows $404, with $529 crossed out, and core play has no subscription. Compare that pet with the desk robot on /compare/loona-vs-vector-2.\n\n## Left off on purpose\n\nHumanoids are off, including Unitree G1 and NEO Gamma. Stretch 4 is off because it is a tall helper at $29,950. Isaac 1 is off because the body rises to about 175 cm while it works, even though the base rolls. The full set you can order, including those three groups, is on /rankings/best-home-robots.\n\n## A filter, not a floor plan\n\nThe cut is Buy Now or Pre-order, then everything except humanoids, Stretch 4, and Isaac 1. The order is the two scores added together. A high score does not promise the robot fits a studio. Pets are on /rankings/best-robot-pets. The catalog starts at /robots, and the Robot Matchmaker is at /wizard."
+  },
+  {
+    "title": "Best companion robots for the home in 2026",
+    "slug": "best-companion-robots",
+    "description": "Conversation robots ordered by readiness plus reality. EMO leads and is Buy Now. Loona is the animal-shaped row you can buy today.",
+    "summary": "EMO leads the conversation robots and is Buy Now at $279. Loona is next at $409. Limited and Discontinued rows stay on the list.",
+    "publishedAt": "2026-11-22T20:55:00.000Z",
+    "updatedAt": "2026-11-22T20:55:00.000Z",
+    "list": "companion",
+    "order": 9,
+    "compareSlugs": [
+      "emo-companion-vs-vector-2",
+      "loona-vs-vector-2"
+    ],
+    "faqs": [
+      {
+        "q": "What is the best companion robot in 2026?",
+        "a": "EMO leads the conversation robots on readiness and reality. It is Buy Now at $279, and the Living AI page lists the same $279."
+      },
+      {
+        "q": "Is Loona cheaper than the catalog price?",
+        "a": "The catalog lists Loona at $409. The KEYi Premium page shows $404, with $529 crossed out."
+      },
+      {
+        "q": "Is Ropet KAMOMO on sale?",
+        "a": "The catalog price is $349. The shop lists that $349 as the regular price and $329.99 as the sale price."
+      }
+    ],
+    "content": "EMO leads the robots tagged for conversation. It is Buy Now at $279, and the Living AI page lists the same $279. Loona is next. The catalog price is $409.\n\nThe table is every conversation robot we track. The order is the two scores added together. A Limited or Discontinued row stays as context, not an offer.\n\n## EMO and Loona\n\nEMO stays on a desk. The product page includes a skateboard and a smart light, and says orders ship in about two weeks. Loona is the animal-shaped row you can buy today. The KEYi Premium page shows $404, with $529 crossed out. Compare the desk pet with Vector 2.0 on /compare/emo-companion-vs-vector-2, and Loona with the same desk robot on /compare/loona-vs-vector-2.\n\n## Ropet KAMOMO and Romi\n\nRopet KAMOMO is Buy Now. The catalog price is $349. The shop lists that $349 as the regular price and $329.99 as the sale price. Romi is $658 and needs a paid cloud plan on top of the hardware. Robot pets that are not filed as conversation robots, including LOVOT, are on /rankings/best-robot-pets.\n\n## UWORLD U1, Melody, and MarsCat\n\nUWORLD U1 is Pre-order at $17,600+. Melody and Aria are Limited, and those prices are venue quotes. MarsCat is Discontinued at $1,199. The conversation shelf is /robots/conversation, and the Robot Matchmaker is at /wizard."
+  },
+  {
+    "title": "Best home assistant robots in 2026",
+    "slug": "best-home-assistant-robots",
+    "description": "Home-assistant robots ordered by readiness plus reality. Unitree G1 leads. EBO X is the first row that is not a humanoid.",
+    "summary": "Unitree G1 leads and is Buy Now at $13,500. EBO X is next at $789. NEO Gamma is the home pre-order at $20,000.",
+    "publishedAt": "2026-11-22T20:55:00.000Z",
+    "updatedAt": "2026-11-22T20:55:00.000Z",
+    "list": "assistant",
+    "order": 10,
+    "compareSlugs": [
+      "ebo-x-vs-lg-q9",
+      "neo-gamma-vs-unitree-g1"
+    ],
+    "faqs": [
+      {
+        "q": "What is the best home assistant robot in 2026?",
+        "a": "Unitree G1 leads this list. It is Buy Now at $13,500. The shop is often backordered. EBO X is the next row and is not a humanoid."
+      },
+      {
+        "q": "Can you pre-order NEO Gamma?",
+        "a": "Yes. NEO Gamma is Pre-order. Early access ownership is $20,000, or $499 a month, with a $200 refundable deposit. The order page says US deliveries start in 2026."
+      },
+      {
+        "q": "Does this list include every humanoid?",
+        "a": "No. Only robots tagged home assistant. Reachy 2 is a humanoid and is not on this list. The full humanoid ranking is separate."
+      }
+    ],
+    "content": "Unitree G1 leads the home-assistant robots and is Buy Now at $13,500. EBO X is the first row that is not a humanoid, at $789. NEO Gamma is the home pre-order at $20,000.\n\nEvery robot tagged home assistant is included. The order is readiness plus reality. Coming Soon rows stay on the table and are not a checkout.\n\n## Unitree G1 and EBO X\n\nUnitree G1 is sold mainly for research and education, and the shop is often backordered at the catalog price. EBO X rolls on wheels. The Enabot store lists $789, down from $999, and says the robot is unavailable in the United Kingdom. The rolling camera compare is /compare/ebo-x-vs-lg-q9.\n\n## NEO Gamma and PM01\n\nNEO Gamma early access is $20,000 to own, or $499 a month, with a $200 refundable deposit. The order page says US deliveries start in 2026. PM01 is Buy Now at $26,000. Treat it as a developer humanoid. The home humanoid compare is /compare/neo-gamma-vs-unitree-g1.\n\n## Stretch 4 and the rows without a cart\n\nStretch 4 is Buy Now at $29,950 and is aimed at labs. XPENG IRON and Optimus Gen 2 are Coming Soon and have no public checkout. Humanoids of every task are on /rankings/best-humanoid-robots. The home-assistant shelf is /robots/home-assistant, and the Robot Matchmaker is at /wizard."
+  },
+  {
+    "title": "Best home robots under $1000 in 2026",
+    "slug": "best-home-robots-under-1000",
+    "description": "Buy Now and Pre-order robots with a confirmed price under $1,000, ordered by readiness plus reality. Reachy Mini leads.",
+    "summary": "Reachy Mini leads at $399+. EMO is next at $279. mirumi is the lowest hardware price on the page, at $149.99.",
+    "publishedAt": "2026-11-22T20:55:00.000Z",
+    "updatedAt": "2026-11-22T20:55:00.000Z",
+    "list": "under1000",
+    "order": 11,
+    "compareSlugs": [
+      "emo-companion-vs-vector-2",
+      "microduck-vs-reachy-mini"
+    ],
+    "faqs": [
+      {
+        "q": "What is the best home robot under $1000?",
+        "a": "Reachy Mini leads on readiness and reality. The catalog price is $399+. The Pollen page lists Lite at $399 and the wireless kit at $499."
+      },
+      {
+        "q": "Why is mirumi not first if it costs less?",
+        "a": "This page ranks the two scores added together. mirumi is Buy Now at $149.99 and sits third. The price sort with no cap is the cheapest list."
+      },
+      {
+        "q": "Is ElliQ really $250?",
+        "a": "The catalog figure is $250. The membership page bills $249 to start, then a monthly plan. That is a lease, not a one-time sale of the hardware."
+      }
+    ],
+    "content": "Reachy Mini leads the robots you can order for under $1,000. The catalog price is $399+. EMO is next at $279. mirumi is the lowest hardware price on this page, at $149.99, and it ranks third.\n\nBuy Now and Pre-order only, and only when the confirmed price parses under $1,000. The order is the two scores added together. A lower sticker does not move a robot up.\n\n## Reachy Mini and EMO\n\nThe Pollen page lists Reachy Mini Lite at $399 and the wireless kit at $499. The catalog starts at $399+. EMO is $279 on the Living AI page, the same figure as the catalog. Reachy Mini and Microduck are on /compare/microduck-vs-reachy-mini. EMO and Vector 2.0 are on /compare/emo-companion-vs-vector-2.\n\n## mirumi, Loona, and Ropet KAMOMO\n\nmirumi is Buy Now in the catalog at $149.99. The US store page for that color no longer loads, so the catalog figure stays. Loona is $409 in the catalog. The KEYi Premium page shows $404, with $529 crossed out. Ropet KAMOMO is $349 in the catalog. The shop lists $349 as the regular price and $329.99 as the sale price.\n\n## ElliQ and the price cap\n\nElliQ is on this list at $250. The membership page bills $249 to start, then a monthly plan. Microduck is a $399 pre-order, so it clears the cap. Robots above $1,000, including LOVOT, are on /rankings/best-home-robots. The price sort with no cap is /rankings/cheapest-home-robots. Browse /robots, or start at /wizard."
   }
 ]

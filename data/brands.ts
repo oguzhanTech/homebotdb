@@ -281,4 +281,10 @@ export const brands: Brand[] = [
     logo: "/brands/weave-robotics.png",
     aliases: ["Weave Robotics", "Weave"],
   },
+  {
+    id: "aimoga",
+    name: "AiMOGA",
+    logo: "/brands/aimoga.png",
+    aliases: ["AiMOGA", "AiMOGA Robotics", "Chery AiMOGA"],
+  },
 ];

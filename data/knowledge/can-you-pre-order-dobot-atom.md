@@ -5,6 +5,7 @@ description: "Atom is a Pre-order on the catalog. The tracked price is an estima
 summary: "Yes, as a pre-order. The catalog price is an estimate at $27,500 or more. Unitree G1 is the humanoid with a $13,500 cart."
 shortAnswer: "Atom is Pre-order on HomeBotRadar, with limited availability. The price is an estimate, $27,500 or more, tied to the China pre-sale around ¥199,000. It is Dobot's full-size humanoid, pitched for work demos as well as service floors. It is not the same kind of checkout as Unitree G1 at $13,500."
 category: buying
+visual: cards
 publishedAt: 2026-11-10T20:07:00Z
 updatedAt: 2026-11-10T20:07:00Z
 robotSlugs:

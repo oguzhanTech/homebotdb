@@ -3,6 +3,26 @@ import type { SocialFeedItem } from "@/types/social-feed";
 /** Curated X posts with native video. Use embed-friendly status URLs only. */
 export const socialFeedItems: SocialFeedItem[] = [
   {
+    id: "sf-071",
+    tweetUrl: "https://x.com/adcock_brett/status/2124558274058150257",
+    handle: "adcock_brett",
+    brandLabel: "Brett Adcock",
+    summary:
+      "Figure 03 humanoids stand trackside at Formula 1. The catalog still lists Figure 02, and that row is Discontinued.",
+    publishedAt: "2026-11-22T17:38:59Z",
+    robotSlug: "figure-02",
+    compareSlugs: ["figure-02", "neo-gamma"],
+  },
+  {
+    id: "sf-070",
+    tweetUrl: "https://x.com/LinkerbotHQ/status/2124156890829684849",
+    handle: "LinkerbotHQ",
+    brandLabel: "LinkerBot",
+    summary:
+      "LinkerBot's O30 hand opens a bottle of hand cream and rubs it onto a person's hands. Earlier demos were about picking things up.",
+    publishedAt: "2026-11-21T15:04:02Z",
+  },
+  {
     id: "sf-069",
     tweetUrl: "https://x.com/Optimus_RH/status/2120163569530802510",
     handle: "Optimus_RH",

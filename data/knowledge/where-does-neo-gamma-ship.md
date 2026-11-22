@@ -5,6 +5,7 @@ description: "NEO Gamma is a United States pre-order. The order page still says 
 summary: "The United States only. Delivery is a 2026 window, not a week. The price and the deposit are on the cost answer."
 shortAnswer: "NEO Gamma ships as a US pre-order. The catalog countries list is the United States, and the 1X order page still talks about 2026 US delivery. There is no published second country. A 2026 window is not a date on your door. The $20,000 and $499 plans, and the $200 deposit, are the price story, not a ship confirmation."
 category: shipping
+visual: places
 publishedAt: 2026-11-10T20:08:00Z
 updatedAt: 2026-11-10T20:08:00Z
 robotSlugs:

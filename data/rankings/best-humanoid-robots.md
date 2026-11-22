@@ -2,9 +2,9 @@
 title: "Best humanoid robots in 2026"
 slug: best-humanoid-robots
 description: "Every humanoid in the HomeBotRadar catalog, ranked by readiness and reality. Unitree G1 leads. Optimus is still not for sale."
-summary: "All 17 humanoids we track. Unitree G1 leads and is Buy Now. Optimus Gen 2 and Figure 02 stay on the list with their real status."
+summary: "All 18 humanoids we track. Unitree G1 leads and is Buy Now. Mobo is Pre-order with no price. Optimus Gen 2 and Figure 02 stay on the list with their real status."
 publishedAt: 2026-11-10T18:05:00Z
-updatedAt: 2026-11-10T19:06:00Z
+updatedAt: 2026-11-22T20:40:00Z
 list: humanoid
 order: 2
 compareSlugs:
@@ -35,4 +35,4 @@ Optimus Gen 2 has no list price and no reservation. The $20,000 to $30,000 figur
 
 ## Status stays on the row
 
-Every humanoid is included. The order is readiness plus reality. A Limited or Coming Soon row is context, not an offer. Robots you can order, including non-humanoids, are on /rankings/best-home-robots. Prices are on /rankings/cheapest-home-robots. The humanoid filter is /robots/humanoid. The Robot Matchmaker is at /wizard.
+Every humanoid is included. That is 18 rows. Mobo is Pre-order and the catalog price is Unknown, below XPENG IRON. The order is readiness plus reality. A Limited or Coming Soon row is context, not an offer. Robots you can order, including non-humanoids, are on /rankings/best-home-robots. Prices are on /rankings/cheapest-home-robots. The humanoid filter is /robots/humanoid. The Robot Matchmaker is at /wizard.

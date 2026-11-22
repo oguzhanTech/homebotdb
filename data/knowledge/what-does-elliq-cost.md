@@ -5,6 +5,7 @@ description: "The catalog lists ElliQ at $250. The membership page leases the de
 summary: "ElliQ is a US lease. The catalog price is $250. The membership page charges $249 to start, then a plan from $59 a month."
 shortAnswer: "ElliQ is a membership, not a robot you own. The catalog price is $250, confirmed, Buy Now, in the United States. The membership page bills a $249 lease initiation with the plan you pick: $59 a month, $588 prepaid for 12 months, or $936 prepaid for 24 months. The device goes back when the membership ends."
 category: price
+visual: catalog
 publishedAt: 2026-11-10T20:03:00Z
 updatedAt: 2026-11-10T20:03:00Z
 robotSlugs:

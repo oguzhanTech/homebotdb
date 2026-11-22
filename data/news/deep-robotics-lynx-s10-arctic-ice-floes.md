@@ -2,10 +2,11 @@
 title: DEEP Robotics Lynx S10 crosses Arctic ice floes on polar expedition
 slug: deep-robotics-lynx-s10-arctic-ice-floes
 authorId: maya-chen
-summary: A modified Lynx S10 prototype with polar-bear paws became the first quadruped robot to walk on floating Arctic Ocean ice during a 76-day university research voyage.
+summary: A modified Lynx S10 prototype with polar-bear paws became the first quadruped robot to walk on floating Arctic Ocean ice during a 76-day university research voyage. A Japanese seller opened reservations on August 3, with delivery planned from November and no public price.
 coverImage: /images/news/deep-robotics-lynx-s10-arctic-ice.jpg
+sourceUrl: https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/completes-arctic-scientific-expedition-field-test-deep-robotics-robot-1173847
 createdAt: 2026-06-15T19:52:00Z
-updatedAt: 2026-06-15T19:52:00Z
+updatedAt: 2026-11-22T20:50:00Z
 ---
 
 A prototype **Lynx S10** from China's **DEEP Robotics** has become the first quadruped robot to operate on **floating Arctic Ocean ice**, according to reports from the company's polar field test. The wheeled-leg robot crossed terrain where **ice, snow, and meltwater mix**, using AI path planning and 3D sensing to avoid hidden pools that can collapse under a person's weight.
@@ -27,20 +28,16 @@ Standard Lynx S10 wheels were swapped for **wide biomimetic paws** modeled on **
 
 Onboard **cameras and LiDAR** built 3D maps of the surface. DEEP Robotics says the robot used **autonomous path planning** to pick routes around unstable patches, including thin ice that looked solid but floated above meltwater pockets.
 
-This was still an **alpha prototype**, not a finished product you can order for a warehouse or living room. DEEP Robotics frames the data as input for future models aimed at **climate monitoring**, **environmental sampling**, and **search-and-rescue** in places humans should not walk alone.
+The ice robot was still an **alpha prototype**. On July 22, DEEP Robotics called the standard Lynx S10 newly launched: no more than 20 kg with the battery, light enough for one person to carry into a rescue gap. [ELSA Japan](https://www.elsa-jp.co.jp/newsrelease/deeprobotics-lynx-s10/) says it holds the Japan exclusive and opened reservations on August 3. That page still plans delivery from November and lists the price as contact-us. The sheet's standard body is about 19 kg and IP66, the rain-and-dust rating, not the IP67 seal used on the ice.
 
 ![Lynx S10 prototype with polar-bear-inspired paws on Arctic ice floes](/images/news/deep-robotics-lynx-s10-arctic-inline.jpg)
 
 ## What we do not know yet
 
-Press materials do not list a **home price**, **retail ship date**, or **consumer warranty path** for Lynx S10. We also do not have independent endurance logs (distance per charge on ice vs. lab specs) published outside company channels.
+The Japan sheet is not a home offer. There is still no consumer warranty, and no endurance log that separates distance on ice from a lab floor.
 
-Treat the Arctic run as a **field-stress milestone**, not proof that a buyable home robot is next.
+The Arctic run stays a field-stress test. A reservation for the wheeled industrial body is not a living-room robot.
 
 ## What this means for HomeBotRadar
 
-**Lynx S10 is not joining the HomeBotRadar catalog.** We track home and companion robots with specs, scores, and buy paths. This is an **industrial and research quadruped** sold into enterprise and expedition use cases, closer to Boston Dynamics Spot than to Loona or aibo.
-
-The indirect signal for home robot watchers is still useful: small legged platforms are leaving demo halls for **real weather, real ice, and real risk**. That pushes perception and locomotion tech forward, even when the first deployments skip the consumer market entirely.
-
-We are **not updating any robot scores** on this story alone. If DEEP Robotics later ships a home-oriented Lynx variant with public pricing and confirmed specs, we will evaluate it then.
+**Lynx S10 is not joining the HomeBotRadar catalog.** The ice test and the Japan reservation are industrial work, closer to Spot than to a pet you keep at home. Scores stay where they are.

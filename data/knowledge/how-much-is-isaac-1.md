@@ -5,6 +5,7 @@ description: "Isaac 1 is a US pre-order at $7,999, or $449 a month. A $250 depos
 summary: "Pay $7,999 or $449 a month. The deposit is $250 and refundable until it ships. California is first, in fall 2026."
 shortAnswer: "Isaac 1 is $7,999 up front, or $449 a month, on Weave Robotics' own page. A $250 deposit reserves a place and is refundable until the robot ships. Status on the catalog is Pre-order. First shipments are aimed at California in fall 2026, with the rest of the US through 2027."
 category: price
+visual: catalog
 publishedAt: 2026-11-10T20:10:00Z
 updatedAt: 2026-11-10T20:10:00Z
 robotSlugs:

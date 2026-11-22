@@ -20,7 +20,7 @@ import {
 import { getRankingBySlug } from "@/lib/rankings";
 import { TopBar } from "@/components/layout/TopBar";
 import { KnowledgeCard } from "@/components/knowledge/KnowledgeCard";
-import { KnowledgeRobots } from "@/components/knowledge/KnowledgeRobots";
+import { KnowledgeVisual } from "@/components/knowledge/KnowledgeVisual";
 import { KnowledgeSections } from "@/components/knowledge/KnowledgeSections";
 import { KnowledgeSources } from "@/components/knowledge/KnowledgeSources";
 import { KnowledgeTypedSummary } from "@/components/knowledge/KnowledgeTypedSummary";
@@ -195,8 +195,9 @@ function KnowledgeAnswerPage({ answer }: { answer: KnowledgeAnswer }) {
           </p>
         </div>
         <KnowledgeTypedSummary key={answer.slug} text={answer.summary} />
+        <KnowledgeVisual visual={answer.visual} slugs={answer.robotSlugs} />
         <KnowledgeSections content={answer.content} />
-        <div className="mt-8 rounded-r-[18px] border-y border-r border-line border-l-4 border-l-blue bg-blue-soft px-4 py-4 shadow-card sm:px-5">
+        <div className="mt-3 rounded-r-[18px] border-y border-r border-line border-l-4 border-l-blue bg-blue-soft px-4 py-4 shadow-card sm:px-5">
           <div className="text-[10px] font-bold uppercase tracking-[0.14em] text-blue">
             {uiCopy.knowledge.conclusion}
           </div>
@@ -204,7 +205,6 @@ function KnowledgeAnswerPage({ answer }: { answer: KnowledgeAnswer }) {
             {answer.shortAnswer}
           </p>
         </div>
-        <KnowledgeRobots slugs={answer.robotSlugs} />
         <div className="mt-4 flex flex-wrap gap-2">
           <Link
             href={`/compare/${answer.compareSlug}`}

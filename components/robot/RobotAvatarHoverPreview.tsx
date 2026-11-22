@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import { RobotAvatar } from "@/components/robot/RobotAvatar";
 import { cn } from "@/lib/utils";
 
-type AvatarSize = "sm" | "card";
+type AvatarSize = "sm" | "md" | "card";
 type PreviewSize = "md" | "lg";
 
 export function RobotAvatarHoverPreview({

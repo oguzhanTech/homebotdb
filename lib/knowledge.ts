@@ -30,6 +30,10 @@ export const KNOWLEDGE_CATEGORIES = [
 
 export type KnowledgeCategorySlug = (typeof KNOWLEDGE_CATEGORIES)[number]["slug"];
 
+export const KNOWLEDGE_VISUALS = ["catalog", "cards", "facts", "places"] as const;
+
+export type KnowledgeVisual = (typeof KNOWLEDGE_VISUALS)[number];
+
 export interface KnowledgeSource {
   label: string;
   url: string;
@@ -42,6 +46,7 @@ export interface KnowledgeAnswer {
   summary: string;
   shortAnswer: string;
   category: KnowledgeCategorySlug;
+  visual: KnowledgeVisual;
   publishedAt: string;
   updatedAt: string;
   robotSlugs: string[];

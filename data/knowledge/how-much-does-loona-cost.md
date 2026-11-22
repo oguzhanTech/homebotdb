@@ -5,6 +5,7 @@ description: "The catalog lists Loona at $439. The KEYi product page currently s
 summary: "Catalog price is $439, Buy Now. The official Premium page currently shows $409 against a $529 list. Bundles and the US shop can differ."
 shortAnswer: "HomeBotRadar lists Loona at $439, confirmed, Buy Now. The KEYi product page currently shows Loona Petbot Premium at $409, with $529 crossed out. Bundles and a separate US shop listing sit higher. There is no Vector-style membership required for the core pet. Check the store before you pay, and treat $439 as the tracked price."
 category: price
+visual: catalog
 publishedAt: 2026-11-10T20:05:00Z
 updatedAt: 2026-11-10T20:05:00Z
 robotSlugs:

@@ -5,6 +5,7 @@ description: "EMO is $279, confirmed, Buy Now. It stays on a desk. It does not w
 summary: "EMO is $279 on the catalog, confirmed and Buy Now. It is a desk robot, not a pet that follows you."
 shortAnswer: "EMO is $279, confirmed, and the status is Buy Now. It is a desktop companion from Living AI. It rolls on a table. It does not patrol the house. The catalog ships it to the United States, Canada, the United Kingdom, and Germany."
 category: price
+visual: catalog
 publishedAt: 2026-11-10T20:04:00Z
 updatedAt: 2026-11-10T20:04:00Z
 robotSlugs:

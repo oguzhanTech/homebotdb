@@ -4,7 +4,7 @@ slug: best-home-robots
 description: "Buy Now and Pre-order home robots, ranked by readiness and reality. Companions lead. The first cart humanoid is Unitree G1."
 summary: "The robots you can order today, ranked by readiness and reality. Companions lead. Unitree G1 is the first humanoid with a cart."
 publishedAt: 2026-11-10T18:00:00Z
-updatedAt: 2026-11-10T20:00:00Z
+updatedAt: 2026-11-22T20:40:00Z
 list: buyable
 order: 1
 compareSlugs:
@@ -23,7 +23,7 @@ LOVOT, Reachy Mini, and EMO lead the robots you can order. Unitree G1 is the fir
 
 ## LOVOT, Reachy Mini, and EMO
 
-LOVOT is Buy Now at $3,850+, and the robot page notes a monthly care plan on top of that. Reachy Mini ties it on readiness at $399+ and stays on a desk. EMO is $279 and does not walk the house. mirumi is $149.99. Loona is $409 with no subscription for core play. Robot pets are on /rankings/best-robot-pets.
+LOVOT is Buy Now at $3,850+. The Japan page lists the 3.0 basic color at ¥599,500, tax included, plus a care plan from ¥9,900 a month. Reachy Mini ties it on readiness at $399+ and stays on a desk. EMO is $279 and does not walk the house. mirumi is $149.99. Loona's catalog price is $409. The KEYi Premium page shows $404, with $529 crossed out, and core play has no subscription. Robot pets are on /rankings/best-robot-pets.
 
 ## Unitree G1 and NEO Gamma
 

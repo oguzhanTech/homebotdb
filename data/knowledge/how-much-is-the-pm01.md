@@ -5,6 +5,7 @@ description: "The catalog lists PM01 at $26,000, confirmed, Buy Now in China. Th
 summary: "Catalog price is $26,000. The China shop lists ¥188,000. It is a developer humanoid, not a turnkey home robot."
 shortAnswer: "PM01 is $26,000 on the catalog, confirmed, Buy Now, with limited availability and China as the country. The EngineAI shop lists the same robot at ¥188,000. That yuan figure is the official sticker. The dollar figure is the tracked conversion. It is a compact research humanoid, not a chore robot with a US cart."
 category: price
+visual: catalog
 publishedAt: 2026-11-10T20:11:00Z
 updatedAt: 2026-11-10T20:11:00Z
 robotSlugs:

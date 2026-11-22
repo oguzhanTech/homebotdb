@@ -5,6 +5,7 @@ description: "Reachy Mini starts at $399 for the Lite kit. The wireless kit is $
 summary: "Lite is $399 and needs your computer. Wireless is $499 and runs on its own. The catalog price is $399+."
 shortAnswer: "Reachy Mini Lite is $399 and tethers to your computer over USB. The wireless Reachy Mini is $499 and adds a Raspberry Pi, Wi-Fi, and a battery. The catalog price is $399+, confirmed, Buy Now. Lead time can run to 90 days. It is a desk kit you assemble, not a robot that walks the house."
 category: price
+visual: catalog
 publishedAt: 2026-11-10T20:06:00Z
 updatedAt: 2026-11-10T20:06:00Z
 robotSlugs:

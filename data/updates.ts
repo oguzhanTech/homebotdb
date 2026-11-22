@@ -2,6 +2,90 @@ import type { Update } from "@/types/update";
 
 export const updates: Update[] = [
   {
+    id: "upd-082",
+    title: "Mobo pre-order is a $99 deposit",
+    slug: "mobo-added-to-catalog",
+    type: "data_update",
+    authorId: "maya-chen",
+    robotSlug: "mobo",
+    summary:
+      "AiMOGA takes a $99 deposit for Mobo through December 31, 2026. The robot price and the ship date are still blank.",
+    content:
+      "AiMOGA's pre-sale page takes $99 for Mobo and credits it as $399 toward the robot. The window runs October 21 through December 31, 2026. There is still no robot price and no ship date.\n\nMobo is the company's first home companion humanoid, about 0.9 meters and about 18 kilograms, with 22 degrees of freedom in Chery's launch release. Ordering is a form: click Buy, enter I LOVE MOBO, and wait for sales. Refund fees sit with the buyer. No country list is on the page.\n\nNEO Gamma is the home humanoid with a published US price. Compare them on /compare/mobo-vs-neo-gamma. Check aimoga-robot.com before you treat the deposit as a sticker.",
+    coverImage: "/images/updates/mobo-added-to-catalog.jpg",
+    sourceUrl: "https://www.aimoga-robot.com/global/en/",
+    createdAt: "2026-11-22T19:55:00Z",
+    updatedAt: "2026-11-22T19:55:00Z",
+  },
+  {
+    id: "upd-081",
+    title: "EBO X is $789",
+    slug: "ebo-x-is-789",
+    type: "price_update",
+    authorId: "maya-chen",
+    robotSlug: "ebo-x",
+    summary:
+      "The US Enabot store lists EBO X at $789, 21% off a $999 list. HomeBotRadar still had $799. The UK is marked unavailable.",
+    content:
+      "store.enabot.com lists EBO X at $789. The crossed-out price is $999, and the banner says 21% off. HomeBotRadar still had $799 from the September 2 check.\n\nThe same page says the robot is unavailable in the United Kingdom. The United Kingdom comes off the country list. The spec table did not move: 168 mm on a side, about 1.7 kg, 2 to 3 hours, and 1.5 m/s.\n\nSelf-Driving AI Home Hub is the other robot on /compare/ebo-x-vs-lg-q9. Check the Enabot store before you treat $799 as current.",
+    coverImage: "/images/updates/ebo-x-is-789.jpg",
+    change: { label: "Price", from: "$799", to: "$789" },
+    sourceUrl: "https://store.enabot.com/products/ebo-x-familybot",
+    createdAt: "2026-11-22T19:50:00Z",
+    updatedAt: "2026-11-22T19:50:00Z",
+  },
+  {
+    id: "upd-080",
+    title: "The 12-month ElliQ plan is $588",
+    slug: "elliq-12-month-plan-is-588",
+    type: "price_update",
+    authorId: "maya-chen",
+    robotSlug: "elliq",
+    summary:
+      "ElliQ's 12-month membership is $588, or $49 a month. We still had $49.99. The 24-month plan is still $39 a month.",
+    content:
+      "elliq.com bills the 12-month ElliQ membership at $588. That is $49 a month. HomeBotRadar still had $49.99 a month. The 24-month plan is still $39 a month, $936 up front. The lease start is still $249.\n\nThe membership page still ships only in the United States. The month-to-month dollar was not printed on that chooser, so the older $59.99 monthly row stays until the page shows a new figure.\n\nDoova is the wheeled elder-care robot with no cart. Compare them on /compare/doova-vs-elliq. Check elliq.com/products/membership before you budget $49.99 a month.",
+    coverImage: "/images/updates/elliq-12-month-plan-is-588.jpg",
+    change: { label: "Annual plan", from: "$49.99/mo", to: "$588/yr" },
+    sourceUrl: "https://elliq.com/products/subscription-annual",
+    createdAt: "2026-11-22T19:48:00Z",
+    updatedAt: "2026-11-22T19:48:00Z",
+  },
+  {
+    id: "upd-079",
+    title: "MarsCat is discontinued",
+    slug: "marscat-is-discontinued",
+    type: "availability_update",
+    authorId: "maya-chen",
+    robotSlug: "marscat",
+    summary:
+      "The Elephant Robotics shop says MarsCat is discontinued. The list price is still $1,199, and there is no cart.",
+    content:
+      "The Elephant Robotics shop says MarsCat has been discontinued. The page still shows $1,199, down from $1,399, and the product is unavailable. There is no cart.\n\nThe shop FAQ still says a full charge takes about 3 hours. A unit you already own still does not need a plan. The page points shoppers at Meta Pets, a different pet line, not a renamed MarsCat.\n\naibo is the robot puppy you can still order. Check the MarsCat shop page before you treat it as Buy Now.",
+    coverImage: "/images/updates/marscat-is-discontinued.jpg",
+    change: { label: "Status", from: "Buy Now", to: "Discontinued" },
+    sourceUrl: "https://shop.elephantrobotics.com/products/marscat-a-bionic-cat-a-home-robot",
+    createdAt: "2026-11-22T19:46:00Z",
+    updatedAt: "2026-11-22T19:46:00Z",
+  },
+  {
+    id: "upd-078",
+    title: "Spot payload is 20.4 kg",
+    slug: "spot-payload-is-204kg",
+    type: "data_update",
+    authorId: "oguzhan-aydin",
+    robotSlug: "spot",
+    summary:
+      "The Spot spec table lists a 20.43 kg payload. HomeBotRadar still had 14 kg. Price is still unpublished.",
+    content:
+      "The Spot spec table now lists a max payload of 20.43 kg (45 lb). HomeBotRadar still had 14 kg. Walking height is still 610 mm, weight is still 33.8 kg, runtime is still 90 minutes, recharge is still 60 minutes, and top speed is still 1.6 m/s.\n\nThe product page still has no list price. The $74,500+ figure stays the 2020 Explorer kit estimate. Sales are still quote-only for industry and research, not a home cart.\n\nLoona is the small companion if a home pet is the actual job. Check bostondynamics.com/products/spot before you use 14 kg.",
+    coverImage: "/images/updates/spot-payload-is-204kg.jpg",
+    change: { label: "Payload", from: "14 kg", to: "20.4 kg" },
+    sourceUrl: "https://bostondynamics.com/products/spot/",
+    createdAt: "2026-11-22T19:44:00Z",
+    updatedAt: "2026-11-22T19:44:00Z",
+  },
+  {
     id: "upd-077",
     title: "Loona Petbot Premium is $409",
     slug: "loona-petbot-premium-is-409",

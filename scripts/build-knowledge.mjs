@@ -11,6 +11,7 @@ const comparesFile = path.join(__dirname, "../data/indexable-compares.ts");
 const rankingsDir = path.join(__dirname, "../data/rankings");
 
 const CATEGORIES = new Set(["buying", "price", "shipping", "capabilities", "safety"]);
+const VISUALS = new Set(["catalog", "cards", "facts", "places"]);
 const REQUIRED = [
   "title",
   "description",
@@ -109,6 +110,13 @@ function loadKnowledge() {
       );
     }
 
+    const visual = String(data.visual ?? "").trim();
+    if (!VISUALS.has(visual)) {
+      throw new Error(
+        `${file}: invalid visual "${visual}". Use catalog, cards, facts, or places.`,
+      );
+    }
+
     const robotSlugs = Array.isArray(data.robotSlugs)
       ? data.robotSlugs.map((value) => String(value).trim()).filter(Boolean)
       : [];
@@ -180,6 +188,7 @@ function loadKnowledge() {
       summary: String(data.summary).trim(),
       shortAnswer,
       category,
+      visual,
       publishedAt: toIso(data.publishedAt),
       updatedAt: toIso(data.updatedAt),
       robotSlugs,

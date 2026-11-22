@@ -8,6 +8,11 @@ coverImage: "/images/updates/{slug}.jpg",
 
 Path `{slug}` must match the update `slug`. Save a real photo of that robot here: official product image, company press photo, or the photo on the source article. About 1200×630 px or 16:9. If no honest photo exists, leave the path declared and pass on the binary.
 
+- `mobo-added-to-catalog.jpg` — Chery announcement image of Mobo, three studio views, October 16, 2026. Source: CHERY AUTO via GlobeNewswire.
+- `ebo-x-is-789.jpg` — Enabot product photo of EBO X on a light field. Photo: Enabot, from the catalog set.
+- `elliq-12-month-plan-is-588.jpg` — ElliQ product photo on a light field. Photo: Intuition Robotics, from the catalog set.
+- `marscat-is-discontinued.jpg` — MarsCat product photo on a light field. Photo: Elephant Robotics, from the catalog set.
+- `spot-payload-is-204kg.jpg` — Spot product photo on a light field. Photo: Boston Dynamics, from the catalog set.
 - `loona-petbot-premium-is-409.jpg` — KEYi gallery photo of Loona Petbot Premium, the $409 en-us listing. Photo: KEYi.
 - `jennie-ship-talk-is-early-2027.jpg` — WTOP photo of Jennie on a table at National Harbor, November 6, 2026. Photo: WTOP / John Domen.
 - `vector-2-lists-at-24999.jpg` — anki.bot product photo of Vector 2.0 with the lift raised. Photo: Digital Dream Labs.

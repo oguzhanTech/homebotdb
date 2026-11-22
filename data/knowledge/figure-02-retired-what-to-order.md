@@ -5,6 +5,7 @@ description: "Figure 02 is Discontinued. Most of the fleet is gone, and there is
 summary: "Figure 02 is not for sale. Order NEO Gamma at $20,000 or Unitree G1 at $13,500. There is no Figure 02 cart to wait on."
 shortAnswer: "Nothing from the Figure 02 line. Figure said on September 30, 2026 that most of that fleet is gone, with a few units left in storage. You can pre-order NEO Gamma at $20,000, or buy Unitree G1 at $13,500."
 category: buying
+visual: cards
 publishedAt: 2026-11-10T19:34:00Z
 updatedAt: 2026-11-10T19:34:00Z
 robotSlugs:

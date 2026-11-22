@@ -5,6 +5,7 @@ description: "Vector 2.0 is $249.99. Hey Vector and the AI chat need a paid plan
 summary: "Yes for voice. The robot is $249.99. ChatGPT voice is $11.99 a month or $99.99 a year. Claude is a second plan. The first weeks are free."
 shortAnswer: "The robot does not. Voice does. Vector 2.0 is $249.99 on anki.bot. Hey Vector, ChatGPT, and Claude need a membership. ChatGPT is $11.99 a month or $99.99 a year. Claude is $14.99 a month or $139.99 a year. A new order includes a free first stretch, listed as 28 days on the product page and 30 days in the help center."
 category: price
+visual: cards
 publishedAt: 2026-11-10T20:00:00Z
 updatedAt: 2026-11-10T20:00:00Z
 robotSlugs:

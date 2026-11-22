@@ -25,6 +25,9 @@ const LISTS = new Set([
   "desktop500",
   "coming",
   "apartment",
+  "companion",
+  "assistant",
+  "under1000",
 ]);
 
 function toIso(value) {
@@ -65,7 +68,7 @@ function loadRankings() {
 
     if (!LISTS.has(data.list)) {
       throw new Error(
-        `${file}: invalid list "${data.list}". Use buyable, humanoid, pets, cheapest, elder, desktop500, coming, or apartment.`,
+        `${file}: invalid list "${data.list}". Use buyable, humanoid, pets, cheapest, elder, desktop500, coming, apartment, companion, assistant, or under1000.`,
       );
     }
 

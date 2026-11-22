@@ -4,7 +4,7 @@ slug: best-apartment-home-robots
 description: "Buy Now and Pre-order robots that are not humanoids, Stretch 4, or Isaac 1. LOVOT leads. The order is readiness plus reality."
 summary: "Robots you can order for a flat. Humanoids, Stretch 4, and Isaac 1 are off. LOVOT leads. Reachy Mini is the desk kit at $399+."
 publishedAt: 2026-11-10T19:16:00Z
-updatedAt: 2026-11-10T20:01:00Z
+updatedAt: 2026-11-22T20:40:00Z
 list: apartment
 order: 8
 compareSlugs:
@@ -23,7 +23,7 @@ LOVOT leads the robots you can order once humanoids are removed. Reachy Mini tie
 
 ## LOVOT, Reachy Mini, and EMO
 
-LOVOT is Buy Now at $3,850+, plus a monthly care plan on the robot page. Reachy Mini is the desk kit. EMO does not walk the house. If you want a pet that moves through rooms, Loona is $409 with no subscription for core play. Compare that pet with the desk robot on /compare/loona-vs-vector-2.
+LOVOT is Buy Now at $3,850+. The Japan page lists the 3.0 basic color at ¥599,500, tax included, plus a care plan from ¥9,900 a month. Reachy Mini is the desk kit. EMO does not walk the house. If you want a pet that moves through rooms, Loona's catalog price is $409. The KEYi Premium page shows $404, with $529 crossed out, and core play has no subscription. Compare that pet with the desk robot on /compare/loona-vs-vector-2.
 
 ## Left off on purpose
 

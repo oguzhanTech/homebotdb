@@ -14,3 +14,5 @@ If omitted, HomeBotRadar falls back to the linked robot image or the site defaul
 - `uss-walker-tienkung-quechua.jpg` — Universidad Señor de Sipán photo of Walker Tienkung humanoids at the July 6, 2026 Chiclayo showing (support frames; not a still of the later Quechua speech test)
 - `unitree-h2-x-kung-fu-guardian.jpg` — YouTube still from Unitree's October 21, 2026 H2-X promo (robot on a car; on-screen title misspells Unitree)
 - `sony-ends-aibo-sales-in-japan.jpg` — Sony product photo of the ivory white aibo ERS-1000, the color named in the June 25, 2026 Japan sales notice. Same hero used on the catalog row. Photo: Sony.
+- `xpeng-iron-stores-before-outside-buyers.jpg` — XPENG photo of IRON with staff at the September 8, 2026 Guangzhou production-line ceremony. Used for the November 16 earnings-call story. Not a picture of a store trial. Photo: XPENG.
+- `yongda-orders-400-u1-pro-robots.jpg` — UBTECH launch display of the UWORLD U1 series, from the existing lineup still. The November 11 Yongda order had no signing photo. Photo: UBTECH.

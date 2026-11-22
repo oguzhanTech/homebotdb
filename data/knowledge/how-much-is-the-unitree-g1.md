@@ -5,6 +5,7 @@ description: "Unitree G1 is $13,500, confirmed, Buy Now. The shop is often backo
 summary: "The base Unitree G1 is $13,500 before tax and shipping. The cart is live and often backordered. EDU is a quote."
 shortAnswer: "Unitree G1 is $13,500 on the catalog, and that figure is confirmed. Status is Buy Now, with limited availability because the shop is often backordered. Tax and shipping are extra. The EDU version is quote-only. The $13,500 line is the base robot, not a package with dexterous hands."
 category: price
+visual: catalog
 publishedAt: 2026-11-10T20:02:00Z
 updatedAt: 2026-11-10T20:02:00Z
 robotSlugs:

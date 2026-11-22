@@ -5,6 +5,7 @@ description: "NEO Gamma is a US pre-order at $20,000, or $499 a month, with a $2
 summary: "Early access is $20,000 or $499 a month. A $200 deposit holds the place. Delivery is still a 2026 US pre-order, not a ship confirmation."
 shortAnswer: "NEO Gamma is a US pre-order. Early access ownership is $20,000, or $499 a month, and the order page asks for a $200 refundable deposit. 1X still says US deliveries start in 2026. That is not a date for your address."
 category: price
+visual: catalog
 publishedAt: 2026-11-10T19:32:00Z
 updatedAt: 2026-11-10T19:32:00Z
 robotSlugs:

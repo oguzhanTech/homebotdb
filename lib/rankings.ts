@@ -13,7 +13,10 @@ export type RankingListKey =
   | "elder"
   | "desktop500"
   | "coming"
-  | "apartment";
+  | "apartment"
+  | "companion"
+  | "assistant"
+  | "under1000";
 
 export interface RankingFaq {
   q: string;
@@ -135,6 +138,28 @@ export function robotsForRanking(list: RankingListKey): Robot[] {
       .sort(byScore);
   }
 
+  if (list === "companion") {
+    return robots
+      .filter((robot) => robot.primaryTask === "conversation")
+      .sort(byScore);
+  }
+
+  if (list === "assistant") {
+    return robots
+      .filter((robot) => robot.primaryTask === "home_assistant")
+      .sort(byScore);
+  }
+
+  if (list === "under1000") {
+    return robots
+      .filter((robot) => {
+        if (!isBuyable(robot) || robot.priceStatus !== "confirmed") return false;
+        const price = parseUsdPrice(robot.price);
+        return price !== null && price < 1000;
+      })
+      .sort(byScore);
+  }
+
   return robots.filter(isBuyable).sort(byScore);
 }
 
@@ -147,6 +172,8 @@ export function rankingCategoryPath(list: RankingListKey): string | null {
   if (list === "pets") return "/robots/zoomorphic";
   if (list === "elder") return "/robots/elder-care";
   if (list === "desktop500") return "/robots/desktop";
-  if (list === "coming") return null;
+  if (list === "companion") return "/robots/conversation";
+  if (list === "assistant") return "/robots/home-assistant";
+  if (list === "coming" || list === "under1000") return null;
   return "/robots";
 }

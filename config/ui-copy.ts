@@ -26,6 +26,17 @@ export const uiCopy = {
     generatingAnswer: "Generating answer…",
     sources: "Sources",
     robotsInAnswer: "Robots in this answer",
+    catalogTable: "Catalog",
+    catalogPrice: "Price",
+    catalogStatus: "Status",
+    catalogNote:
+      "Price and status come from the catalog row. They change with the robot data, not with this page.",
+    cardsLabel: "Robots",
+    factsLabel: "Build",
+    factHeight: "Height",
+    factWeight: "Weight",
+    placesLabel: "Listed in",
+    placesEmpty: "No country on this row",
   },
   /** Browse-by-mission hub icons — distinct from navIcons so cards read by task, not nav slot. */
   categoryMissionIcons: {

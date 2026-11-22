@@ -5,6 +5,7 @@ description: "Doova is Coming Soon. Tuya has not published a price, a cart, or a
 summary: "No. Doova has no price and no cart. ElliQ is the US elder-care membership you can start now."
 shortAnswer: "No. Doova is Coming Soon. The price on the catalog is Unknown, and there is no consumer checkout or ship date. Tuya showed it at IFA 2026 as a wheeled companion for older adults who live alone. ElliQ is the elder-care robot with a US membership you can start now."
 category: buying
+visual: cards
 publishedAt: 2026-11-10T20:09:00Z
 updatedAt: 2026-11-10T20:09:00Z
 robotSlugs:

@@ -2,12 +2,13 @@
   {
     "title": "Can you buy Tesla Optimus?",
     "slug": "can-you-buy-tesla-optimus",
-    "description": "No. Optimus Gen 2 is Coming Soon. The $20,000 to $30,000 band is an estimate, and Tesla has not opened a checkout.",
+    "description": "No. Optimus Gen 2 is Coming Soon. The catalog price is an estimate, and Tesla has not opened a checkout.",
     "summary": "You cannot buy Optimus Gen 2. Tesla has no cart and no home price. The catalog estimate is not a store price.",
-    "shortAnswer": "No. Optimus Gen 2 is Coming Soon on HomeBotRadar. Tesla has not published a store price or opened a reservation. The $20,000 to $30,000 figure is an at-scale target, not a checkout.",
+    "shortAnswer": "No. Optimus Gen 2 is Coming Soon on HomeBotRadar. Tesla has not published a store price or opened a reservation. The catalog price is an at-scale target, not a checkout.",
     "category": "buying",
+    "visual": "cards",
     "publishedAt": "2026-11-10T19:30:00.000Z",
-    "updatedAt": "2026-11-10T19:30:00.000Z",
+    "updatedAt": "2026-11-22T19:35:00.000Z",
     "robotSlugs": [
       "optimus-gen2",
       "unitree-g1"
@@ -28,7 +29,7 @@
         "url": "https://www.unitree.com/g1"
       }
     ],
-    "content": "You cannot buy Optimus Gen 2. The catalog status is Coming Soon. There is no reservation page, no deposit, and no country list. The price field shows $20,000 to $30,000 because that is the at-scale target Tesla has talked about. The price status is an estimate. It is not a shop price, and it will not hold a unit for you.\n\n## No checkout\n\nTesla's AI page is the public home for the robot, and it still does not sell one. The October 21, 2026 shareholder update is the source for this answer. It says Optimus production has started at Fremont, on lines that used to build other vehicles, and that the ramp is early. California is the early site. Texas is still being built. The letter does not name a version, a unit count, a home ship date, or a dollar price.\n\nThat is why the catalog and the letter can both be true. Production for Tesla's own use is not the same thing as a product you can order. The first robots off a line can stay inside the company. HomeBotRadar does not turn a factory sentence into a cart.\n\n## The $20,000 to $30,000 target\n\nTreat the band as a goal for a later, larger run. It has shown up in Tesla comments for years. It has never shown up as a list price next to a buy button. Tax, shipping, a required plan, and which version you would get are all unpublished. If a store price appears, the robot page is the place it will change. Until then, quoting $20,000 as if you could pay it today is wrong.\n\nOptimus Gen 2 is about 173 cm on the catalog sheet. Many of the other specs are still unconfirmed, because Tesla shares little outside demos and the shareholder letters. A height on a profile is not a delivery window.\n\n## A robot you can buy\n\nIf the search is \"humanoid I can order,\" start with Unitree G1. It is Buy Now at $13,500. The shop is often backordered, and the EDU version is quote-only, but the base unit has a live cart. That is the gap the compare page is for: /compare/optimus-gen2-vs-unitree-g1.\n\nThe full humanoid set, including Coming Soon rows, is on /rankings/best-humanoid-robots. Optimus stays on that list so the status is visible. It is also on /knowledge/buying with the other answers about carts that do not exist. Figure 02 is a different case: that generation is already retired, which is covered at /knowledge/figure-02-retired-what-to-order. NEO Gamma is the US home pre-order, at $20,000 or $499 a month, and that price is a real order page rather than a target. Read it at /knowledge/neo-gamma-cost-and-ship-date.\n\nOpen /wizard when you care more about the job than the brand. It will not offer Optimus Gen 2 as something you can pay for this week."
+    "content": "You cannot buy Optimus Gen 2. The catalog status is Coming Soon. There is no reservation page, no deposit, and no country list. The catalog price is the at-scale target Tesla has talked about. The price status is an estimate. It is not a shop price, and it will not hold a unit for you.\n\n## No checkout\n\nTesla's AI page is the public home for the robot, and it still does not sell one. The October 21, 2026 shareholder update is the source for this answer. It says Optimus production has started at Fremont, on the high-volume lines, and that the bots on that line are the first production-quality units Tesla has manufactured. The ramp is early. California is the early site. Texas is still under construction. The letter does not name a version, a unit count, a home ship date, or a price.\n\nThat is why the catalog and the letter can both be true. Production for Tesla's own use is not the same thing as a product you can order. The first robots off a line can stay inside the company. HomeBotRadar does not turn a factory sentence into a cart.\n\n## The at-scale target\n\nTreat the catalog band as a goal for a later, larger run. It has shown up in Tesla comments for years. It has never shown up as a list price next to a buy button. Tax, shipping, a required plan, and which version you would get are all unpublished. If a store price appears, the robot page is the place it will change. Until then, quoting that band as if you could pay it today is wrong.\n\nOptimus Gen 2 is about 173 cm on the catalog sheet. Many of the other specs are still unconfirmed, because Tesla shares little outside demos and the shareholder letters. A height on a profile is not a delivery window.\n\n## A robot you can buy\n\nIf the search is \"humanoid I can order,\" start with Unitree G1. It is Buy Now. The catalog price is on the Unitree G1 page. The shop is often backordered, and the EDU version is quote-only, but the base unit has a live cart. That is the gap the compare page is for: /compare/optimus-gen2-vs-unitree-g1.\n\nThe full humanoid set, including Coming Soon rows, is on /rankings/best-humanoid-robots. Optimus stays on that list so the status is visible. It is also on /knowledge/buying with the other answers about carts that do not exist. Figure 02 is a different case: that generation is already retired, which is covered at /knowledge/figure-02-retired-what-to-order. NEO Gamma is the US home pre-order, and its price is a real order page rather than a target. Read it at /knowledge/neo-gamma-cost-and-ship-date.\n\nOpen /wizard when you care more about the job than the brand. It will not offer Optimus Gen 2 as something you can pay for this week."
   },
   {
     "title": "What does NEO Gamma cost, and when does it ship?",
@@ -37,6 +38,7 @@
     "summary": "Early access is $20,000 or $499 a month. A $200 deposit holds the place. Delivery is still a 2026 US pre-order, not a ship confirmation.",
     "shortAnswer": "NEO Gamma is a US pre-order. Early access ownership is $20,000, or $499 a month, and the order page asks for a $200 refundable deposit. 1X still says US deliveries start in 2026. That is not a date for your address.",
     "category": "price",
+    "visual": "catalog",
     "publishedAt": "2026-11-10T19:32:00.000Z",
     "updatedAt": "2026-11-10T19:32:00.000Z",
     "robotSlugs": [
@@ -72,6 +74,7 @@
     "summary": "Figure 02 is not for sale. Order NEO Gamma at $20,000 or Unitree G1 at $13,500. There is no Figure 02 cart to wait on.",
     "shortAnswer": "Nothing from the Figure 02 line. Figure said on September 30, 2026 that most of that fleet is gone, with a few units left in storage. You can pre-order NEO Gamma at $20,000, or buy Unitree G1 at $13,500.",
     "category": "buying",
+    "visual": "cards",
     "publishedAt": "2026-11-10T19:34:00.000Z",
     "updatedAt": "2026-11-10T19:34:00.000Z",
     "robotSlugs": [
@@ -108,6 +111,7 @@
     "summary": "Yes for voice. The robot is $249.99. ChatGPT voice is $11.99 a month or $99.99 a year. Claude is a second plan. The first weeks are free.",
     "shortAnswer": "The robot does not. Voice does. Vector 2.0 is $249.99 on anki.bot. Hey Vector, ChatGPT, and Claude need a membership. ChatGPT is $11.99 a month or $99.99 a year. Claude is $14.99 a month or $139.99 a year. A new order includes a free first stretch, listed as 28 days on the product page and 30 days in the help center.",
     "category": "price",
+    "visual": "cards",
     "publishedAt": "2026-11-10T20:00:00.000Z",
     "updatedAt": "2026-11-10T20:00:00.000Z",
     "robotSlugs": [
@@ -143,6 +147,7 @@
     "summary": "Spot can take a 300 mm step. It is an enterprise robot with an estimated price. The home humanoids you can order do not publish stairs.",
     "shortAnswer": "Spot is the catalog robot with a published step height: 300 mm, and a max slope of ±30 degrees, on the Boston Dynamics spec table. It is not sold as a living-room pet. The catalog price is an estimate, about $74,500 or more, and sales are limited. Unitree G1 and NEO Gamma do not publish a stair rating on their product pages.",
     "category": "capabilities",
+    "visual": "facts",
     "publishedAt": "2026-11-10T20:01:00.000Z",
     "updatedAt": "2026-11-10T20:01:00.000Z",
     "robotSlugs": [
@@ -175,6 +180,7 @@
     "summary": "The base Unitree G1 is $13,500 before tax and shipping. The cart is live and often backordered. EDU is a quote.",
     "shortAnswer": "Unitree G1 is $13,500 on the catalog, and that figure is confirmed. Status is Buy Now, with limited availability because the shop is often backordered. Tax and shipping are extra. The EDU version is quote-only. The $13,500 line is the base robot, not a package with dexterous hands.",
     "category": "price",
+    "visual": "catalog",
     "publishedAt": "2026-11-10T20:02:00.000Z",
     "updatedAt": "2026-11-10T20:02:00.000Z",
     "robotSlugs": [
@@ -206,6 +212,7 @@
     "summary": "ElliQ is a US lease. The catalog price is $250. The membership page charges $249 to start, then a plan from $59 a month.",
     "shortAnswer": "ElliQ is a membership, not a robot you own. The catalog price is $250, confirmed, Buy Now, in the United States. The membership page bills a $249 lease initiation with the plan you pick: $59 a month, $588 prepaid for 12 months, or $936 prepaid for 24 months. The device goes back when the membership ends.",
     "category": "price",
+    "visual": "catalog",
     "publishedAt": "2026-11-10T20:03:00.000Z",
     "updatedAt": "2026-11-10T20:03:00.000Z",
     "robotSlugs": [
@@ -237,6 +244,7 @@
     "summary": "EMO is $279 on the catalog, confirmed and Buy Now. It is a desk robot, not a pet that follows you.",
     "shortAnswer": "EMO is $279, confirmed, and the status is Buy Now. It is a desktop companion from Living AI. It rolls on a table. It does not patrol the house. The catalog ships it to the United States, Canada, the United Kingdom, and Germany.",
     "category": "price",
+    "visual": "catalog",
     "publishedAt": "2026-11-10T20:04:00.000Z",
     "updatedAt": "2026-11-10T20:04:00.000Z",
     "robotSlugs": [
@@ -268,6 +276,7 @@
     "summary": "Catalog price is $439, Buy Now. The official Premium page currently shows $409 against a $529 list. Bundles and the US shop can differ.",
     "shortAnswer": "HomeBotRadar lists Loona at $439, confirmed, Buy Now. The KEYi product page currently shows Loona Petbot Premium at $409, with $529 crossed out. Bundles and a separate US shop listing sit higher. There is no Vector-style membership required for the core pet. Check the store before you pay, and treat $439 as the tracked price.",
     "category": "price",
+    "visual": "catalog",
     "publishedAt": "2026-11-10T20:05:00.000Z",
     "updatedAt": "2026-11-10T20:05:00.000Z",
     "robotSlugs": [
@@ -299,6 +308,7 @@
     "summary": "Lite is $399 and needs your computer. Wireless is $499 and runs on its own. The catalog price is $399+.",
     "shortAnswer": "Reachy Mini Lite is $399 and tethers to your computer over USB. The wireless Reachy Mini is $499 and adds a Raspberry Pi, Wi-Fi, and a battery. The catalog price is $399+, confirmed, Buy Now. Lead time can run to 90 days. It is a desk kit you assemble, not a robot that walks the house.",
     "category": "price",
+    "visual": "catalog",
     "publishedAt": "2026-11-10T20:06:00.000Z",
     "updatedAt": "2026-11-10T20:06:00.000Z",
     "robotSlugs": [
@@ -330,6 +340,7 @@
     "summary": "Yes, as a pre-order. The catalog price is an estimate at $27,500 or more. Unitree G1 is the humanoid with a $13,500 cart.",
     "shortAnswer": "Atom is Pre-order on HomeBotRadar, with limited availability. The price is an estimate, $27,500 or more, tied to the China pre-sale around ¥199,000. It is Dobot's full-size humanoid, pitched for work demos as well as service floors. It is not the same kind of checkout as Unitree G1 at $13,500.",
     "category": "buying",
+    "visual": "cards",
     "publishedAt": "2026-11-10T20:07:00.000Z",
     "updatedAt": "2026-11-10T20:07:00.000Z",
     "robotSlugs": [
@@ -361,6 +372,7 @@
     "summary": "The United States only. Delivery is a 2026 window, not a week. The price and the deposit are on the cost answer.",
     "shortAnswer": "NEO Gamma ships as a US pre-order. The catalog countries list is the United States, and the 1X order page still talks about 2026 US delivery. There is no published second country. A 2026 window is not a date on your door. The $20,000 and $499 plans, and the $200 deposit, are the price story, not a ship confirmation.",
     "category": "shipping",
+    "visual": "places",
     "publishedAt": "2026-11-10T20:08:00.000Z",
     "updatedAt": "2026-11-10T20:08:00.000Z",
     "robotSlugs": [
@@ -396,6 +408,7 @@
     "summary": "No. Doova has no price and no cart. ElliQ is the US elder-care membership you can start now.",
     "shortAnswer": "No. Doova is Coming Soon. The price on the catalog is Unknown, and there is no consumer checkout or ship date. Tuya showed it at IFA 2026 as a wheeled companion for older adults who live alone. ElliQ is the elder-care robot with a US membership you can start now.",
     "category": "buying",
+    "visual": "cards",
     "publishedAt": "2026-11-10T20:09:00.000Z",
     "updatedAt": "2026-11-10T20:09:00.000Z",
     "robotSlugs": [
@@ -427,6 +440,7 @@
     "summary": "Pay $7,999 or $449 a month. The deposit is $250 and refundable until it ships. California is first, in fall 2026.",
     "shortAnswer": "Isaac 1 is $7,999 up front, or $449 a month, on Weave Robotics' own page. A $250 deposit reserves a place and is refundable until the robot ships. Status on the catalog is Pre-order. First shipments are aimed at California in fall 2026, with the rest of the US through 2027.",
     "category": "price",
+    "visual": "catalog",
     "publishedAt": "2026-11-10T20:10:00.000Z",
     "updatedAt": "2026-11-10T20:10:00.000Z",
     "robotSlugs": [
@@ -458,6 +472,7 @@
     "summary": "Catalog price is $26,000. The China shop lists ¥188,000. It is a developer humanoid, not a turnkey home robot.",
     "shortAnswer": "PM01 is $26,000 on the catalog, confirmed, Buy Now, with limited availability and China as the country. The EngineAI shop lists the same robot at ¥188,000. That yuan figure is the official sticker. The dollar figure is the tracked conversion. It is a compact research humanoid, not a chore robot with a US cart.",
     "category": "price",
+    "visual": "catalog",
     "publishedAt": "2026-11-10T20:11:00.000Z",
     "updatedAt": "2026-11-10T20:11:00.000Z",
     "robotSlugs": [
@@ -481,5 +496,117 @@
       }
     ],
     "content": "PM01's official China shop lists ¥188,000. HomeBotRadar tracks that as $26,000, confirmed. Status is Buy Now, availability is limited, and the country on the row is China. If you can check out in yuan, the shop number is the one you pay. The dollar line is the catalog's conversion so the rest of the site can sort prices. It will not match a bank rate on the day you wire the money.\n\n## The 2026 spec sheet\n\nEngineAI describes PM01 as a lightweight, open humanoid for research, education, and demos. The 2026 education and navigation pages put it near 140 cm and about 44.5 kg with the battery, walking faster than 2 m/s, with a waist that turns past 300 degrees. Both trims list 24 joints, an 8-core CPU, a Jetson Orin NX, cameras at the head and waist, and about two hours on a 10,000 mAh pack. The navigation trim adds 3D LiDAR. Education keeps a chest screen and the secondary-dev access. An older FAQ on the same site once quoted ¥88,000. The buy page now shows ¥188,000. The catalog follows the current shop, not the old FAQ. Do not pay the old FAQ price.\n\nOverseas buyers often meet a reseller quote instead of the China button. That quote can land in the same band and still is not the ¥188,000 button. Read the contract for warranty too. EngineAI has said the education trim carries a longer warranty than the commercial trim, and that the signed contract wins. A buy button in China is also not a promise of a US plug, a US manual, or a US service depot.\n\n## Atom is the other pre-order humanoid\n\nAtom is Pre-order at an estimated $27,500 or more, from Dobot's China pre-sale near ¥199,000. PM01 is the one with a China buy button and a yuan price. Atom is the one with an estimate and a pre-order status. Neither is a US home appliance. The pair is /compare/dobot-atom-vs-pm01. Whether you can start an Atom pre-order is at /knowledge/can-you-pre-order-dobot-atom. Bring the yuan figure to that compare, not a rumor of a US shelf price.\n\nUnitree G1, at a confirmed $13,500, is the humanoid with the wider shop. Its price is at /knowledge/how-much-is-the-unitree-g1. The full humanoid list is on /rankings/best-humanoid-robots. This page is at /knowledge/price. Open /wizard if you need a robot for a home chore and a China dev platform is the wrong shelf."
+  },
+  {
+    "title": "How much is EBO X?",
+    "slug": "how-much-is-ebo-x",
+    "description": "EBO X is Buy Now. The catalog price is the table on this page. The store can show a sale, and it marks the UK as unavailable.",
+    "summary": "EBO X is Buy Now. The catalog price is the table on this page. The store can show a different checkout, and it marks the UK as unavailable.",
+    "shortAnswer": "EBO X is Buy Now. The price in the catalog table is the tracked figure. The Enabot store can show a sale against a higher list price, and it says the robot is unavailable in the United Kingdom. It is a rolling family robot with a 4K camera, not a humanoid and not a vacuum.",
+    "category": "price",
+    "visual": "catalog",
+    "publishedAt": "2026-11-22T19:10:00.000Z",
+    "updatedAt": "2026-11-22T19:10:00.000Z",
+    "robotSlugs": [
+      "ebo-x",
+      "lg-q9"
+    ],
+    "compareSlug": "ebo-x-vs-lg-q9",
+    "rankingSlug": "best-home-robots",
+    "sources": [
+      {
+        "label": "EBO X store",
+        "url": "https://store.enabot.com/products/ebo-x-familybot"
+      },
+      {
+        "label": "EBO X product page",
+        "url": "https://www.enabot.com/home-robot/ebo-x"
+      }
+    ],
+    "content": "EBO X is the rolling family robot from Enabot. The catalog price and the Buy Now status are the table on this page. The store page is the checkout. It can show a sale against a higher list price. That checkout is not copied here, because it moves. A plug type or shipping can change the card total. The tracked price stays the catalog row.\n\n## The store and the catalog countries\n\nThe store says the robot is unavailable in the United Kingdom. The catalog still lists the United Kingdom with the United States, Australia, Singapore, Canada, Germany, and France. Treat the store note as the live cart rule for the UK, and the catalog list as the countries we track. Global shipping is printed on the store. A warranty line says one year. Those are store terms, not a second robot price.\n\nThe product page describes what the robot does in a house. The store is where a sale price can appear. If those two pages split, the store is the checkout and the table on this page stays the catalog price.\n\n## The rolling family robot\n\nEBO X maps a home with V-SLAM on first use, patrols, and returns to a dock when the battery is low. The store lists a 4K camera on a single-axis gimbal, a 106 degree field of view, night vision, and a ring of four microphones. Battery life is 2 to 3 hours. Charging is about 2 hours. Size is 168 mm by 168 mm by 218 mm, excluding the dock. Weight is about 1,700 g. Top speed on the spec table is 1.5 m/s. Climb angle is listed at 15 degrees or less, and the step it will take is 10 mm or less. That is a threshold, not a staircase.\n\nVoice wake is \"EBO EBO\". The store says GPT-4o mini chat and Alexa for smart-home commands. Fall alerts, a medication reminder that uses a saved face, a cry and call-for-help alert, and a zone alert are the guardian features. Two-way talk is audio on this model. The store FAQ says EBO X is not waterproof. It does not pick up laundry, and it does not climb a flight of stairs.\n\n## The prototype next to it\n\nSelf-Driving AI Home Hub is the other robot on this compare. Its catalog price and status are the second row of the table. There is no consumer cart to put beside the EBO X checkout. The pair is /compare/ebo-x-vs-lg-q9. One is a robot you can order. The other is still a demo hub.\n\nElliQ is the stationary elder-care membership if a rolling camera is the wrong shape. That page is at /knowledge/what-does-elliq-cost. Robots you can buy or pre-order are on /rankings/best-home-robots. This page is with the other price answers at /knowledge/price. Open /wizard if the job is a check on someone at home, not a desk pet. The wizard reads the same catalog row as the table."
+  },
+  {
+    "title": "How much is Microduck?",
+    "slug": "how-much-is-microduck",
+    "description": "Microduck is a pre-order. The catalog price is the table on this page. First deliveries are aimed at before Christmas 2026.",
+    "summary": "Microduck is a pre-order. The catalog price is the table on this page. The store can show another currency. First units are aimed at before Christmas 2026.",
+    "shortAnswer": "Microduck is a pre-order. The price in the catalog table is the tracked figure, before tax and shipping. The Pollen store can show that pre-order in another currency as a sale. First deliveries are aimed at before Christmas 2026. It is a 25 cm walking duck, not a desk kit that stays put.",
+    "category": "price",
+    "visual": "catalog",
+    "publishedAt": "2026-11-22T19:12:00.000Z",
+    "updatedAt": "2026-11-22T19:12:00.000Z",
+    "robotSlugs": [
+      "microduck",
+      "reachy-mini"
+    ],
+    "compareSlug": "microduck-vs-reachy-mini",
+    "rankingSlug": "home-robots-coming-soon",
+    "sources": [
+      {
+        "label": "Microduck store",
+        "url": "https://store.pollen-robotics.com/products/microduck"
+      },
+      {
+        "label": "Meet Microduck",
+        "url": "https://pollen-robotics.com/microduck/blog/introducing-microduck/"
+      }
+    ],
+    "content": "Microduck is the small walking duck from Pollen Robotics. The catalog price and the pre-order status are the table on this page. The store can show a sale in euros and, in the shipping section, the same pre-order in dollars before taxes and shipping. Those checkout figures are not copied here. Tax, shipping, and which currency the cart uses can change what you pay. The tracked price stays the catalog row.\n\n## The Christmas 2026 target\n\nPollen's launch post is dated August 27, 2026. It says pre-orders opened that day, before taxes and shipping, in four colors: Cream, Graphite, Lavender, and Sky. First deliveries are targeted before Christmas 2026 in North America, Europe, and the United Kingdom. The store's shipping line is wider. It names the United States, Canada, the EU, the UK, Norway, Switzerland, Japan, and South Korea at launch, with more countries later. The catalog countries match that store list. A Christmas window is a target on the blog, not a guaranteed week.\n\nThe robot is 25 cm tall and 780 g. The store lists 15 motors, a wide-angle front camera, an 8 by 8 time-of-flight lidar, two IMUs, microphones, a speaker, two NFC antennas, Wi-Fi, and Bluetooth. Compute is a Rockchip RK3566 with an AI accelerator, 1 GB of RAM, and 32 GB of storage. The battery is a removable NP-F550 pack, about one hour. A gamepad is in the box so you can drive it before you write code. The beak can pick something up. It can walk, crouch, and get back up from common falls. It does not talk in words. The launch post says each unit gets its own creature voice the first time it wakes up.\n\n## Software is open. The body is a product.\n\nThe store and the launch post both say the software stack is open source: control, simulation, and reinforcement learning. That does not mean the plastic shells and the boards are a free kit. You are pre-ordering a finished small robot, then you can train new moves. It is built for play and for learning how a body moves. It is not a chore humanoid, and it is not a pet that already ships from a warehouse this week.\n\n## Reachy Mini is the desk cousin\n\nReachy Mini stays on a desk and talks. Microduck is the one that leaves the desk. The side-by-side is /compare/microduck-vs-reachy-mini. Reachy Mini's two kits are at /knowledge/how-much-is-reachy-mini. They are not the same product. One is a tethered or wireless head you assemble. The other is a biped you pre-order. The table on each page is that robot's catalog price.\n\nRobots that are not in a cart yet are on /rankings/home-robots-coming-soon. This page is with the other price answers at /knowledge/price. Open /wizard if you want a robot that walks a short distance on the floor rather than a face that stays on the table. The wizard will not move Christmas 2026 forward."
+  },
+  {
+    "title": "How much is Reachy 2?",
+    "slug": "how-much-is-reachy-2",
+    "description": "Reachy 2 is a limited lab humanoid. The catalog price is the table on this page. The product page does not print a dollar price.",
+    "summary": "Reachy 2 is limited, for labs. The catalog price is the table on this page. The product page and the spec page do not print a dollar price.",
+    "shortAnswer": "Reachy 2 is limited. The price in the catalog table is the tracked lab figure. The Pollen product page and the specifications page do not print a dollar figure. They describe an open humanoid for labs, with 7-joint arms that lift about 3 kg and an optional rolling base. It is not a home robot you add to a consumer cart.",
+    "category": "price",
+    "visual": "catalog",
+    "publishedAt": "2026-11-22T19:14:00.000Z",
+    "updatedAt": "2026-11-22T19:14:00.000Z",
+    "robotSlugs": [
+      "reachy-2",
+      "reachy-mini"
+    ],
+    "compareSlug": "reachy-2-vs-reachy-mini",
+    "rankingSlug": "best-humanoid-robots",
+    "sources": [
+      {
+        "label": "Reachy 2 product page",
+        "url": "https://www.pollen-robotics.com/reachy-2/"
+      },
+      {
+        "label": "Reachy 2 specifications",
+        "url": "https://docs.pollen-robotics.com/hardware-guide/specifications/general/"
+      }
+    ],
+    "content": "Reachy 2 is the human-shaped research robot from Pollen Robotics. The catalog price and the limited status are the table on this page. The product page does not print a dollar price, and the specifications page does not either. Both pages describe a robot for labs. A quote for one arm, a two-arm body, or the mobile kit can sit above the catalog row. The tracked price stays that row until the catalog changes.\n\n## Specs the pages do print\n\nThe product page calls Reachy 2 an open-source humanoid for embodied AI. You drive it with a VR headset or with Python. It runs on ROS 2 Humble. Each arm has 7 degrees of freedom and can lift about 3 kg. Height is adjustable from 136 cm to 166 cm. Full weight is up to 50 kg. An omnidirectional base with three wheels and a lidar is the mobile option. The page says it is the robot you bring to a lab, not a gadget for a living room.\n\nThe specifications page repeats the arm layout: two Orbita actuators in the shoulder and elbow, one in the wrist, and a 3-joint neck. The computer is a fanless SolidRun Bedrock V3000. The note on that page says AI processing is done on the customer's own computers at this stage. There is still no dollar line on either page. If a later shop page prints a lower kit price, the catalog row stays the tracked figure until an editor changes it. This answer will not paste the new sticker into the prose.\n\n## Not the desk kit\n\nReachy Mini is the small Pollen kit you can buy for a desk. Reachy 2 is the full body for a university or a lab. The pair is /compare/reachy-2-vs-reachy-mini. Mixing the names is easy because both say Reachy. The mini is a head and a body you assemble in an afternoon. Reachy 2 is a human-scale manipulator with an optional rolling base. The catalog countries for Reachy 2 are the United States, France, and direct order elsewhere. That is not the same as a consumer ship list with a checkout button.\n\nThe mini's two kits are at /knowledge/how-much-is-reachy-mini. Lite needs your computer. Wireless runs on its own. Those are a different product. Do not read the mini's catalog price as a Reachy 2 deposit.\n\n## On the humanoid list\n\nHumanoids we track, including robots you cannot cart, are on /rankings/best-humanoid-robots. Reachy 2 stays on that list so the limited status and the lab price are visible. This page is with the other price answers at /knowledge/price. A home pre-order with a published consumer price is a different question from a lab quote. Open /wizard if the job is a chore in a house. The wizard will not turn a 50 kg research platform into the desk kit."
+  },
+  {
+    "title": "Can you buy FIDI?",
+    "slug": "can-you-buy-fidi",
+    "description": "No. FIDI has no cart. The waitlist status is the card on this page. The company site is not a shop.",
+    "summary": "No. FIDI is a feeding arm on a waitlist. The status is the card on this page. The company pages do not show a cart.",
+    "shortAnswer": "No. FIDI is not a robot you can check out. The waitlist status is the card on this page. It is listed for Poland. The Semi Robotics pages describe a tabletop feeding arm and do not print a price or an add-to-cart button. ElliQ is the elder-care robot with a US membership you can start now.",
+    "category": "buying",
+    "visual": "cards",
+    "publishedAt": "2026-11-22T19:16:00.000Z",
+    "updatedAt": "2026-11-22T19:16:00.000Z",
+    "robotSlugs": [
+      "fidi",
+      "elliq"
+    ],
+    "compareSlug": "elliq-vs-fidi",
+    "rankingSlug": "best-elder-care-robots",
+    "sources": [
+      {
+        "label": "FIDI in English",
+        "url": "https://www.semirobotics.pl/en/"
+      },
+      {
+        "label": "FIDI in Polish",
+        "url": "https://www.semirobotics.pl/"
+      }
+    ],
+    "content": "FIDI is the feeding robot from Semi Robotics in Poland. The waitlist status is the card on this page. The only country on the catalog row is Poland. The English company page and the Polish company page both introduce FIDI as a smart feeding robot for people who cannot eat on their own. Neither page prints a price. Neither page shows a cart, a ship date, or a monthly plan. Until a store exists, there is nothing to buy.\n\n## One job at the table\n\nFIDI is a feeding robot. The company pages say mealtime should happen at the person's own pace, and that the robot takes the spoon work off a caregiver so they can sit and talk. They do not describe a consumer package, a color, or a delivery week. The catalog calls it a tabletop arm for someone who cannot eat independently. It does not walk the house. It does not chat the way a companion robot does.\n\nThe pages you can open today are explanations, not a shop. They do not name a euro price, a zloty price, or a deposit. The catalog price stays on the robot row, and the status stays waitlist until that row changes. If Semi Robotics later prints a price, this page will not paste it into the prose.\n\n## ElliQ is the one you can start\n\nElliQ is a different machine. It is a desktop companion on a US membership, not an arm that feeds you. Its catalog price is the ElliQ row when you open that robot, and the membership page bills a start fee plus a plan. That page is at /knowledge/what-does-elliq-cost. The pair is /compare/elliq-vs-fidi. One is a waitlist feeding arm with no sticker. The other is a lease you can begin in the United States. They share an elder-care shelf and almost nothing else. FIDI does not chat as a companion and does not walk the house. ElliQ does not lift a spoon.\n\nDoova is the other senior robot that is still not for sale. That case is at /knowledge/is-doova-for-sale. Elder-care rows, including waitlist and buy-now, are on /rankings/best-elder-care-robots. This page is with the other cart answers at /knowledge/buying. Open /wizard if the person who will use the robot needs something that can start this month. A waitlist in Poland is not that start. The wizard will not invent a FIDI checkout that the company pages do not have."
   }
 ]

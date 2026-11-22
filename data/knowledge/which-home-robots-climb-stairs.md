@@ -5,6 +5,7 @@ description: "Spot lists a 300 mm step height. It is not a home cart. Unitree G1
 summary: "Spot can take a 300 mm step. It is an enterprise robot with an estimated price. The home humanoids you can order do not publish stairs."
 shortAnswer: "Spot is the catalog robot with a published step height: 300 mm, and a max slope of ±30 degrees, on the Boston Dynamics spec table. It is not sold as a living-room pet. The catalog price is an estimate, about $74,500 or more, and sales are limited. Unitree G1 and NEO Gamma do not publish a stair rating on their product pages."
 category: capabilities
+visual: facts
 publishedAt: 2026-11-10T20:01:00Z
 updatedAt: 2026-11-10T20:01:00Z
 robotSlugs:

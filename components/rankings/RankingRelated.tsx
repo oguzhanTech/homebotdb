@@ -16,6 +16,15 @@ function compareLabel(slug: string): string {
   return `${left} vs ${right}`;
 }
 
+const categoryLabel: Partial<Record<RankingArticle["list"], string>> = {
+  humanoid: "Humanoid robots",
+  elder: "Elder care",
+  desktop500: "Desktop robots",
+  pets: "Animal-like robots",
+  companion: "Conversation robots",
+  assistant: "Home assistant robots",
+};
+
 const pillClass =
   "inline-flex cursor-pointer items-center rounded-full border border-line bg-white px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#4d5662] transition-colors hover:border-blue/30 hover:text-blue";
 
@@ -76,13 +85,7 @@ export function RankingRelated({
             </Link>
             {categoryPath && categoryPath !== "/robots" ? (
               <Link href={categoryPath} className={pillClass}>
-                {article.list === "humanoid"
-                  ? "Humanoid robots"
-                  : article.list === "elder"
-                    ? "Elder care"
-                    : article.list === "desktop500"
-                      ? "Desktop robots"
-                      : "Animal-like robots"}
+                {categoryLabel[article.list] ?? "Robots"}
               </Link>
             ) : null}
             <Link href="/wizard" className={pillClass}>
