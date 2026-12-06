@@ -1,30 +1,51 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
+import { legalConfig } from "@/config/legal";
 import { parseCompareSlug } from "@/lib/compare";
-import { getAllCategorySlugs } from "@/lib/robot-categories";
 import {
+  getAllCategorySlugs,
+  getCategoryLockedFilters,
+  getRobotCategoryBySlug,
+} from "@/lib/robot-categories";
+import {
+  filterRobots,
   getDataUpdates,
   getIndexableComparePairs,
   getNewsUpdates,
   getRobots,
 } from "@/lib/data/repository";
+import { isNewsSlugIndexable } from "@/data/news-index";
 import { getRankings } from "@/lib/rankings";
 import {
   getKnowledgeAnswers,
   getKnowledgeCategoriesWithAnswers,
 } from "@/lib/knowledge";
 
-/** Stable date for pages that do not have their own editorial timestamp. */
-const STATIC_LAST_MODIFIED = new Date("2026-10-06T00:00:00.000Z");
-
-function dayStamp(day: string): Date {
+function dayStamp(day: string): Date | undefined {
   const parsed = new Date(`${day}T00:00:00.000Z`);
-  return Number.isNaN(parsed.getTime()) ? STATIC_LAST_MODIFIED : parsed;
+  return Number.isNaN(parsed.getTime()) ? undefined : parsed;
 }
 
-function isoStamp(iso: string): Date {
+function isoStamp(iso: string): Date | undefined {
   const parsed = new Date(iso);
-  return Number.isNaN(parsed.getTime()) ? STATIC_LAST_MODIFIED : parsed;
+  return Number.isNaN(parsed.getTime()) ? undefined : parsed;
+}
+
+function latestDate(...dates: Array<Date | undefined>): Date | undefined {
+  let latest: Date | undefined;
+  for (const date of dates) {
+    if (!date) continue;
+    if (!latest || date > latest) latest = date;
+  }
+  return latest;
+}
+
+function latestFromIso(values: string[]): Date | undefined {
+  return latestDate(...values.map((value) => isoStamp(value)));
+}
+
+function latestRobotDay(days: string[]): Date | undefined {
+  return latestDate(...days.map((day) => dayStamp(day)));
 }
 
 /** Absolute URL matching `trailingSlash: true` and live canonicals. */
@@ -35,104 +56,136 @@ function sitemapUrl(path: string = "/"): string {
   return `${base}${normalized.endsWith("/") ? normalized : `${normalized}/`}`;
 }
 
+function entry(
+  path: string,
+  lastModified: Date | undefined,
+  changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"],
+  priority: number,
+): MetadataRoute.Sitemap[number] {
+  return {
+    url: sitemapUrl(path),
+    ...(lastModified ? { lastModified } : {}),
+    changeFrequency,
+    priority,
+  };
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const robots = getRobots();
   const robotsBySlug = new Map(robots.map((robot) => [robot.slug, robot]));
   const rankings = getRankings();
-  const rankingsHubModified = rankings.reduce((latest, article) => {
-    const stamp = isoStamp(article.updatedAt);
-    return stamp > latest ? stamp : latest;
-  }, STATIC_LAST_MODIFIED);
   const knowledgeAnswers = getKnowledgeAnswers();
-  const knowledgeHubModified = knowledgeAnswers.reduce((latest, answer) => {
-    const stamp = isoStamp(answer.updatedAt);
-    return stamp > latest ? stamp : latest;
-  }, STATIC_LAST_MODIFIED);
+  const newsUpdates = getNewsUpdates();
+  const dataUpdates = getDataUpdates();
+  const indexableCompares = getIndexableComparePairs();
+
+  const robotsModified = latestRobotDay(robots.map((robot) => robot.lastUpdated));
+  const rankingsModified = latestFromIso(rankings.map((article) => article.updatedAt));
+  const knowledgeModified = latestFromIso(
+    knowledgeAnswers.map((answer) => answer.updatedAt),
+  );
+  const newsModified = latestFromIso(
+    newsUpdates.map((update) => update.updatedAt || update.createdAt),
+  );
+  const updatesModified = latestFromIso(
+    dataUpdates.map((update) => update.updatedAt || update.createdAt),
+  );
+  const compareModified = latestRobotDay(
+    indexableCompares.flatMap((slug) =>
+      parseCompareSlug(slug)
+        .map((part) => robotsBySlug.get(part)?.lastUpdated)
+        .filter((day): day is string => Boolean(day)),
+    ),
+  );
+  const homeModified = latestDate(
+    robotsModified,
+    rankingsModified,
+    knowledgeModified,
+    newsModified,
+    updatesModified,
+  );
+  const legalModified = isoStamp(legalConfig.lastUpdatedAt);
 
   const staticRoutes: MetadataRoute.Sitemap = [
-    { url: sitemapUrl("/"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "daily", priority: 1 },
-    { url: sitemapUrl("/robots"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "daily", priority: 0.95 },
-    { url: sitemapUrl("/rankings"), lastModified: rankingsHubModified, changeFrequency: "weekly", priority: 0.9 },
-    { url: sitemapUrl("/knowledge"), lastModified: knowledgeHubModified, changeFrequency: "weekly", priority: 0.85 },
-    { url: sitemapUrl("/compare"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "weekly", priority: 0.8 },
-    { url: sitemapUrl("/updates"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "daily", priority: 0.9 },
-    { url: sitemapUrl("/news"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "daily", priority: 0.85 },
-    { url: sitemapUrl("/feeds"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "daily", priority: 0.75 },
-    { url: sitemapUrl("/wizard"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "monthly", priority: 0.5 },
-    { url: sitemapUrl("/privacy"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "yearly", priority: 0.3 },
-    { url: sitemapUrl("/cookies"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "yearly", priority: 0.3 },
-    { url: sitemapUrl("/terms"), lastModified: STATIC_LAST_MODIFIED, changeFrequency: "yearly", priority: 0.3 },
+    entry("/", homeModified, "daily", 1),
+    entry("/robots", robotsModified, "daily", 0.95),
+    entry("/rankings", rankingsModified, "weekly", 0.9),
+    entry("/knowledge", knowledgeModified, "weekly", 0.85),
+    entry("/compare", compareModified, "weekly", 0.8),
+    entry("/updates", updatesModified, "daily", 0.9),
+    entry("/news", newsModified, "daily", 0.85),
+    // Wizard has no editorial timestamp; omit lastModified rather than invent one.
+    entry("/wizard", undefined, "monthly", 0.5),
+    entry("/about", isoStamp("2026-12-06T18:50:00.000Z"), "monthly", 0.65),
+    entry("/method", isoStamp("2026-12-06T21:00:00.000Z"), "monthly", 0.65),
+    entry("/privacy", legalModified, "yearly", 0.3),
+    entry("/cookies", legalModified, "yearly", 0.3),
+    entry("/terms", legalModified, "yearly", 0.3),
   ];
 
-  const robotRoutes = robots.map((robot) => ({
-    url: sitemapUrl(`/robots/${robot.slug}`),
-    lastModified: dayStamp(robot.lastUpdated),
-    changeFrequency: "weekly" as const,
-    priority: 0.9,
-  }));
+  const robotRoutes = robots.map((robot) =>
+    entry(`/robots/${robot.slug}`, dayStamp(robot.lastUpdated), "weekly", 0.9),
+  );
 
-  const categoryRoutes = getAllCategorySlugs().map((slug) => ({
-    url: sitemapUrl(`/robots/${slug}`),
-    lastModified: STATIC_LAST_MODIFIED,
-    changeFrequency: "weekly" as const,
-    priority: 0.85,
-  }));
+  const categoryRoutes = getAllCategorySlugs().map((slug) => {
+    const category = getRobotCategoryBySlug(slug);
+    const locked = category ? getCategoryLockedFilters(category) : {};
+    const categoryRobots = filterRobots({
+      ...locked,
+      includeDiscontinued: true,
+    });
+    return entry(
+      `/robots/${slug}`,
+      latestRobotDay(categoryRobots.map((robot) => robot.lastUpdated)),
+      "weekly",
+      0.85,
+    );
+  });
 
-  const updateRoutes = getDataUpdates().map((update) => ({
-    url: sitemapUrl(`/updates/${update.slug}`),
-    lastModified: isoStamp(update.updatedAt || update.createdAt),
-    changeFrequency: "weekly" as const,
-    priority: 0.7,
-  }));
+  const newsRoutes = newsUpdates
+    .filter((update) => isNewsSlugIndexable(update.slug))
+    .map((update) =>
+      entry(
+        `/news/${update.slug}`,
+        isoStamp(update.updatedAt || update.createdAt),
+        "weekly",
+        0.75,
+      ),
+    );
 
-  const newsRoutes = getNewsUpdates().map((update) => ({
-    url: sitemapUrl(`/news/${update.slug}`),
-    lastModified: isoStamp(update.updatedAt || update.createdAt),
-    changeFrequency: "weekly" as const,
-    priority: 0.75,
-  }));
-
-  const compareRoutes = getIndexableComparePairs().map((slug) => {
+  const compareRoutes = indexableCompares.map((slug) => {
     const stamps = parseCompareSlug(slug)
       .map((part) => robotsBySlug.get(part)?.lastUpdated)
-      .filter((day): day is string => Boolean(day))
-      .map((day) => dayStamp(day).getTime());
-    return {
-      url: sitemapUrl(`/compare/${slug}`),
-      lastModified:
-        stamps.length > 0
-          ? new Date(Math.max(...stamps))
-          : STATIC_LAST_MODIFIED,
-      changeFrequency: "weekly" as const,
-      priority: 0.75,
-    };
+      .filter((day): day is string => Boolean(day));
+    return entry(`/compare/${slug}`, latestRobotDay(stamps), "weekly", 0.75);
   });
 
-  const rankingRoutes = rankings.map((article) => ({
-    url: sitemapUrl(`/rankings/${article.slug}`),
-    lastModified: isoStamp(article.updatedAt),
-    changeFrequency: "weekly" as const,
-    priority: 0.85,
-  }));
+  const rankingRoutes = rankings.map((article) =>
+    entry(`/rankings/${article.slug}`, isoStamp(article.updatedAt), "weekly", 0.85),
+  );
 
-  const knowledgeCategoryRoutes = getKnowledgeCategoriesWithAnswers().map((category) => {
-    const stamps = getKnowledgeAnswers()
-      .filter((answer) => answer.category === category.slug)
-      .map((answer) => isoStamp(answer.updatedAt).getTime());
-    return {
-      url: sitemapUrl(`/knowledge/${category.slug}`),
-      lastModified: new Date(Math.max(...stamps)),
-      changeFrequency: "weekly" as const,
-      priority: 0.8,
-    };
-  });
+  const knowledgeCategoryRoutes = getKnowledgeCategoriesWithAnswers().map(
+    (category) => {
+      const stamps = knowledgeAnswers
+        .filter((answer) => answer.category === category.slug)
+        .map((answer) => answer.updatedAt);
+      return entry(
+        `/knowledge/${category.slug}`,
+        latestFromIso(stamps),
+        "weekly",
+        0.8,
+      );
+    },
+  );
 
-  const knowledgeRoutes = knowledgeAnswers.map((answer) => ({
-    url: sitemapUrl(`/knowledge/${answer.slug}`),
-    lastModified: isoStamp(answer.updatedAt),
-    changeFrequency: "weekly" as const,
-    priority: 0.8,
-  }));
+  const knowledgeRoutes = knowledgeAnswers.map((answer) =>
+    entry(
+      `/knowledge/${answer.slug}`,
+      isoStamp(answer.updatedAt),
+      "weekly",
+      0.8,
+    ),
+  );
 
   return [
     ...staticRoutes,
@@ -141,7 +194,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...rankingRoutes,
     ...knowledgeCategoryRoutes,
     ...knowledgeRoutes,
-    ...updateRoutes,
     ...newsRoutes,
     ...compareRoutes,
   ];

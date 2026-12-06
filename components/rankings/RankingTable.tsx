@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { formatDate } from "@/lib/utils";
 import { getPrimaryRobotImage } from "@/lib/robot-images";
+import { getRankingCover } from "@/lib/ranking-covers";
 import { RobotAvatarHoverPreview } from "@/components/robot/RobotAvatarHoverPreview";
+import { RankingCoverMedia } from "@/components/rankings/RankingCoverMedia";
 import {
   COMMERCIAL_STATUS_LABELS,
 } from "@/types/robot";
@@ -79,9 +81,54 @@ export function RankingTable({ article }: { article: RankingArticle }) {
   );
 }
 
-export function RankingCard({ article }: { article: RankingArticle }) {
+export function RankingCard({
+  article,
+  variant = "hub",
+}: {
+  article: RankingArticle;
+  /** Homepage featured cards are full-bleed image tiles. */
+  variant?: "hub" | "featured";
+}) {
   const robots = robotsForRanking(article.list);
   const faces = robots.slice(0, 3);
+  const cover = getRankingCover(article.slug);
+  const leadRobot = robots[0];
+  const useOverlay = variant === "featured" || Boolean(cover && leadRobot);
+
+  if (useOverlay && leadRobot) {
+    return (
+      <Link
+        href={`/rankings/${article.slug}`}
+        className={
+          variant === "featured"
+            ? "group relative block aspect-[4/3] cursor-pointer overflow-hidden rounded-[24px] border border-line shadow-card transition hover:-translate-y-0.5 hover:border-blue/40"
+            : "group relative block aspect-[16/9] cursor-pointer overflow-hidden rounded-[22px] border border-line shadow-card transition hover:-translate-y-0.5 hover:border-blue/35"
+        }
+      >
+        <RankingCoverMedia
+          cover={cover}
+          leadRobot={leadRobot}
+          size="card"
+          fill
+        />
+        <div
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-black/70 via-black/30 to-transparent"
+          aria-hidden
+        />
+        <div className="absolute inset-x-0 bottom-0 z-10 px-3.5 pb-3 pt-8 sm:px-4 sm:pb-3.5">
+          <h3
+            className={
+              variant === "featured"
+                ? "text-[16px] font-semibold leading-snug tracking-tight text-white drop-shadow-[0_1px_10px_rgba(0,0,0,0.45)] sm:text-[17px]"
+                : "text-[14px] font-semibold leading-snug tracking-tight text-white drop-shadow-[0_1px_10px_rgba(0,0,0,0.45)]"
+            }
+          >
+            {article.title}
+          </h3>
+        </div>
+      </Link>
+    );
+  }
 
   return (
     <Link

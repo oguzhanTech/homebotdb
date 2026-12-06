@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps) {
   const { slug } = await params;
   const update = getUpdateBySlug(slug);
   if (!update || isNewsUpdate(update.type)) return {};
-  return buildUpdateMetadata(update);
+  return buildUpdateMetadata(update, { indexable: false });
 }
 
 export default async function UpdateDetailPage({ params }: PageProps) {

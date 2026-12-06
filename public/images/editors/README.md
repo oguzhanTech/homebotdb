@@ -2,7 +2,7 @@
 
 Drop PNG files here (square, at least 128×128). Filenames must match editor IDs:
 
-- `oguzhan-aydin.png`
+- `oguzhan-aydin.png` (display name: Ozzy Aydin)
 - `chuck-steward.png`
 - `maya-chen.png`
 

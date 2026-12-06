@@ -33,7 +33,7 @@ Enter one of these **exact usernames** in the comment form to post as a verified
 
 | Username | Posts as |
 | --- | --- |
-| `oguzhan-aydin26` | Oguzhan Aydin |
+| `oguzhan-aydin26` | Ozzy Aydin |
 | `chuck-steward26` | Chuck Steward |
 | `maya-chen26` | Maya Chen |
 
@@ -44,6 +44,10 @@ Usernames are case-insensitive. Codes live in `config/admin-codes.ts`.
 ## Email alerts
 
 Homepage email signup is disabled (`siteConfig.features.emailSubscription = false`) until the list is live.
+
+## Social feed
+
+Homepage social teaser and `/feeds` are disabled (`siteConfig.features.socialFeed = false`). Data and components stay in the repo; `/feeds` permanent-redirects to `/news` while the flag is off.
 
 ## News content
 

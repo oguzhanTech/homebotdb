@@ -34,13 +34,13 @@
   {
     "title": "What does NEO Gamma cost, and when does it ship?",
     "slug": "neo-gamma-cost-and-ship-date",
-    "description": "NEO Gamma is a US pre-order at $20,000, or $499 a month, with a $200 deposit. The order page still says 2026 US delivery.",
-    "summary": "Early access is $20,000 or $499 a month. A $200 deposit holds the place. Delivery is still a 2026 US pre-order, not a ship confirmation.",
-    "shortAnswer": "NEO Gamma is a US pre-order. Early access ownership is $20,000, or $499 a month, and the order page asks for a $200 refundable deposit. 1X still says US deliveries start in 2026. That is not a date for your address.",
+    "description": "NEO Gamma is a US pre-order. Early access ownership and a monthly plan sit on the 1X order page with a refundable deposit. Delivery is still framed as 2026 in the US.",
+    "summary": "US pre-order with ownership and monthly paths, plus a refundable deposit. The order page still says US deliveries start in 2026, not a doorstep date for your address.",
+    "shortAnswer": "NEO Gamma is a US pre-order. Early access ownership and a monthly subscription both sit on the 1X order page, with a refundable deposit that holds a place in line. 1X still says US deliveries start in 2026. That is not a date for your address.",
     "category": "price",
     "visual": "catalog",
     "publishedAt": "2026-11-10T19:32:00.000Z",
-    "updatedAt": "2026-11-10T19:32:00.000Z",
+    "updatedAt": "2026-12-06T19:50:00.000Z",
     "robotSlugs": [
       "neo-gamma",
       "unitree-g1"
@@ -65,7 +65,7 @@
         "url": "https://www.unitree.com/g1"
       }
     ],
-    "content": "NEO Gamma costs $20,000 to own on the early-access plan, or $499 a month if you subscribe instead. Both numbers are on the 1X order page, and both are confirmed on the catalog row. A $200 deposit is refundable and holds a place in line. It is not the full price, and it is not proof that a robot has left the factory for your house.\n\nHomeBotRadar keeps the catalog name NEO Gamma. 1X now brands the consumer product as NEO and describes it as the successor to earlier Gamma and Beta hardware. The price below is for that consumer pre-order, not for a separate Gamma leftover.\n\n## The $20,000 pre-order\n\nThe $20,000 path is ownership. The order page includes a 3-year warranty and puts those buyers ahead for 2026 US delivery. Tax and shipping are the usual extras a checkout adds. The catalog price field is $20,000 because that is the ownership number, not the monthly plan. If you compare robots by the price column alone, you are looking at the buy path.\n\nThe hardware sheet on the same order page lists about 168 cm, about 30 kg, and about 4 hours of runtime on an 842 Wh pack. Hands are listed at 22 degrees of freedom each. Those specs are confirmed from that sheet when the robot page matches it. They do not mean every chore in a demo video is autonomous on day one. 1X describes Expert Mode, a scheduled remote operator, for tasks the robot has not learned yet.\n\n## $499 a month\n\nThe subscription is $499 a month and is scheduled for later delivery than the ownership plan. Read it as a lease of the early-access robot, not as a cheaper way to get the same 2026 priority. The $200 deposit still applies. Over a few years the monthly plan costs more than $20,000, which is the point of checking both numbers before you pay the deposit.\n\nThere is no public price for a second country. The catalog countries list is the United States. A shopper outside the US should treat the page as a US offer until 1X says otherwise.\n\n## A 2026 window, not a doorstep date\n\nThe order page still says US deliveries start in 2026. The robot page was rechecked on November 3, 2026, and that sentence was still there. An April 30 factory note said units coming off the line were prioritized for internal home testing. The order page has not announced that a customer shipment has started. \"Starts in 2026\" can still mean late in the year, and it can still slip. Do not read the deposit as a delivery appointment.\n\n## The humanoid you can cart today\n\nUnitree G1 is Buy Now at $13,500. It is a smaller research and education humanoid, often backordered, and it is not the same home product. The price gap and the status gap are both on /compare/neo-gamma-vs-unitree-g1. Every humanoid we track, including ones you cannot buy, is on /rankings/best-humanoid-robots.\n\nThis answer sits on /knowledge/price. Whether Tesla will sell Optimus Gen 2 at all is a different question, answered at /knowledge/can-you-buy-tesla-optimus. Figure 02 is already retired, so it is not the fallback if this pre-order is too expensive. That case is at /knowledge/figure-02-retired-what-to-order. Open /wizard when price is only one of the filters you care about."
+    "content": "NEO Gamma is sold as a US pre-order, not as a walk-up cart. The 1X order page lists an early-access ownership path and a monthly subscription path. Both numbers are confirmed on the catalog row below. A refundable deposit holds a place in line. It is not the full price, and it is not proof that a robot has left the factory for your house.\n\nHomeBotRadar keeps the catalog name NEO Gamma. 1X now brands the consumer product as NEO and describes it as the successor to earlier Gamma and Beta hardware. The catalog sticker is for that consumer pre-order, not for a separate Gamma leftover.\n\n## Early access ownership\n\nThe ownership path on the order page includes a multi-year warranty and puts those buyers ahead for 2026 US delivery. Tax and shipping are the usual extras a checkout adds. The catalog price field is the ownership number, not the monthly plan. If you compare robots by the price column alone, you are looking at the buy path.\n\nThe hardware sheet on the same order page lists about 168 cm, about 30 kg, and about 4 hours of runtime on an 842 Wh pack. Hands are listed at 22 degrees of freedom each. Those specs are confirmed from that sheet when the robot page matches it. They do not mean every chore in a demo video is autonomous on day one. 1X describes Expert Mode, a scheduled remote operator, for tasks the robot has not learned yet.\n\n## Monthly subscription\n\nThe monthly plan is scheduled for later delivery than the ownership plan. Read it as a lease of the early-access robot, not as a cheaper way to get the same 2026 priority. The refundable deposit still applies. Over a long subscription the monthly path can cost more than ownership, which is the point of checking both numbers on the order page before you pay the deposit. HomeBotRadar does not paste either sticker into this prose. The catalog table is the live ownership figure.\n\nThere is no public price for a second country. The catalog countries list is the United States. A shopper outside the US should treat the page as a US offer until 1X says otherwise. The discover page also says expansion to other markets is framed for 2027, which is not a cart outside the US today.\n\n## A 2026 window, not a doorstep date\n\nThe order page still says US deliveries start in 2026. This answer was rechecked on December 6, 2026, and that sentence was still there. The April 30 factory note said units coming off the line were prioritized for internal home testing. The order page has not announced that a customer shipment has started. \"Starts in 2026\" can still mean late in the year, and it can still slip. Do not read the deposit as a delivery appointment.\n\n## The humanoid you can cart today\n\nUnitree G1 is Buy Now. It is a smaller research and education humanoid, often backordered, and it is not the same home product. The price gap and the status gap are both on /compare/neo-gamma-vs-unitree-g1. Every humanoid we track, including ones you cannot buy, is on /rankings/best-humanoid-robots.\n\nThis answer sits on /knowledge/price. Whether Tesla will sell Optimus Gen 2 at all is a different question, answered at /knowledge/can-you-buy-tesla-optimus. Figure 02 is already retired, so it is not the fallback if this pre-order is too rich. That case is at /knowledge/figure-02-retired-what-to-order. Open /wizard when price is only one of the filters you care about."
   },
   {
     "title": "Figure 02 is retired. What can you order?",
@@ -608,5 +608,109 @@
       }
     ],
     "content": "FIDI is the feeding robot from Semi Robotics in Poland. The waitlist status is the card on this page. The only country on the catalog row is Poland. The English company page and the Polish company page both introduce FIDI as a smart feeding robot for people who cannot eat on their own. Neither page prints a price. Neither page shows a cart, a ship date, or a monthly plan. Until a store exists, there is nothing to buy.\n\n## One job at the table\n\nFIDI is a feeding robot. The company pages say mealtime should happen at the person's own pace, and that the robot takes the spoon work off a caregiver so they can sit and talk. They do not describe a consumer package, a color, or a delivery week. The catalog calls it a tabletop arm for someone who cannot eat independently. It does not walk the house. It does not chat the way a companion robot does.\n\nThe pages you can open today are explanations, not a shop. They do not name a euro price, a zloty price, or a deposit. The catalog price stays on the robot row, and the status stays waitlist until that row changes. If Semi Robotics later prints a price, this page will not paste it into the prose.\n\n## ElliQ is the one you can start\n\nElliQ is a different machine. It is a desktop companion on a US membership, not an arm that feeds you. Its catalog price is the ElliQ row when you open that robot, and the membership page bills a start fee plus a plan. That page is at /knowledge/what-does-elliq-cost. The pair is /compare/elliq-vs-fidi. One is a waitlist feeding arm with no sticker. The other is a lease you can begin in the United States. They share an elder-care shelf and almost nothing else. FIDI does not chat as a companion and does not walk the house. ElliQ does not lift a spoon.\n\nDoova is the other senior robot that is still not for sale. That case is at /knowledge/is-doova-for-sale. Elder-care rows, including waitlist and buy-now, are on /rankings/best-elder-care-robots. This page is with the other cart answers at /knowledge/buying. Open /wizard if the person who will use the robot needs something that can start this month. A waitlist in Poland is not that start. The wizard will not invent a FIDI checkout that the company pages do not have."
+  },
+  {
+    "title": "Does aibo need a subscription?",
+    "slug": "does-aibo-need-a-subscription",
+    "description": "Yes for full My aibo features. New US aibo units include three years of the AI Cloud Plan. Renewal is sold separately after that.",
+    "summary": "Full My aibo features need the AI Cloud Plan. A new aibo includes three years. After that you buy a renewal code from Sony.",
+    "shortAnswer": "Yes for the full experience. Sony says the AI Cloud Plan is required to enjoy all My aibo features, learning, and memory. A new aibo includes three years from delivery. After that you renew with a separate activation code. Without an active plan, many smart features stop.",
+    "category": "price",
+    "visual": "catalog",
+    "publishedAt": "2026-12-06T19:40:00.000Z",
+    "updatedAt": "2026-12-06T19:40:00.000Z",
+    "robotSlugs": [
+      "aibo-ers1000",
+      "vector-2"
+    ],
+    "compareSlug": "loona-vs-vector-2",
+    "rankingSlug": "best-robot-pets",
+    "sources": [
+      {
+        "label": "aibo AI Cloud Plan",
+        "url": "https://us.aibo.com/feature/ai.html"
+      },
+      {
+        "label": "Sony aibo ERS-1000 product page",
+        "url": "https://electronics.sony.com/more/aibo/p/ers1000"
+      },
+      {
+        "label": "aibo AI Cloud Plan Renewal",
+        "url": "https://electronics.sony.com/more/aibo/p/ercsm12"
+      },
+      {
+        "label": "Vector membership help",
+        "url": "https://support.anki.bot/article/344-all-about-memberships"
+      }
+    ],
+    "content": "Sony's aibo is not a one-time box that stays fully smart forever. The hardware and the AI Cloud Plan travel together. Sony's cloud page says you need the plan to begin the aibo journey, and that the plan is required to enjoy all the features of an aibo. The US product page repeats the same rule for the My aibo app: aibo plus the AI Cloud Plan, the app, and a major credit card.\n\n## The plan unlocks\n\nThe AI Cloud Plan is the usage agreement for cloud service and mobile communications. It lets aibo exchange data with Sony's servers, store memories of what it has seen and heard, and grow a personality over time. Subscribers can upload photos and other data, talk to aibo through the My aibo app, and keep a mobile connection when Wi-Fi is weak or aibo is away from home, without a separate data bill from Sony's side. The plan starts on the day aibo is delivered. Fees paid are non-refundable. The SIM in aibo is only for aibo.\n\nSony is clear that this is not an optional add-on at checkout for a new unit. You do not buy a separate activation code when you buy aibo, because the first three years are included. That is the stretch that matters for most shoppers who are deciding whether the long-term cloud cost is acceptable.\n\n## After the included years\n\nWhen the included plan ends, growth, My aibo access, firmware updates, and cloud memory stay tied to a renewal. Sony sells a twelve-month renewal as its own product. You buy an activation code on the Sony Electronics store, receive it by email, and redeem it on Sony's activation site. Codes expire if you leave them unused for twelve months after the email. You cannot stack two or more codes on one aibo. HomeBotRadar does not paste the renewal sticker into this prose. The renewal product page is the place to read the current charge.\n\nWithout an active plan, aibo can still move and do some on-device tricks, but the cloud features that make the product feel alive drop away. Treat that as a soft brick for the app experience, not as a fully offline pet that matches the marketing videos.\n\n## Vector is a different membership\n\nVector 2.0 is the other catalog desk pet that sells voice behind a paid plan. Digital Dream Labs memberships cover Hey Vector and the AI backends. Alexa and basic rolling can survive without that plan, which is a different cut than Sony's aibo rule. The compare that sits next to Vector in the index is /compare/loona-vs-vector-2. Loona's core pet play is not sold as a Vector-style membership. aibo belongs with the pet ranking at /rankings/best-robot-pets, and with the other money questions at /knowledge/price.\n\nOpen /wizard when you care more about companionship than about which brand owns the cloud. The catalog row on this page is the live hardware sticker and status for aibo. The store can show a different checkout or a promo. Do not treat either number as a forever cloud cost."
+  },
+  {
+    "title": "Where does aibo ship?",
+    "slug": "where-does-aibo-ship",
+    "description": "Sony sells aibo for US buyers with Illinois and Baltimore blocked. The catalog also lists Japan. International freight forwarders are out.",
+    "summary": "US store shipping, with Illinois and Baltimore blocked. Japan stays on the catalog country list. Sony does not ship aibo internationally from the US store.",
+    "shortAnswer": "From Sony's US store, aibo ships inside the United States with hard blocks for Illinois and Baltimore, Maryland. Residents there may use My aibo only as non-registered app users. The catalog also lists Japan. The US store does not ship internationally or to freight forwarders.",
+    "category": "shipping",
+    "visual": "places",
+    "publishedAt": "2026-12-06T19:41:00.000Z",
+    "updatedAt": "2026-12-06T19:41:00.000Z",
+    "robotSlugs": [
+      "aibo-ers1000",
+      "loona"
+    ],
+    "compareSlug": "loona-vs-vector-2",
+    "rankingSlug": "best-robot-pets",
+    "sources": [
+      {
+        "label": "Sony Electronics terms and conditions",
+        "url": "https://electronics.sony.com/terms-conditions"
+      },
+      {
+        "label": "aibo End User Agreement",
+        "url": "https://us.aibo.com/terms/aibo-agreement.html"
+      },
+      {
+        "label": "Sony aibo ERS-1000 product page",
+        "url": "https://electronics.sony.com/more/aibo/p/ers1000"
+      },
+      {
+        "label": "Loona Petbot",
+        "url": "https://keyirobot.com/en-us/products/petbot"
+      }
+    ],
+    "content": "aibo is a regional product, not a global cart. HomeBotRadar's catalog country chips for aibo list the United States and Japan. The live US checkout rules are stricter than a simple country flag. Sony's store terms and the aibo user agreement both spell out who may buy and where the robot may be used.\n\n## United States rules that block a cart\n\nSony Electronics says aibo is not for sale or use in Illinois or in Baltimore, Maryland, and that it may not be purchased by or shipped to purchasers or residents in those places. The terms list the Baltimore ZIP codes that count as blocked. Residents of Illinois and Baltimore may still open My aibo as non-registered users, but the robot and the related services are not available for sale or use there. The End User Agreement ties eligibility to people who are at least thirteen and who live in the United States of America, excluding Illinois and Baltimore.\n\nThat is a legal and shipping gate, not a soft suggestion. If your address sits in a blocked ZIP, the US store will not complete a normal home delivery. Sales are also framed as final on aibo listings. Plan the purchase as a keep-it decision, not a try-and-return gadget.\n\n## US store limits\n\nSony's general electronics terms say the company does not ship internationally, including through freight forwarders, and may refuse certain US locations even when the state is allowed. It also refuses PO Boxes and third-party mailbox services. Those rules sit next to the aibo-specific Illinois and Baltimore ban. A shopper outside the United States should not expect the US electronics.sony.com cart to act as a worldwide exporter for aibo.\n\nJapan remains on the catalog country list because Sony has sold aibo there through its own channels. Treat Japan as a separate market, not as proof that the US store will ship across the Pacific. Stock, color, and cloud plan details can differ by region. When Japan store copy changes, the robot page and Radar Feed are where HomeBotRadar records the move.\n\n## Loona as a wider pet cart\n\nLoona is the wheeled pet people often put next to aibo when they want something smaller and easier to order in more countries. The catalog country list for Loona is wider than aibo's US-plus-Japan cut. That is the practical gap behind /compare/loona-vs-vector-2 for desk and pet shoppers, even though aibo itself is not in that pair. Pet rows you can order sit on /rankings/best-robot-pets. Shipping questions as a set live under /knowledge/shipping.\n\nOpen /wizard if the real filter is \"pet that can reach my door,\" not \"Sony brand only.\" The country chips on this page mirror the catalog row. They are not a promise that every US ZIP clears checkout."
+  },
+  {
+    "title": "Can you still buy Moxie?",
+    "slug": "can-you-still-buy-moxie",
+    "description": "No. Moxie Robots says new hardware is not for sale. Cloud support for owners is winding down on a published sunset date.",
+    "summary": "You cannot buy a new Moxie. The maker says robots are no longer for sale. Existing owners face a server sunset date on the support page.",
+    "shortAnswer": "No. Moxie Robots, Inc. says Moxie robots are no longer available for sale. The company is sunsetting the product. Existing owners still see support copy on the site, including a June 30, 2026 server connection date. Treat Moxie as a legacy unit, not a new cart.",
+    "category": "buying",
+    "visual": "cards",
+    "publishedAt": "2026-12-06T19:42:00.000Z",
+    "updatedAt": "2026-12-06T19:42:00.000Z",
+    "robotSlugs": [
+      "moxie",
+      "emo-companion"
+    ],
+    "compareSlug": "emo-companion-vs-vector-2",
+    "rankingSlug": "best-companion-robots",
+    "sources": [
+      {
+        "label": "Moxie Robots help and support",
+        "url": "https://moxierobots.com/contact"
+      },
+      {
+        "label": "Moxie Terms of Service",
+        "url": "https://moxierobots.com/terms"
+      },
+      {
+        "label": "Living AI EMO",
+        "url": "https://living.ai/emo/"
+      }
+    ],
+    "content": "You cannot order a new Moxie the way you order a desk companion today. HomeBotRadar keeps the Embodied Moxie row as discontinued. The company that now runs the brand says the same thing in plain language: Moxie robots are no longer available for sale, and support continues for people who already own one.\n\n## Moxie Robots on the record\n\nEmbodied, the original maker, shut down. Moxie Robots, Inc. acquired the rights and restarted cloud service for eligible hardware. On the help page, the team answers \"Are Moxie robots available for sale?\" with a short no. The same page says the product is being sunset. The notice names June 30, 2026 as the date when connection to the company's servers ends, subscriptions cancel automatically, and owners are pointed toward OpenMoxie for serverless use after that. Older FAQ lines on the same page still talk about a paid Sunlight cloud fee. That lower copy conflicts with the dated sunset notice. HomeBotRadar treats the sunset letter as the controlling status for new shoppers, and does not treat those older fee lines as an offer to buy a working new robot.\n\nEligibility for the remaining cloud window depends on firmware. The help flow asks owners to open Diagnostics in the app and show a QR code. Units need a September 2022 firmware build or newer. Robots that missed that update see sad news in the app. The battery is not sold as a user-replaceable part. The original charger matters for the projector and normal function. None of that turns a used listing into a safe first-time buy without a live demo from the seller.\n\n## The catalog sticker is not a cart\n\nThe catalog sticker is the last hardware figure HomeBotRadar tracked, not a live cart. Status is discontinued. There is no waitlist and no return-to-store date for new bodies. If you see a Moxie on a secondhand market, you are buying someone else's hardware plus whatever software path still works after the sunset. That is a different product from the companion ads families saw when Embodied was selling new units.\n\n## Companions you can still order\n\nIf the search is a small social robot with a cart, start with EMO. It is Buy Now on the catalog, stays on a desk, and does not use the Moxie cloud. Vector 2.0 is another desk companion with its own membership rules, covered at /knowledge/does-vector-need-a-subscription. The indexable pair for those desk pets is /compare/emo-companion-vs-vector-2. Companion rows as a set sit on /rankings/best-companion-robots. Other cart questions live under /knowledge/buying.\n\nOpen /wizard when you want a kid or elder companion that still has a checkout. Moxie stays on HomeBotRadar so owners and researchers can see the discontinued flag next to robots that still ship."
   }
 ]

@@ -16,7 +16,8 @@ export type RankingListKey =
   | "apartment"
   | "companion"
   | "assistant"
-  | "under1000";
+  | "under1000"
+  | "mobile";
 
 export interface RankingFaq {
   q: string;
@@ -158,6 +159,10 @@ export function robotsForRanking(list: RankingListKey): Robot[] {
         return price !== null && price < 1000;
       })
       .sort(byScore);
+  }
+
+  if (list === "mobile") {
+    return robots.filter((robot) => robot.type === "mobile").sort(byScore);
   }
 
   return robots.filter(isBuyable).sort(byScore);

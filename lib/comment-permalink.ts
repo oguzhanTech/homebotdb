@@ -1,5 +1,5 @@
-import { siteConfig } from "@/config/site";
+import { absolutePageUrl } from "@/lib/site-url";
 
 export function commentPermalink(pagePath: string, commentId: string): string {
-  return `${siteConfig.url}${pagePath}#comment-${commentId}`;
+  return `${absolutePageUrl(pagePath)}#comment-${commentId}`;
 }

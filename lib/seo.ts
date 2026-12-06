@@ -10,6 +10,22 @@ import { isNewsUpdate } from "@/types/update";
 import type { Comment, CommentTarget } from "@/types/comment";
 import { commentPermalink } from "@/lib/comment-permalink";
 import { groupCommentsByThread } from "@/lib/data/comments";
+import {
+  buildRobotSeoDescription,
+  buildRobotSeoTitle,
+} from "@/lib/robot-seo";
+import {
+  absoluteAssetUrl,
+  absolutePageUrl,
+  pageUrlWithFragment,
+} from "@/lib/site-url";
+
+export { absoluteAssetUrl, absolutePageUrl } from "@/lib/site-url";
+export {
+  buildRobotSeoDescription,
+  buildRobotSeoTitle,
+  getRobotDisplayName,
+} from "@/lib/robot-seo";
 
 function markdownToPlainText(markdown: string): string {
   return markdown
@@ -19,13 +35,6 @@ function markdownToPlainText(markdown: string): string {
     .replace(/[*_~`]/g, "")
     .replace(/\s+/g, " ")
     .trim();
-}
-
-function absoluteUrl(path: string): string {
-  if (path.startsWith("http")) return path;
-  const base = siteConfig.url.replace(/\/$/, "");
-  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
-  return `${base}${normalizedPath}`;
 }
 
 function canonicalPath(path: string = ""): string {
@@ -74,8 +83,8 @@ export function buildPageMetadata({
 
 export function buildRobotMetadata(robot: Robot): Metadata {
   return buildPageMetadata({
-    title: `${robot.name} — ${robot.brand}`,
-    description: robot.shortDescription,
+    title: buildRobotSeoTitle(robot),
+    description: buildRobotSeoDescription(robot),
     path: `/robots/${robot.slug}`,
     image: getPrimaryRobotImage(robot) || siteConfig.defaultOgImage,
   });
@@ -122,76 +131,63 @@ export function buildCompareFaqJsonLd(robots: Robot[], answer: string) {
         },
       },
     ],
-    url: absoluteUrl(pagePath),
+    url: absolutePageUrl(pagePath),
   };
 }
 
-export function buildUpdateMetadata(update: Update): Metadata {
+export function buildUpdateMetadata(
+  update: Update,
+  options?: { indexable?: boolean },
+): Metadata {
   const author = getEditorById(update.authorId);
   const image = getUpdateCoverImage(update)
     ? getAbsoluteUpdateCoverImage(update)
     : undefined;
 
-  return buildPageMetadata({
+  const metadata = buildPageMetadata({
     title: update.title,
     description: update.summary,
     path: getUpdatePublicPath(update),
     authors: [{ name: author.name }],
     image,
   });
-}
 
-function parseOfferPrice(price: string): number | undefined {
-  const numeric = price.replace(/[^0-9.]/g, "");
-  if (!numeric || numeric === ".") return undefined;
-  const value = Number(numeric);
-  if (!Number.isFinite(value) || value <= 0) return undefined;
-  return value;
-}
-
-function buildRobotOffer(robot: Robot) {
-  if (
-    robot.commercialStatus !== "buy_now" &&
-    robot.commercialStatus !== "pre_order"
-  ) {
-    return undefined;
+  if (options?.indexable === false) {
+    return {
+      ...metadata,
+      robots: { index: false, follow: true },
+    };
   }
 
-  const price = parseOfferPrice(robot.price);
-  if (price == null) return undefined;
-
-  return {
-    "@type": "Offer",
-    price,
-    priceCurrency: "USD",
-    availability:
-      robot.commercialStatus === "buy_now"
-        ? "https://schema.org/InStock"
-        : "https://schema.org/PreOrder",
-  };
+  return metadata;
 }
 
+/**
+ * Catalog profile JSON-LD. HomeBotRadar is a reference database, not a storefront:
+ * no Product / Offer markup (avoids merchant-listing and product-snippet seller rules).
+ * Visible prices stay in the HTML catalog only.
+ */
 export function buildRobotJsonLd(robot: Robot) {
-  const pageUrl = `${siteConfig.url}/robots/${robot.slug}`;
+  const pagePath = `/robots/${robot.slug}`;
+  const pageUrl = absolutePageUrl(pagePath);
   return {
     "@context": "https://schema.org",
-    "@type": "Product",
-    "@id": `${pageUrl}#product`,
+    "@type": "Thing",
+    "@id": pageUrlWithFragment(pagePath, "robot"),
     name: robot.name,
     description: robot.shortDescription,
     brand: { "@type": "Brand", name: robot.brand },
     image: getPrimaryRobotImage(robot)
-      ? absoluteUrl(getPrimaryRobotImage(robot)!)
+      ? absoluteAssetUrl(getPrimaryRobotImage(robot)!)
       : undefined,
     url: pageUrl,
-    offers: buildRobotOffer(robot),
   };
 }
 
 export function buildNewsArticleJsonLd(update: Update) {
   const author = getEditorById(update.authorId);
   const pagePath = getUpdatePublicPath(update);
-  const pageUrl = absoluteUrl(pagePath);
+  const pageUrl = absolutePageUrl(pagePath);
   const imageUrl = getAbsoluteUpdateCoverImage(update);
   const articleBody = markdownToPlainText(
     `${update.summary}\n\n${update.content}`,
@@ -200,7 +196,7 @@ export function buildNewsArticleJsonLd(update: Update) {
   return {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
-    "@id": `${pageUrl}#article`,
+    "@id": pageUrlWithFragment(pagePath, "article"),
     headline: update.title,
     description: update.summary,
     articleBody,
@@ -212,12 +208,7 @@ export function buildNewsArticleJsonLd(update: Update) {
     },
     image: [imageUrl],
     publisher: {
-      "@type": "Organization",
-      name: siteConfig.name,
-      logo: {
-        "@type": "ImageObject",
-        url: absoluteUrl(siteConfig.defaultOgImage),
-      },
+      "@id": pageUrlWithFragment("/", "organization"),
     },
     mainEntityOfPage: {
       "@type": "WebPage",
@@ -238,27 +229,79 @@ export function buildBreadcrumbJsonLd(
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: `${siteConfig.url}${item.path}`,
+      item: absolutePageUrl(item.path),
     })),
   };
 }
 
+export function buildOrganizationJsonLd() {
+  const homeUrl = absolutePageUrl("/");
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": pageUrlWithFragment("/", "organization"),
+    name: siteConfig.name,
+    alternateName: [...siteConfig.organization.alternateName],
+    url: homeUrl,
+    logo: {
+      "@type": "ImageObject",
+      url: absoluteAssetUrl(siteConfig.organization.logo),
+    },
+    sameAs: [...siteConfig.organization.sameAs],
+  };
+}
+
 export function buildWebsiteJsonLd() {
+  const homeUrl = absolutePageUrl("/");
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": pageUrlWithFragment("/", "website"),
     name: siteConfig.name,
-    url: siteConfig.url,
+    url: homeUrl,
     description: siteConfig.description,
+    publisher: {
+      "@id": pageUrlWithFragment("/", "organization"),
+    },
     potentialAction: {
       "@type": "SearchAction",
-      target: `${siteConfig.url}/robots/?q={search_term_string}`,
+      target: `${absolutePageUrl("/robots")}?q={search_term_string}`,
       "query-input": "required name=search_term_string",
     },
   };
 }
 
-function buildCommentJsonLdNode(comment: Comment, pagePath: string) {
+function commentAuthorUrl(comment: Comment): string {
+  // No public profile pages yet. Editors point at About; guests at the site home.
+  return comment.isAdmin
+    ? absolutePageUrl("/about")
+    : absolutePageUrl("/");
+}
+
+type CommentJsonLdNode = {
+  "@type": "Comment";
+  "@id": string;
+  url: string;
+  text: string;
+  datePublished: string;
+  author: {
+    "@type": "Person";
+    name: string;
+    url: string;
+    affiliation?: {
+      "@type": "Organization";
+      name: string;
+      url: string;
+    };
+  };
+  comment?: CommentJsonLdNode[];
+};
+
+function buildCommentJsonLdNode(
+  comment: Comment,
+  pagePath: string,
+  nestedComments: CommentJsonLdNode[] = [],
+): CommentJsonLdNode {
   const url = commentPermalink(pagePath, comment.id);
   return {
     "@type": "Comment",
@@ -269,10 +312,18 @@ function buildCommentJsonLdNode(comment: Comment, pagePath: string) {
     author: {
       "@type": "Person",
       name: comment.authorName,
+      url: commentAuthorUrl(comment),
       ...(comment.isAdmin
-        ? { affiliation: { "@type": "Organization", name: siteConfig.name } }
+        ? {
+            affiliation: {
+              "@type": "Organization",
+              name: siteConfig.name,
+              url: absolutePageUrl("/"),
+            },
+          }
         : {}),
     },
+    ...(nestedComments.length > 0 ? { comment: nestedComments } : {}),
   };
 }
 
@@ -291,13 +342,14 @@ export function buildDiscussionJsonLd({
 }) {
   if (comments.length === 0) return null;
 
-  const pageUrl = `${siteConfig.url}${pagePath}`;
   const { topLevel, repliesByParent } = groupCommentsByThread(comments);
 
-  const discussionComments = topLevel.flatMap((comment) => {
+  const discussionComments = topLevel.map((comment) => {
     const replies = repliesByParent.get(comment.id) ?? [];
-    return [comment, ...replies].map((entry) =>
-      buildCommentJsonLdNode(entry, pagePath),
+    return buildCommentJsonLdNode(
+      comment,
+      pagePath,
+      replies.map((reply) => buildCommentJsonLdNode(reply, pagePath)),
     );
   });
 
@@ -309,8 +361,8 @@ export function buildDiscussionJsonLd({
 
   const aboutId =
     target.type === "robot"
-      ? `${pageUrl}#product`
-      : `${pageUrl}#article`;
+      ? pageUrlWithFragment(pagePath, "robot")
+      : pageUrlWithFragment(pagePath, "article");
 
   return {
     "@context": "https://schema.org",
@@ -321,10 +373,11 @@ export function buildDiscussionJsonLd({
     datePublished,
     author: {
       "@type": "Organization",
+      "@id": pageUrlWithFragment("/", "organization"),
       name: siteConfig.name,
-      url: siteConfig.url,
+      url: absolutePageUrl("/"),
     },
-    url: `${pageUrl}#comments`,
+    url: pageUrlWithFragment(pagePath, "comments"),
     about: {
       "@id": aboutId,
     },

@@ -7,7 +7,6 @@ import {
   getRobots,
 } from "@/lib/data/repository";
 import { getRankings } from "@/lib/rankings";
-import { getSocialFeedItems } from "@/lib/data/social-feed";
 import { TopBar } from "@/components/layout/TopBar";
 import { DashboardSpotlight } from "@/components/robot/DashboardSpotlight";
 import { HomeDashboard } from "@/components/home/HomeDashboard";
@@ -27,7 +26,6 @@ export default async function HomePage() {
   const latestUpdates = getLatestUpdates(6);
   const newsUpdates = getNewsUpdates(4);
   const rankings = getRankings();
-  const socialFeed = getSocialFeedItems();
 
   return (
     <main className="min-w-0 px-3.5 py-5 sm:px-7 sm:py-7">
@@ -44,17 +42,17 @@ export default async function HomePage() {
 
       <HomeDashboard robots={robots} />
 
-      <NewsSection updates={newsUpdates} />
-
       <RankingsHome articles={rankings} />
 
-      <SocialSignalSection items={socialFeed} />
+      <NewsSection updates={newsUpdates} />
 
       <UpdatesSection
         title={uiCopy.homepage.radarFeedEyebrow}
         heading={uiCopy.homepage.latestRobotUpdates}
         updates={latestUpdates}
       />
+
+      {siteConfig.features.socialFeed ? <SocialSignalSection /> : null}
 
       {siteConfig.features.emailSubscription ? (
         <div className="mt-10">

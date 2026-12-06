@@ -1,6 +1,7 @@
 import { siteConfig } from "@/config/site";
 import { getRobotBySlug } from "@/lib/data/repository";
 import { getPrimaryRobotImage } from "@/lib/robot-images";
+import { absoluteAssetUrl } from "@/lib/site-url";
 import type { Update } from "@/types/update";
 import { isNewsUpdate } from "@/types/update";
 
@@ -22,7 +23,5 @@ export function getUpdateCoverImage(update: Update): string | undefined {
 
 export function getAbsoluteUpdateCoverImage(update: Update): string {
   const cover = getUpdateCoverImage(update);
-  if (!cover) return `${siteConfig.url}${siteConfig.defaultOgImage}`;
-  if (cover.startsWith("http")) return cover;
-  return `${siteConfig.url}${cover}`;
+  return absoluteAssetUrl(cover ?? siteConfig.defaultOgImage);
 }

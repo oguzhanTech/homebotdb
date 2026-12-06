@@ -5,6 +5,7 @@ import {
 } from "@/lib/data/repository";
 import { buildUpdateMetadata, buildBreadcrumbJsonLd, buildNewsArticleJsonLd } from "@/lib/seo";
 import { getUpdatePublicPath } from "@/lib/update-paths";
+import { isNewsSlugIndexable } from "@/data/news-index";
 import { isNewsUpdate } from "@/types/update";
 import { TopBar } from "@/components/layout/TopBar";
 import { UpdateDetailArticle } from "@/components/update/UpdateDetailArticle";
@@ -22,7 +23,9 @@ export async function generateMetadata({ params }: PageProps) {
   const { slug } = await params;
   const update = getUpdateBySlug(slug);
   if (!update || !isNewsUpdate(update.type)) return {};
-  return buildUpdateMetadata(update);
+  return buildUpdateMetadata(update, {
+    indexable: isNewsSlugIndexable(slug),
+  });
 }
 
 export default async function NewsDetailPage({ params }: PageProps) {

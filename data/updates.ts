@@ -2,6 +2,90 @@ import type { Update } from "@/types/update";
 
 export const updates: Update[] = [
   {
+    id: "upd-087",
+    title: "Casio Moflin is $429 in the US",
+    slug: "moflin-added-to-catalog",
+    type: "data_update",
+    authorId: "maya-chen",
+    robotSlug: "moflin",
+    summary:
+      "Casio's US store still lists Moflin at $429 for Pink, Gold, and Silver. Pink joined the lineup October 1, 2026.",
+    content:
+      "Casio's US Moflin store still lists $429 for Pink, Gold, and Silver. Pink (PE-M11PK) joined that cart on October 1, 2026.\n\nMoflin is a palm-sized furry companion with Emotional AI, about 9 cm tall and 260 g, roughly 5 hours of use and a 3.5-hour charge in the included bed. Specs come from Casio's PE-M11 manual. Bluetooth pairs with the MofLife app. There is no walking mode.\n\naibo is the other brand-store pet companion you can buy today. Compare them on /compare/aibo-ers1000-vs-moflin. Confirm color stock on casio.com/us/moflin before you treat $429 as live.",
+    coverImage: "/images/updates/moflin-added-to-catalog.jpg",
+    sourceUrl: "https://www.casio.com/us/moflin/",
+    createdAt: "2026-12-06T20:10:00Z",
+    updatedAt: "2026-12-06T20:10:00Z",
+  },
+  {
+    id: "upd-086",
+    title: "Moxie Sunlight ended June 30",
+    slug: "moxie-sunlight-ended-june-30",
+    type: "availability_update",
+    authorId: "maya-chen",
+    robotSlug: "moxie",
+    summary:
+      "Moxie Robots said company servers and Sunlight subscriptions ended June 30, 2026. Hardware is still not for sale.",
+    content:
+      "The Help and Support page on moxierobots.com still carries the sunset notice: company servers stayed up through June 30, 2026, then subscriptions cancelled automatically. After that date the company points owners at OpenMoxie for local operation.\n\nNew units were already gone. The last retail MSRP stays $799 for history. Older FAQ lines that still advertise Sunlight at $29.99 a month conflict with the dated sunset, so they are not a live plan.\n\nIf you already own a Moxie, treat cloud features as finished unless you run OpenMoxie yourself. Start at moxierobots.com/contact before you buy a used unit expecting a working cloud brain.",
+    coverImage: "/images/updates/moxie-sunlight-ended-june-30.jpg",
+    change: { label: "Cloud", from: "Sunlight paid", to: "Ended Jun 30, 2026" },
+    sourceUrl: "https://moxierobots.com/contact",
+    createdAt: "2026-12-06T19:40:00Z",
+    updatedAt: "2026-12-06T19:40:00Z",
+  },
+  {
+    id: "upd-085",
+    title: "Buddy PRO Europe quote is €2,500",
+    slug: "buddy-pro-europe-quote-is-2500",
+    type: "price_update",
+    authorId: "maya-chen",
+    robotSlug: "buddy",
+    summary:
+      "Blue Frog's Europe quote still lists Buddy PRO + Multi-Apps at €2,500 ex-tax. The old $4,890 US list is not a live cart.",
+    content:
+      "Blue Frog's online Europe quote still shows Buddy PRO + Multi-Apps at €2,500 ex-tax, plus €480 a year for updates and support. Optional SDK access is €360 a year. Prices exclude shipping and are marked valid for Europe only.\n\nHomeBotRadar had been showing $4,890+ from a Wellbots US listing that stayed 404. The catalog price now follows the live EU quote instead of that dead dollar figure.\n\nElliQ is the US elder companion you can lease today. Check m.bluefrogrobotics.com/online-quote before you budget a US sticker that is not on a cart.",
+    coverImage: "/images/updates/buddy-pro-europe-quote-is-2500.jpg",
+    change: { label: "Price", from: "$4,890+", to: "€2,500+" },
+    sourceUrl: "https://m.bluefrogrobotics.com/online-quote/",
+    createdAt: "2026-12-06T19:35:00Z",
+    updatedAt: "2026-12-06T19:35:00Z",
+  },
+  {
+    id: "upd-084",
+    title: "IRON mass production is January 2027",
+    slug: "iron-mass-production-january-2027",
+    type: "data_update",
+    authorId: "oguzhan-aydin",
+    robotSlug: "xpeng-iron",
+    summary:
+      "XPENG's AI Day pressroom moves hardware mass production to January 2027. Height and weight enter the table as unconfirmed 170 cm / 62 kg.",
+    content:
+      "The November 25 AI Day English pressroom note says XPENG IRON hardware mass production is scheduled for January 2027. Store-assistant training in XPENG shops starts in Q1 2027, with a public commercial push aimed at Q2. The older catalog line still said mass production by the end of 2026.\n\nCN EV Post and Gasgoo coverage of the same event put IRON at 170 cm and 62 kg. Those numbers are not on the English pressroom page, so they land in the table as unconfirmed. Sensors now list 3D vision, 360-degree perception, and 1,500-plus tactile points from the official note. Readiness moves from 74 to 78. Reality moves from 60 to 68.\n\nHe Xiaopeng told TechNode the robot would cost over RMB 300,000, about $45,000. That estimate replaces Unknown. There is still no cart. Unitree G1 is the biped you can order today if a shippable machine is the actual job.",
+    coverImage: "/images/updates/iron-mass-production-january-2027.jpg",
+    change: { label: "Mass production", from: "End of 2026", to: "January 2027" },
+    sourceUrl: "https://www.xpeng.com/pressroom/news/01a22a694384a1e838d68a02a211027c",
+    createdAt: "2026-12-06T19:30:00Z",
+    updatedAt: "2026-12-06T19:30:00Z",
+  },
+  {
+    id: "upd-083",
+    title: "LOVOT 3.0 cha is ¥599,500",
+    slug: "lovot-3-cha-is-4000",
+    type: "price_update",
+    authorId: "maya-chen",
+    robotSlug: "lovot",
+    summary:
+      "lovot.life now lists LOVOT 3.0 cha at ¥599,500 (~$4,000). The next official hike is ¥649,000 on January 13, 2027.",
+    content:
+      "The Japan pricing page lists LOVOT 3.0 cha at ¥599,500 tax included. That is the post-October 26 band. HomeBotRadar still had $3,850+ from the older ¥577,500 list.\n\nGROOVE X says the next body hike lands on January 13, 2027 at ¥649,000. LOVOT 2.0 stays ¥449,900. Care still starts at ¥9,900 a month.\n\naibo is the other Japan pet companion with a public storefront. Confirm the yen figure on lovot.life/pricing before you convert to dollars.",
+    coverImage: "/images/updates/lovot-3-cha-is-4000.jpg",
+    change: { label: "Price", from: "$3,850+", to: "$4,000+" },
+    sourceUrl: "https://lovot.life/pricing",
+    createdAt: "2026-12-06T19:25:00Z",
+    updatedAt: "2026-12-06T19:25:00Z",
+  },
+  {
     id: "upd-082",
     title: "Mobo pre-order is a $99 deposit",
     slug: "mobo-added-to-catalog",

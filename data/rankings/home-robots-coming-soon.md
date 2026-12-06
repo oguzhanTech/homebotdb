@@ -2,9 +2,9 @@
 title: "Home robots coming soon in 2026"
 slug: home-robots-coming-soon
 description: "Every Coming Soon robot in the catalog, ordered by readiness plus reality. None of them has a checkout. Optimus Gen 2 is not a store price."
-summary: "Four robots marked Coming Soon. XPENG IRON leads the scores. Optimus Gen 2 is on the list, and the $20,000 to $30,000 band is an estimate."
+summary: "Four robots marked Coming Soon. XPENG IRON leads the scores at a $45,000+ estimate. Optimus Gen 2 sits in a $20,000 to $30,000 estimate band."
 publishedAt: 2026-11-10T19:14:00Z
-updatedAt: 2026-11-10T19:14:00Z
+updatedAt: 2026-12-06T20:00:00Z
 list: coming
 order: 7
 compareSlugs:
@@ -19,11 +19,11 @@ faqs:
     a: "Unitree G1 is Buy Now at $13,500. NEO Gamma is a $20,000 pre-order. Both are on the humanoid list, not on this one."
 ---
 
-None of these robots has a cart. XPENG IRON leads the Coming Soon set on the two scores added together. Optimus Gen 2 is on the list, and the $20,000 to $30,000 band is an estimate, not a shop price.
+None of these robots has a cart. XPENG IRON leads the Coming Soon set on the two scores added together. The catalog shows $45,000+ as an estimate from He Xiaopeng's RMB 300,000-plus floor, not a shop price. Optimus Gen 2 is on the list, and the $20,000 to $30,000 band is also an estimate.
 
 ## XPENG IRON and Doova
 
-XPENG IRON is a humanoid with no public price. Doova is Tuya's wheeled companion for older adults who live alone, shown at IFA 2026, also with no price. A higher score here means we have more to check. It does not mean a ship date.
+XPENG IRON is a humanoid with no store MSRP. Hardware mass production is aimed at January 2027, with store training in Q1 and a public push aimed at Q2. Doova is Tuya's wheeled companion for older adults who live alone, shown at IFA 2026, also with no price. A higher score here means we have more to check. It does not mean a ship date.
 
 ## Optimus Gen 2 and CORLEO
 

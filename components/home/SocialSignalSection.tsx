@@ -1,44 +1,35 @@
 import Link from "next/link";
-import type { SocialFeedItem } from "@/types/social-feed";
 import { uiCopy } from "@/config/ui-copy";
-import { SocialFeedHomePreview } from "@/components/home/SocialFeedHomePreview";
 
 export function SocialSignalSection({
-  items,
   viewAllHref = "/feeds",
 }: {
-  items: SocialFeedItem[];
   viewAllHref?: string;
 }) {
-  if (items.length === 0) return null;
+  const copy = uiCopy.homepage.socialFeed;
 
   return (
     <section className="mt-10" aria-labelledby="social-signal-heading">
-      <div className="mb-4 flex items-end justify-between gap-3">
-        <div>
-          <div className="text-[11px] font-bold uppercase tracking-[0.14em] text-muted">
-            {uiCopy.homepage.socialFeed.eyebrow}
-          </div>
-          <h2
-            id="social-signal-heading"
-            className="mt-1 text-xl font-semibold tracking-tight"
-          >
-            {uiCopy.homepage.socialFeed.heading}
-          </h2>
+      <Link
+        href={viewAllHref}
+        className="group flex cursor-pointer flex-col rounded-[18px] border border-line bg-panel/82 p-5 shadow-card transition hover:-translate-y-0.5 hover:border-blue/35"
+      >
+        <div className="text-[11px] font-bold uppercase tracking-[0.14em] text-muted">
+          {copy.eyebrow}
         </div>
-        <Link
-          href={viewAllHref}
-          className="cursor-pointer shrink-0 text-xs font-bold uppercase tracking-wider text-blue"
+        <h2
+          id="social-signal-heading"
+          className="mt-1 text-xl font-semibold tracking-tight text-ink group-hover:text-blue"
         >
-          {uiCopy.homepage.socialFeed.viewAll}
-        </Link>
-      </div>
-
-      <SocialFeedHomePreview items={items} />
-
-      <p className="mt-3 text-[11px] text-muted">
-        {uiCopy.homepage.socialFeed.footerNote}
-      </p>
+          {copy.heading}
+        </h2>
+        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#565f6b]">
+          {copy.homeLead}
+        </p>
+        <span className="mt-4 text-xs font-bold uppercase tracking-wider text-blue">
+          {copy.viewAll}
+        </span>
+      </Link>
     </section>
   );
 }

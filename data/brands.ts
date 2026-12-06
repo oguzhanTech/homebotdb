@@ -287,4 +287,17 @@ export const brands: Brand[] = [
     logo: "/brands/aimoga.png",
     aliases: ["AiMOGA", "AiMOGA Robotics", "Chery AiMOGA"],
   },
+  {
+    id: "casio",
+    name: "Casio",
+    logo: "/brands/casio.png",
+    aliases: [
+      "Casio",
+      "CASIO",
+      "Casio America",
+      "Casio America, Inc.",
+      "Casio Computer Co., Ltd.",
+      "CASIO COMPUTER CO., LTD.",
+    ],
+  },
 ];

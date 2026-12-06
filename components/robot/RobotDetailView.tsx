@@ -13,6 +13,7 @@ import { useCompare } from "@/contexts/CompareContext";
 import { useFavorites } from "@/contexts/FavoritesContext";
 import { getPurchaseUrl } from "@/lib/purchase";
 import { getRobotHeroStatusLabel } from "@/lib/robot-status";
+import { buildRobotSeoTitle } from "@/lib/robot-seo";
 import { getPrimaryRobotImage, getRobotImages } from "@/lib/robot-images";
 import { BrandLogo } from "@/components/brand/BrandLogo";
 import { RobotAvatar } from "./RobotAvatar";
@@ -120,7 +121,7 @@ export function RobotDetailView({
             <ShareButtons
               variant="subtle"
               showLabel={false}
-              title={`${robot.name} — ${robot.brand}`}
+              title={buildRobotSeoTitle(robot)}
               path={`/robots/${robot.slug}`}
               className="ml-auto shrink-0"
             />

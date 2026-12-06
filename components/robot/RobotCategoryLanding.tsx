@@ -21,8 +21,8 @@ export function buildCategoryPageMetadata(
   const count = getCategoryRobotCount(category);
 
   return buildPageMetadata({
-    title: `${category.title} Robots — ${siteConfig.name}`,
-    description: `${category.description} Browse ${count} tracked ${category.title.toLowerCase()} robots with specs, readiness scores, and availability.`,
+    title: `${category.title} | ${siteConfig.name}`,
+    description: `${category.description} Browse ${count} tracked robots with specs, readiness scores, and availability.`,
     path: `/robots/${category.slug}`,
   });
 }

@@ -14,7 +14,7 @@ export interface RobotCategoryHub {
 export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   {
     slug: "humanoid",
-    title: "Humanoid",
+    title: "Humanoid Robots",
     description: "Bipedal home and companion robots with arms and mobility.",
     icon: uiCopy.categoryMissionIcons.humanoid,
     filterType: "type",
@@ -22,7 +22,7 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   },
   {
     slug: "home-assistant",
-    title: "Home Assistant",
+    title: "Home Assistant Robots",
     description: "Robots built for daily help, presence, and household tasks.",
     icon: uiCopy.categoryMissionIcons.homeAssistant,
     filterType: "task",
@@ -30,7 +30,7 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   },
   {
     slug: "elder-care",
-    title: "Elder Care",
+    title: "Elder Care Robots",
     description: "Companions and assistants focused on aging in place.",
     icon: uiCopy.categoryMissionIcons.elderCare,
     filterType: "task",
@@ -38,7 +38,7 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   },
   {
     slug: "conversation",
-    title: "Conversation",
+    title: "Conversation Robots",
     description: "Social bots tuned for chat, memory, and emotional presence.",
     icon: uiCopy.categoryMissionIcons.conversation,
     filterType: "task",
@@ -46,15 +46,16 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   },
   {
     slug: "zoomorphic",
-    title: "Animal-like",
-    description: "Pet-form companions and zoomorphic desk robots.",
+    title: "Robot Pets & Animal-like Companions",
+    description:
+      "Robot pets and animal-like companions you can compare by price, readiness, and availability.",
     icon: uiCopy.categoryMissionIcons.zoomorphic,
     filterType: "type",
     filterValue: "zoomorphic",
   },
   {
     slug: "desktop",
-    title: "Desktop",
+    title: "Desktop Robots",
     description: "Tabletop assistants, kits, and compact desk companions.",
     icon: uiCopy.categoryMissionIcons.desktop,
     filterType: "type",

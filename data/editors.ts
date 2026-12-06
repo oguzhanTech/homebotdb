@@ -3,7 +3,7 @@ import type { Editor } from "@/types/editor";
 export const editors: Editor[] = [
   {
     id: "oguzhan-aydin",
-    name: "Oguzhan Aydin",
+    name: "Ozzy Aydin",
     role: "Spec & score updates",
     bio: "Tracks robot specs, readiness scores, and field confirmations for HomeBotRadar.",
     avatar: "/images/editors/oguzhan-aydin.png",

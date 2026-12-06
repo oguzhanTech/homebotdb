@@ -78,6 +78,8 @@ export const uiCopy = {
     socialFeed: {
       eyebrow: "On X",
       heading: "Social feed",
+      homeLead:
+        "Hand-picked posts from robot makers on X, with video. Open the full feed for embeds and robot links.",
       viewAll: "View all feeds",
       viewRobot: "View robot",
       readStory: "Read story",
@@ -97,6 +99,115 @@ export const uiCopy = {
       browseNews: "Browse news",
       browseUpdates: "Browse Radar Feed",
     },
+  },
+  about: {
+    pageTitle: "About HomeBotRadar",
+    pageDescription:
+      "Who builds HomeBotRadar, how we track home robots you can actually buy, how rankings stay independent, and how to send a correction.",
+    lead: "We track home and companion robots you can really order and bring home. Specs, prices, readiness, and checkout status in one place.",
+    teamHeading: "Who we are",
+    teamLead:
+      "Three editors keep the catalog, news, and Radar Feed current. Each person owns a clear beat.",
+    whyHeading: "Why this site exists",
+    whyBody1:
+      "Most robot coverage stops at the demo. We care about the next step: can you buy it, pre-order it, or are you still waiting on a waitlist?",
+    whyBody2:
+      "HomeBotRadar is a reference for shoppers and watchers who want plain facts on home humanoids, pets, desk companions, and care robots.",
+    dataHeading: "How we gather data",
+    dataBody1:
+      "We start with manufacturer product pages, order sheets, and official press notes. Then we check what secondary reporting repeats and what the store still shows.",
+    dataBody2:
+      "Prices and availability move. When a shop sticker disagrees with our catalog row, we keep the catalog figure on the page and say what the official page shows until we verify a change.",
+    independenceHeading: "Independence",
+    independenceBody1:
+      "There is no sponsored ranking. List order comes from catalog rules: readiness plus reality on best lists, confirmed price on the cheap list.",
+    independenceBody2:
+      "Brands do not pay for placement. Affiliate links, when present, do not move scores or sort order.",
+    correctionsHeading: "Corrections",
+    correctionsBodyBefore: "See a wrong price, status, or spec? Email",
+    correctionsBodyAfter:
+      ". We aim to fix verified errors within two business days and note the change in the Radar Feed when the catalog row moves.",
+    contactHeading: "Contact",
+    contactBody: "Questions, corrections, and press notes go to",
+    footerLabel: "About",
+    methodLinkLabel: "Method",
+    methodLinkBefore: "How we score robots is on the ",
+    methodLinkAfter: " page.",
+  },
+  method: {
+    pageTitle: "How we score robots",
+    pageDescription:
+      "How HomeBotRadar sets Readiness, Reality, Data Freshness, and Confidence. Editorial bands plus the runtime formulas we use on every catalog row.",
+    lead: "Four scores sit on every robot profile. Two are editorial judgment with a published band. Two are computed from the catalog row each time the site builds. This page is the public contract for all four.",
+    whatHeading: "What we score",
+    whatBody1:
+      "Readiness and Reality are set by editors in the catalog. Data Freshness and Confidence are calculated at load time from field coverage, how recently the row was updated, field confirmation status, and linked sources.",
+    whatBody2:
+      "None of these scores is a buy recommendation. They help you compare how buyable, how proven, how complete, and how well-sourced a row looks today.",
+    readinessHeading: "Readiness and Reality",
+    readinessBody1:
+      "Readiness (0–100) asks: can a home buyer realistically get and use this soon? We weigh commercial status, confirmed specs, regional availability, and product maturity.",
+    readinessBody2:
+      "Reality (0–100) asks: how much is verified home use versus demo or hype? We penalize unconfirmed specs, heavy cloud lock-in, teleop-only demos, and missing ship dates.",
+    readinessBody3:
+      "These are editorial scores, not a black-box model. Editors aim for readiness at or above reality unless marketing clearly outruns shipping proof. Typical bands:",
+    readinessBands: [
+      {
+        profile: "Shipping consumer product, strong docs",
+        readiness: "88–91",
+        reality: "82–88",
+      },
+      {
+        profile: "Pre-order with official price and specs",
+        readiness: "85–89",
+        reality: "74–82",
+      },
+      {
+        profile: "Buy now but service caveats",
+        readiness: "75–82",
+        reality: "60–68",
+      },
+      {
+        profile: "Prototype or sparse confirmed fields",
+        readiness: "70–76",
+        reality: "58–70",
+      },
+      {
+        profile: "Announcement-heavy, few home proofs",
+        readiness: "70–74",
+        reality: "55–60",
+      },
+    ],
+    readinessBandProfile: "Profile",
+    readinessBandReadiness: "Readiness",
+    readinessBandReality: "Reality",
+    freshnessHeading: "Data Freshness",
+    freshnessBody1:
+      "Data Freshness is computed for every robot. It blends how complete the row is with how recently editors touched it.",
+    freshnessBody2:
+      "Completeness is the share of 19 tracked fields that have a value: price, battery life, charge time, height, weight, speed, payload, sensors, processor, connectivity, readiness, reality, commercial status, availability status, countries, first announced, long description, videos, and source URLs. Empty strings and empty lists do not count.",
+    freshnessBody3:
+      "Recency comes from lastUpdated. Within 30 days scores 100. Within 90 days scores 75. Within 180 days scores 50. Within 365 days scores 25. Older than a year scores 10. Missing or invalid dates score 0.",
+    freshnessFormula:
+      "Freshness = round(completeness × 0.4 + recency × 0.6)",
+    confidenceHeading: "Confidence",
+    confidenceBody1:
+      "Confidence measures how much of the row is marked confirmed in field metadata, then adds a small bonus for official source links.",
+    confidenceBody2:
+      "Confirmed ratio is confirmed fieldMeta entries divided by all fieldMeta entries, as a percent. If fieldMeta is empty, the ratio defaults to 50.",
+    confidenceBody3:
+      "Source bonus is 10 points per source URL, capped at 30. The final score cannot exceed 100.",
+    confidenceFormula:
+      "Confidence = min(round(confirmedRatio × 0.7 + sourceBonus), 100)",
+    sourcesHeading: "Sources and limits",
+    sourcesBody1:
+      "We prefer manufacturer product pages, order sheets, and official press notes. Authorized stores come next. Tech press is context, not the sole source for price, size, battery, or commercial status.",
+    sourcesBody2:
+      "Conflicting numbers stay Unknown or unconfirmed until an official page settles them. Estimates are labeled. Scores update when the catalog row updates. They are not financial or purchase advice.",
+    relatedHeading: "Related",
+    relatedAbout: "About",
+    relatedRobots: "Robots",
+    relatedCompare: "Compare",
   },
   matrix: {
     showDiscontinued: "Show discontinued robots",
@@ -130,10 +241,10 @@ export const uiCopy = {
   scores: {
     readinessScore: "Readiness Score",
     readinessScoreHint:
-      "How close this robot is to practical home use, based on specs, demos, and buy signals we track.",
+      "How close a home buyer is to getting and using this soon. Editorial score; see Method.",
     realityScore: "Reality Score",
     realityScoreHint:
-      "How verified the robot is in the real world — shipping, pilots, and public proof.",
+      "How verified home use is versus demo or hype. Editorial score; see Method.",
     marketStatus: "Market Status",
     freshnessScore: "Data Freshness",
     confidenceScore: "Confidence Score",

@@ -6,7 +6,6 @@ import {
   CommentAuthor,
   formatCommentDate,
 } from "@/components/comments/CommentAuthor";
-import { commentPermalink } from "@/lib/comment-permalink";
 import { CommentForm } from "@/components/comments/CommentForm";
 import { cn } from "@/lib/utils";
 
@@ -63,8 +62,6 @@ export function CommentArticle({
   onCommentPosted: (comment: Comment) => void;
   isReply?: boolean;
 }) {
-  const permalink = commentPermalink(pagePath, comment.id);
-
   return (
     <article
       id={`comment-${comment.id}`}
@@ -74,20 +71,13 @@ export function CommentArticle({
           ? "ml-4 border-l-2 border-line pl-4 sm:ml-8 sm:pl-5"
           : "rounded-[18px] border border-line bg-white p-4 shadow-card",
       )}
-      itemScope
-      itemType="https://schema.org/Comment"
     >
-      <link itemProp="url" href={permalink} />
-      <meta itemProp="datePublished" content={comment.createdAt} />
-      <div itemProp="author" itemScope itemType="https://schema.org/Person">
-        <meta itemProp="name" content={comment.authorName} />
-        <CommentAuthor comment={comment} />
-      </div>
-      <p className="comment-body mt-3 text-sm leading-relaxed text-[#4d5662]" itemProp="text">
+      <CommentAuthor comment={comment} />
+      <p className="comment-body mt-3 text-sm leading-relaxed text-[#4d5662]">
         {comment.body}
       </p>
       <footer className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-muted">
-        <time dateTime={comment.createdAt} itemProp="dateCreated">
+        <time dateTime={comment.createdAt}>
           {formatCommentDate(comment.createdAt)}
         </time>
         <a

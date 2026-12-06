@@ -4,15 +4,18 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 import { uiCopy } from "@/config/ui-copy";
 import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
+import { absolutePageUrl } from "@/lib/site-url";
 import { formatDate } from "@/lib/utils";
 import {
   getRankingBySlug,
   getRankings,
   robotsForRanking,
 } from "@/lib/rankings";
+import { getRankingCover } from "@/lib/ranking-covers";
 import { TopBar } from "@/components/layout/TopBar";
 import { MarkdownContent } from "@/components/update/MarkdownContent";
 import { RankingTable } from "@/components/rankings/RankingTable";
+import { RankingCoverMedia } from "@/components/rankings/RankingCoverMedia";
 import { RankingRelated } from "@/components/rankings/RankingRelated";
 
 function splitRankingBody(content: string): { lead: string; notes: string } {
@@ -51,6 +54,8 @@ export default async function RankingDetailPage({ params }: PageProps) {
 
   const rankings = getRankings();
   const robots = robotsForRanking(article.list);
+  const cover = getRankingCover(article.slug);
+  const leadRobot = robots[0];
   const { lead, notes } = splitRankingBody(article.content);
   const pagePath = `/rankings/${article.slug}`;
   const breadcrumbLd = buildBreadcrumbJsonLd([
@@ -68,7 +73,7 @@ export default async function RankingDetailPage({ params }: PageProps) {
       "@type": "ListItem",
       position: index + 1,
       name: robot.name,
-      url: `${siteConfig.url.replace(/\/$/, "")}/robots/${robot.slug}/`,
+      url: absolutePageUrl(`/robots/${robot.slug}`),
     })),
   };
   const faqLd = {
@@ -113,6 +118,15 @@ export default async function RankingDetailPage({ params }: PageProps) {
           Updated{" "}
           <time dateTime={article.updatedAt}>{formatDate(article.updatedAt)}</time>
         </p>
+        {cover && leadRobot ? (
+          <div className="mt-5">
+            <RankingCoverMedia
+              cover={cover}
+              leadRobot={leadRobot}
+              size="hero"
+            />
+          </div>
+        ) : null}
         <MarkdownContent content={lead} />
         <RankingTable article={article} />
         {notes ? <MarkdownContent content={notes} /> : null}

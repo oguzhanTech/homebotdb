@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { permanentRedirect } from "next/navigation";
 import { uiCopy } from "@/config/ui-copy";
 import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
@@ -6,13 +8,22 @@ import { getSocialFeedItems } from "@/lib/data/social-feed";
 import { TopBar } from "@/components/layout/TopBar";
 import { SocialFeedGrid } from "@/components/home/SocialFeedGrid";
 
-export const metadata = buildPageMetadata({
+const pageMeta = buildPageMetadata({
   title: `${uiCopy.homepage.socialFeed.pageTitle} — ${siteConfig.name}`,
   description: uiCopy.homepage.socialFeed.pageLead,
   path: "/feeds",
 });
 
+export const metadata: Metadata = {
+  ...pageMeta,
+  robots: { index: false, follow: true },
+};
+
 export default function FeedsPage() {
+  if (!siteConfig.features.socialFeed) {
+    permanentRedirect("/news");
+  }
+
   const items = getSocialFeedItems();
   const copy = uiCopy.homepage.socialFeed;
 

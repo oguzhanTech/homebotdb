@@ -1,10 +1,21 @@
+"use client";
+
+import { useMemo } from "react";
 import Link from "next/link";
 import { uiCopy } from "@/config/ui-copy";
 import type { RankingArticle } from "@/lib/rankings";
+import { pickHomepageRankings } from "@/lib/homepage-rankings";
 import { RankingCard } from "@/components/rankings/RankingTable";
 
+const HOMEPAGE_RANKING_COUNT = 4;
+
 export function RankingsHome({ articles }: { articles: RankingArticle[] }) {
-  if (articles.length === 0) return null;
+  const featured = useMemo(
+    () => pickHomepageRankings(articles, HOMEPAGE_RANKING_COUNT),
+    [articles],
+  );
+
+  if (featured.length === 0) return null;
 
   return (
     <section className="mt-10">
@@ -24,9 +35,13 @@ export function RankingsHome({ articles }: { articles: RankingArticle[] }) {
           {uiCopy.updates.viewAll}
         </Link>
       </div>
-      <div className="grid items-stretch gap-3 sm:grid-cols-2 xl:grid-cols-4">
-        {articles.map((article) => (
-          <RankingCard key={article.slug} article={article} />
+      <div className="grid items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        {featured.map((article) => (
+          <RankingCard
+            key={article.slug}
+            article={article}
+            variant="featured"
+          />
         ))}
       </div>
     </section>
