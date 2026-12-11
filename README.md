@@ -73,6 +73,14 @@ Copy `.env.example` to `.env` locally. In Vercel → Project → Settings → En
 
 Redeploy after changing env vars.
 
+### Yearly redeploy (January 1)
+
+Robot page titles and meta descriptions include the current year (`lib/robot-seo.ts`, `new Date().getFullYear()`). Pages are generated at build time, so the year only changes on a new build. Redeploy on January 1 so titles stop showing last year.
+
+Ranking titles use a `{year}` token in `data/rankings/*.md`, filled in by `lib/rankings.ts` at build time. A ranking can also set `holidayTitle` and `holidayIntro`; those show only in builds made in November or December (the desk robots gift guide). The January 1 redeploy switches that page back to its normal `title`.
+
+List pages (`/lists/`) use the same `{year}` token in `lib/lists.ts`, and the coming-soon "Waiting" column counts from the build year, so they also need that redeploy. Rows and summaries are computed from `data/robots.ts`; editor notes live in `data/lists/*.md` and are built by `npm run lists:build`.
+
 ### GoDaddy DNS → Vercel
 
 1. Vercel project → **Settings → Domains** → add `homebotradar.com` and `www.homebotradar.com`

@@ -43,18 +43,27 @@ const TAB_LIST = [
   uiCopy.robot.tabs.fieldReports,
 ] as const;
 
+export interface RobotListLink {
+  href: string;
+  title: string;
+  position: number | null;
+  total: number;
+}
+
 export function RobotDetailView({
   robot,
   similarRobots,
   updates,
   reviewsSection,
   reviewCount = 0,
+  listAppearances = [],
 }: {
   robot: Robot;
   similarRobots: Robot[];
   updates: Update[];
   reviewsSection: React.ReactNode;
   reviewCount?: number;
+  listAppearances?: RobotListLink[];
 }) {
   const [activeTab, setActiveTab] = useState<string>(() => {
     if (
@@ -339,6 +348,35 @@ export function RobotDetailView({
               </Link>
             ))}
           </Card>
+
+          {listAppearances.length > 0 ? (
+            <Card className="p-[18px]">
+              <div className="mb-3 flex items-center justify-between">
+                <div className="text-xs font-bold uppercase tracking-[0.15em]">
+                  {uiCopy.robot.appearsIn}
+                </div>
+                <Link href="/lists" className="text-xs font-bold text-blue">
+                  {uiCopy.nav.lists.toUpperCase()}
+                </Link>
+              </div>
+              {listAppearances.map((appearance) => (
+                <Link
+                  key={appearance.href}
+                  href={appearance.href}
+                  className="group flex items-center justify-between gap-3 border-t border-line py-2.5 first:border-t-0"
+                >
+                  <span className="text-[13px] font-semibold leading-snug group-hover:text-blue">
+                    {appearance.title}
+                  </span>
+                  <MonoValue className="shrink-0 text-xs font-bold text-muted">
+                    {appearance.position === null
+                      ? `${appearance.total} rows`
+                      : `#${appearance.position}/${appearance.total}`}
+                  </MonoValue>
+                </Link>
+              ))}
+            </Card>
+          ) : null}
         </aside>
       </div>
 

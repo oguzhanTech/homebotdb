@@ -1,5 +1,5 @@
 ---
-title: "Best robot pets you can buy in 2026"
+title: "Best AI Robot Pets {year}: Robot Dogs, Cats & Companions"
 slug: best-robot-pets
 description: "Animal-like home robots ranked by readiness and reality, plus Vector 2.0. LOVOT leads. Loona is the lower-priced pet you can buy."
 summary: "LOVOT leads the robot pets you can buy. Loona is $409. aibo is $3,199.99. Vector 2.0 is here because people shop for it as a pet."
@@ -35,4 +35,4 @@ Vector 2.0 is $249.99. Voice, cloud, and ChatGPT need $11.99 a month or $99.99 a
 
 ## Animal-like, plus one desk pet
 
-The table is every animal-like robot, plus Vector 2.0. The order is the two scores added together. Coming Soon and Limited rows stay, with status on the row. Cheap robots that are not pets are on /rankings/cheapest-home-robots. Every buyable robot is on /rankings/best-home-robots. The animal-like filter is /robots/zoomorphic, and the Robot Matchmaker is at /wizard.
+The table is every animal-like robot, plus Vector 2.0. The order is the two scores added together. Coming Soon and Limited rows stay, with status on the row. Cheap robots that are not pets are on /lists/cheapest-home-robots. Every buyable robot is on /rankings/best-home-robots. The animal-like filter is /robots/zoomorphic, and the Robot Matchmaker is at /wizard.

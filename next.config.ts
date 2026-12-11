@@ -22,6 +22,14 @@ const nextConfig = withSerwist({
         destination: "/robots/optimus-gen2/",
         permanent: true,
       },
+      ...["humanoid-robot-prices", "cheapest-home-robots", "home-robots-coming-soon"].flatMap(
+        (slug) =>
+          [`/rankings/${slug}`, `/rankings/${slug}/`].map((source) => ({
+            source,
+            destination: `/lists/${slug}/`,
+            permanent: true,
+          })),
+      ),
     ];
   },
 });

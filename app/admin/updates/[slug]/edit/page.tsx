@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { getUpdateBySlug } from "@/lib/data/repository";
 import { UpdateForm } from "@/components/admin/UpdateForm";
@@ -14,7 +13,7 @@ export async function generateMetadata({ params }: PageProps) {
   const update = getUpdateBySlug(slug);
   if (!update) return {};
   return buildPageMetadata({
-    title: `Edit update — ${update.title} — Admin — ${siteConfig.name}`,
+    title: `Edit update — ${update.title} — Admin`,
     description: "Edit a robot update or news entry.",
     path: `/admin/updates/${slug}/edit`,
   });

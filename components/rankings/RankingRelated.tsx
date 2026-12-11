@@ -6,6 +6,7 @@ import {
   type RankingArticle,
 } from "@/lib/rankings";
 import { getRobotBySlug } from "@/lib/data/repository";
+import { getPublishedLists, listPath } from "@/lib/lists";
 import { parseCompareSlug } from "@/lib/compare";
 
 function compareLabel(slug: string): string {
@@ -38,6 +39,7 @@ export function RankingRelated({
   const others = rankings.filter((item) => item.slug !== article.slug);
   const compares = indexableCompareSlugs(article.compareSlugs);
   const categoryPath = rankingCategoryPath(article.list);
+  const lists = getPublishedLists();
 
   return (
     <div className="mt-10 rounded-[18px] border border-line bg-panel-strong p-5 shadow-card">
@@ -60,6 +62,20 @@ export function RankingRelated({
             ))}
           </div>
         </div>
+        {lists.length > 0 ? (
+          <div>
+            <div className="text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
+              {uiCopy.nav.lists}
+            </div>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {lists.map((list) => (
+                <Link key={list.slug} href={listPath(list.slug)} className={pillClass}>
+                  {list.h1}
+                </Link>
+              ))}
+            </div>
+          </div>
+        ) : null}
         <div>
           <div className="text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
             Compare

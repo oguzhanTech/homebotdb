@@ -1,5 +1,7 @@
 ---
-title: "Best desktop robots under $500 in 2026"
+title: "Best AI Desk Robots Under $500 in {year}"
+holidayTitle: "Best AI Desk Robots Under $500: {year} Gift Guide"
+holidayIntro: "If you're buying one as a gift this holiday season, start with the in-stock picks below."
 slug: best-desktop-robots-under-500
 description: "Desktop robots you can order for under $500, ordered by readiness plus reality. Reachy Mini leads. Vector 2.0 is the lowest hardware price."
 summary: "Five desk robots with a confirmed price under $500. Reachy Mini leads the scores at $399+. Vector 2.0 is $249.99 before the voice plan."

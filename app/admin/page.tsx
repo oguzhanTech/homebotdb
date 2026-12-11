@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRobots } from "@/lib/data/repository";
 
 export const metadata = buildPageMetadata({
-  title: `Admin — ${siteConfig.name}`,
+  title: "Admin",
   description: "Admin panel for managing robots, updates, and data confidence.",
   path: "/admin",
 });

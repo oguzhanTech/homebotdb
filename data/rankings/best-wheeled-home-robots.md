@@ -1,5 +1,5 @@
 ---
-title: "Best wheeled home robots in 2026"
+title: "Best wheeled home robots in {year}"
 slug: best-wheeled-home-robots
 description: "Every mobile, wheeled robot in the catalog, ordered by readiness plus reality. Buddy leads. Misa is the Buy Now row at $399."
 summary: "Buddy leads the wheeled set and is Limited at €2,500+. Misa is Buy Now at $399. EBO X is next at $789."

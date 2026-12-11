@@ -40,9 +40,7 @@ export async function generateMetadata({ params }: PageProps) {
   if (!isValidCompareSlug(slug)) return {};
   const robots = getRobotsBySlugs(parseCompareSlug(slug));
   if (robots.length < 2) return {};
-  const sections = buildCompareSections(robots);
-  const verdict = buildCompareVerdict(robots, sections);
-  return buildCompareMetadata(robots, verdict.summaryForMeta, {
+  return buildCompareMetadata(robots, {
     indexable: isIndexableCompareSlug(slug),
   });
 }

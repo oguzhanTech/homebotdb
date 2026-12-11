@@ -20,10 +20,8 @@ const LISTS = new Set([
   "buyable",
   "humanoid",
   "pets",
-  "cheapest",
   "elder",
   "desktop500",
-  "coming",
   "apartment",
   "companion",
   "assistant",
@@ -69,7 +67,7 @@ function loadRankings() {
 
     if (!LISTS.has(data.list)) {
       throw new Error(
-        `${file}: invalid list "${data.list}". Use buyable, humanoid, pets, cheapest, elder, desktop500, coming, apartment, companion, assistant, under1000, or mobile.`,
+        `${file}: invalid list "${data.list}". Use one of: ${[...LISTS].join(", ")}.`,
       );
     }
 
@@ -109,8 +107,18 @@ function loadRankings() {
     assertNoEmDash(file, "summary", String(data.summary));
     assertNoEmDash(file, "body", body);
 
+    const h1 = data.h1 ? String(data.h1).trim() : undefined;
+    if (h1) assertNoEmDash(file, "h1", h1);
+    const holidayTitle = data.holidayTitle ? String(data.holidayTitle).trim() : undefined;
+    const holidayIntro = data.holidayIntro ? String(data.holidayIntro).trim() : undefined;
+    if (holidayTitle) assertNoEmDash(file, "holidayTitle", holidayTitle);
+    if (holidayIntro) assertNoEmDash(file, "holidayIntro", holidayIntro);
+
     articles.push({
       title: String(data.title).trim(),
+      ...(h1 ? { h1 } : {}),
+      ...(holidayTitle ? { holidayTitle } : {}),
+      ...(holidayIntro ? { holidayIntro } : {}),
       slug,
       description: String(data.description).trim(),
       summary: String(data.summary).trim(),

@@ -8,7 +8,7 @@ import { TopBar } from "@/components/layout/TopBar";
 const copy = uiCopy.method;
 
 export const metadata = buildPageMetadata({
-  title: `${copy.pageTitle} — ${siteConfig.name}`,
+  title: copy.pageTitle,
   description: copy.pageDescription,
   path: "/method",
 });

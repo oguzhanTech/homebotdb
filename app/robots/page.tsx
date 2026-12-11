@@ -1,11 +1,10 @@
-import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRobots } from "@/lib/data/repository";
 import { TopBar } from "@/components/layout/TopBar";
 import { RobotMatrixSection } from "@/components/robot/RobotMatrixSection";
 
 export const metadata = buildPageMetadata({
-  title: `All Robots — ${siteConfig.name}`,
+  title: "All Robots",
   description:
     "Browse home robots, humanoids, companions, and elder-care assistants. Filter by type, task, price, and availability.",
   path: "/robots",

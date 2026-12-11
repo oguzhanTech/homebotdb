@@ -1,5 +1,5 @@
 ---
-title: "Best elder care robots in 2026"
+title: "Best Elder Care Robots for Seniors ({year})"
 slug: best-elder-care-robots
 description: "Robots tagged for elder care, ordered by readiness plus reality. Buddy leads the scores. ElliQ is the one with a checkout."
 summary: "Buddy leads the scores and is Limited at €2,500+. ElliQ is Buy Now at $250, and that figure is a lease start plus a monthly plan."

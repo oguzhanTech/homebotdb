@@ -15,7 +15,7 @@ import { AboutTeam } from "@/components/about/AboutTeam";
 const copy = uiCopy.about;
 
 export const metadata = buildPageMetadata({
-  title: `${copy.pageTitle} — ${siteConfig.name}`,
+  title: copy.pageTitle,
   description: copy.pageDescription,
   path: "/about",
 });

@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { RobotForm } from "@/components/admin/RobotForm";
 
 export const metadata = buildPageMetadata({
-  title: `Add Robot — Admin — ${siteConfig.name}`,
+  title: "Add Robot — Admin",
   description: "Add a new home robot to the database.",
   path: "/admin/robots/new",
 });

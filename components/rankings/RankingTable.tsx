@@ -7,21 +7,41 @@ import { RankingCoverMedia } from "@/components/rankings/RankingCoverMedia";
 import {
   COMMERCIAL_STATUS_LABELS,
 } from "@/types/robot";
+import type { Robot } from "@/types/robot";
 import type { RankingArticle } from "@/lib/rankings";
-import { rankingUsesScore, robotsForRanking } from "@/lib/rankings";
+import { robotsForRanking } from "@/lib/rankings";
+
+export function RobotCell({ robot }: { robot: Robot }) {
+  return (
+    <div className="flex min-w-0 items-center gap-3">
+      <div className="h-11 w-11 shrink-0 overflow-hidden rounded-lg border border-line bg-white">
+        <RobotAvatarHoverPreview
+          name={robot.name}
+          imageUrl={getPrimaryRobotImage(robot)}
+          size="sm"
+          className="h-full w-full"
+        />
+      </div>
+      <div className="min-w-0">
+        <Link
+          href={`/robots/${robot.slug}`}
+          className="cursor-pointer font-semibold text-ink hover:text-blue"
+        >
+          {robot.name}
+        </Link>
+        <div className="text-[11px] text-muted">{robot.brand}</div>
+      </div>
+    </div>
+  );
+}
 
 export function RankingTable({ article }: { article: RankingArticle }) {
   const robots = robotsForRanking(article.list);
-  const byScore = rankingUsesScore(article.list);
 
   return (
     <div className="mt-6">
       <p className="text-sm leading-relaxed text-[#565f6b]">
-        {article.list === "cheapest"
-          ? "This order is the confirmed starting price, lowest first. Readiness and reality stay on the row, and they do not change the rank."
-          : article.list === "coming"
-            ? "Order is the two catalog scores added together. Readiness is how close the robot is to home use. Reality is how much of that is already proven outside a demo. None of these robots has a cart."
-            : "Best on this page is the two catalog scores added together. Readiness is how close the robot is to home use. Reality is how much of that is already proven outside a demo. Price does not move this order."}
+        Best on this page is the two catalog scores added together. Readiness is how close the robot is to home use. Reality is how much of that is already proven outside a demo. Price does not move this order.
       </p>
       <div className="mt-4 overflow-x-auto rounded-[18px] border border-line bg-panel/82 shadow-card">
       <table className="w-full min-w-[720px] text-left text-sm">
@@ -33,7 +53,7 @@ export function RankingTable({ article }: { article: RankingArticle }) {
             <th className="px-4 py-3 font-bold">Status</th>
             <th className="px-4 py-3 font-bold">Readiness</th>
             <th className="px-4 py-3 font-bold">Reality</th>
-            {byScore ? <th className="px-4 py-3 font-bold">Total</th> : null}
+            <th className="px-4 py-3 font-bold">Total</th>
           </tr>
         </thead>
         <tbody>
@@ -41,25 +61,7 @@ export function RankingTable({ article }: { article: RankingArticle }) {
             <tr key={robot.slug} className="border-b border-line last:border-0">
               <td className="px-4 py-3 font-mono text-xs text-muted">{index + 1}</td>
               <td className="px-4 py-3">
-                <div className="flex min-w-0 items-center gap-3">
-                  <div className="h-11 w-11 shrink-0 overflow-hidden rounded-lg border border-line bg-white">
-                    <RobotAvatarHoverPreview
-                      name={robot.name}
-                      imageUrl={getPrimaryRobotImage(robot)}
-                      size="sm"
-                      className="h-full w-full"
-                    />
-                  </div>
-                  <div className="min-w-0">
-                    <Link
-                      href={`/robots/${robot.slug}`}
-                      className="cursor-pointer font-semibold text-ink hover:text-blue"
-                    >
-                      {robot.name}
-                    </Link>
-                    <div className="text-[11px] text-muted">{robot.brand}</div>
-                  </div>
-                </div>
+                <RobotCell robot={robot} />
               </td>
               <td className="px-4 py-3">{robot.price}</td>
               <td className="px-4 py-3">
@@ -67,11 +69,9 @@ export function RankingTable({ article }: { article: RankingArticle }) {
               </td>
               <td className="px-4 py-3 font-mono">{robot.readinessScore}</td>
               <td className="px-4 py-3 font-mono">{robot.realityScore}</td>
-              {byScore ? (
-                <td className="px-4 py-3 font-mono font-semibold">
-                  {robot.readinessScore + robot.realityScore}
-                </td>
-              ) : null}
+              <td className="px-4 py-3 font-mono font-semibold">
+                {robot.readinessScore + robot.realityScore}
+              </td>
             </tr>
           ))}
         </tbody>

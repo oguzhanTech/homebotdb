@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "cheapest-home-robots",
+    "content": "This list is strict on purpose. A robot only makes it in if you can order it today, through Buy Now or Pre-order, and the price was confirmed on an official store or the maker's own page. Estimates, waitlists and \"TBA\" prices are left out, even when the robot looks cheap.\n\nThe \"vs median\" column shows how far each price sits from the middle of the list. Green means cheaper than the median, red means more expensive. It is a quick way to see that a few desk companions pull the low end down while humanoids stretch the top.\n\nShipping matters as much as price. A cheap robot that only ships in one country is not cheap for you, so check the Ships to column and the chart above before you fall for a price.",
+    "wordCount": 135,
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "slug": "discontinued-home-robots",
+    "content": "Discontinued robots stay in the catalog because owners still look them up and because their story helps you judge the next launch. A robot is listed here once its maker stops selling new units, even if apps, servers or spare parts keep running for a while.\n\nThe On sale bar starts in the year the robot was first shown. It ends on a sourced date when a maker or reliable report states one. When no source gives a date, the bar fades out at the year we last confirmed the robot was off sale, and the label reads \"by\" that year.\n\nLast listed price only shows a figure that was confirmed at the time. Planned prices that never reached a checkout are left out, so you are not comparing against a number nobody paid.",
+    "wordCount": 134,
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "slug": "home-robots-coming-soon",
+    "content": "Three statuses live here, and they are not the same promise. Coming Soon means the maker has said a product is headed for buyers. Waitlist means you can leave your email or join a queue, but nobody is charging cards yet. Prototype means the company still calls it a research or demo unit.\n\nThe Waiting column counts from the year a robot was first shown in public, not from a launch date the maker set. A long wait is not always a bad sign, but it is worth knowing before you plan around a robot.\n\nExpected prices are estimates from public statements unless the badge says Confirmed. When a robot opens real orders, it moves out of this list and into the catalog's buyable lists.",
+    "wordCount": 125,
+    "reviewedAt": "2026-12-09"
+  },
+  {
+    "slug": "humanoid-robot-prices",
+    "content": "A humanoid price only means something next to its status. A confirmed Buy Now price is what you pay at checkout. A confirmed price on a Limited robot is usually a quote for labs and businesses, and the final invoice often climbs once hands, sensors and support are added. Prices ending in \"+\" are starting points, not totals.\n\nEstimates come from public statements by founders or press, never from a store. Optimus is the clearest case: the figure is a target Tesla has spoken about, and there is still no checkout. Treat every Unconfirmed badge that way.\n\nThe price bar uses a log scale, so the cheapest and the priciest humanoid both stay readable even though their prices are more than ten times apart. Models with no figure sit in their own group at the bottom instead of being guessed.",
+    "wordCount": 139,
+    "reviewedAt": "2026-12-09"
+  }
+]

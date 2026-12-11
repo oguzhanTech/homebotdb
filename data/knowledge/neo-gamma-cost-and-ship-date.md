@@ -48,4 +48,4 @@ The order page still says US deliveries start in 2026. This answer was rechecked
 
 Unitree G1 is Buy Now. It is a smaller research and education humanoid, often backordered, and it is not the same home product. The price gap and the status gap are both on /compare/neo-gamma-vs-unitree-g1. Every humanoid we track, including ones you cannot buy, is on /rankings/best-humanoid-robots.
 
-This answer sits on /knowledge/price. Whether Tesla will sell Optimus Gen 2 at all is a different question, answered at /knowledge/can-you-buy-tesla-optimus. Figure 02 is already retired, so it is not the fallback if this pre-order is too rich. That case is at /knowledge/figure-02-retired-what-to-order. Open /wizard when price is only one of the filters you care about.
+This answer sits on /knowledge/price. Whether Tesla will sell Optimus at all is a different question, answered at /knowledge/can-you-buy-tesla-optimus. Figure 02 is already retired, so it is not the fallback if this pre-order is too rich. That case is at /knowledge/figure-02-retired-what-to-order. Open /wizard when price is only one of the filters you care about.

@@ -23,20 +23,12 @@ export const RANKING_COVERS: Partial<Record<string, RankingCover>> = {
     backgroundSrc: "/images/rankings/best-robot-pets-bg.jpg",
     aspect: "16/9",
   },
-  "cheapest-home-robots": {
-    backgroundSrc: "/images/rankings/cheapest-home-robots-bg.jpg",
-    aspect: "16/9",
-  },
   "best-elder-care-robots": {
     backgroundSrc: "/images/rankings/best-elder-care-robots-bg.jpg",
     aspect: "16/9",
   },
   "best-desktop-robots-under-500": {
     backgroundSrc: "/images/rankings/best-desktop-robots-under-500-bg.jpg",
-    aspect: "16/9",
-  },
-  "home-robots-coming-soon": {
-    backgroundSrc: "/images/rankings/home-robots-coming-soon-bg.jpg",
     aspect: "16/9",
   },
   "best-apartment-home-robots": {

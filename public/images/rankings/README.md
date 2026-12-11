@@ -11,10 +11,8 @@ Prefer real photographs over generative rooms so the site does not read as AI-il
 | `best-home-robots-bg.jpg` | `best-home-robots` | Bright modern living room | Unsplash [photo-1493809842364](https://unsplash.com/photos/1493809842364-78817add7ffb) |
 | `best-humanoid-robots-bg.jpg` | `best-humanoid-robots` | Open loft living / kitchen | Unsplash [photo-1600607687939](https://unsplash.com/photos/1600607687939-ce8a6c25118c) |
 | `best-robot-pets-bg.jpg` | `best-robot-pets` | Warm living room with plants | Unsplash [photo-1618220179428](https://unsplash.com/photos/1618220179428-22790b461013) |
-| `cheapest-home-robots-bg.jpg` | `cheapest-home-robots` | Compact apartment living area | Unsplash [photo-1522708323590](https://unsplash.com/photos/1522708323590-d24dbb6b0267) |
 | `best-elder-care-robots-bg.jpg` | `best-elder-care-robots` | Calm modern living room | Unsplash [photo-1586023492125](https://unsplash.com/photos/1586023492125-27b2c045efd7) |
 | `best-desktop-robots-under-500-bg.jpg` | `best-desktop-robots-under-500` | Bright home desk | Unsplash [photo-1499951360447](https://unsplash.com/photos/1499951360447-b19be8fe80f5) |
-| `home-robots-coming-soon-bg.jpg` | `home-robots-coming-soon` | Modern home exterior at dusk | Unsplash [photo-1600585154340](https://unsplash.com/photos/1600585154340-be6161a56a0c) |
 | `best-apartment-home-robots-bg.jpg` | `best-apartment-home-robots` | Plant-filled apartment living room | Unsplash [photo-1502672260266](https://unsplash.com/photos/1502672260266-1c1ef2d93688) |
 | `best-companion-robots-bg.jpg` | `best-companion-robots` | Soft boho living room | Unsplash [photo-1616486338812](https://unsplash.com/photos/1616486338812-3dadae4b4ace) |
 | `best-home-assistant-robots-bg.jpg` | `best-home-assistant-robots` | Sunny living room with plants | Unsplash [photo-1600210492486](https://unsplash.com/photos/1600210492486-724fe5c67fb0) |

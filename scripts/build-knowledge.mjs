@@ -9,6 +9,7 @@ const outFile = path.join(__dirname, "../data/knowledge.generated.json");
 const robotsFile = path.join(__dirname, "../data/robots.ts");
 const comparesFile = path.join(__dirname, "../data/indexable-compares.ts");
 const rankingsDir = path.join(__dirname, "../data/rankings");
+const listsDir = path.join(__dirname, "../data/lists");
 
 const CATEGORIES = new Set(["buying", "price", "shipping", "capabilities", "safety"]);
 const VISUALS = new Set(["catalog", "cards", "facts", "places"]);
@@ -57,12 +58,13 @@ function indexableCompareSlugs() {
   return new Set(pairs.map(([, left, right]) => [left, right].sort().join("-vs-")));
 }
 
+/** `rankingSlug` may point at a ranking or at a list (every list has an editor note file). */
 function rankingSlugs() {
-  if (!fs.existsSync(rankingsDir)) return new Set();
   return new Set(
-    fs
-      .readdirSync(rankingsDir)
-      .filter((file) => file.endsWith(".md"))
+    [rankingsDir, listsDir]
+      .filter((dir) => fs.existsSync(dir))
+      .flatMap((dir) => fs.readdirSync(dir))
+      .filter((file) => file.endsWith(".md") && file.toLowerCase() !== "readme.md")
       .map((file) => file.replace(/\.md$/, "")),
   );
 }
@@ -136,7 +138,7 @@ function loadKnowledge() {
 
     const rankingSlug = String(data.rankingSlug).trim();
     if (!rankings.has(rankingSlug)) {
-      throw new Error(`${file}: unknown ranking "${rankingSlug}"`);
+      throw new Error(`${file}: unknown ranking or list "${rankingSlug}"`);
     }
 
     if (data.source) {

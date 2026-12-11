@@ -18,6 +18,15 @@ import {
   type KnowledgeCategorySlug,
 } from "@/lib/knowledge";
 import { getRankingBySlug } from "@/lib/rankings";
+import { getListBySlug, listPath } from "@/lib/lists";
+
+function relatedRankingOrList(slug: string): { href: string; label: string } {
+  const list = getListBySlug(slug);
+  if (list) return { href: listPath(list.slug), label: list.h1 };
+  const ranking = getRankingBySlug(slug);
+  if (ranking) return { href: `/rankings/${ranking.slug}`, label: ranking.title };
+  return { href: "/rankings", label: "Rankings" };
+}
 import { TopBar } from "@/components/layout/TopBar";
 import { KnowledgeCard } from "@/components/knowledge/KnowledgeCard";
 import { KnowledgeVisual } from "@/components/knowledge/KnowledgeVisual";
@@ -43,7 +52,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const category = liveCategory(slug);
   if (category) {
     return buildPageMetadata({
-      title: `${category.label} | ${uiCopy.nav.answers} | ${siteConfig.name}`,
+      title: `${category.label} | ${uiCopy.nav.answers}`,
       description: category.description,
       path: `/knowledge/${category.slug}`,
     });
@@ -52,7 +61,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const answer = getKnowledgeBySlug(slug);
   if (!answer) return {};
   return buildPageMetadata({
-    title: `${answer.title} | ${siteConfig.name}`,
+    title: answer.title,
     description: answer.description,
     path: `/knowledge/${answer.slug}`,
   });
@@ -158,6 +167,7 @@ function KnowledgeAnswerPage({ answer }: { answer: KnowledgeAnswer }) {
       },
     ],
   };
+  const related = relatedRankingOrList(answer.rankingSlug);
 
   return (
     <main className="px-3.5 py-5 sm:px-7 sm:py-7">
@@ -213,10 +223,10 @@ function KnowledgeAnswerPage({ answer }: { answer: KnowledgeAnswer }) {
             {compareLabel(answer.compareSlug)}
           </Link>
           <Link
-            href={`/rankings/${answer.rankingSlug}`}
+            href={related.href}
             className="inline-flex cursor-pointer items-center rounded-full border border-line bg-white px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#4d5662] hover:border-blue/30 hover:text-blue"
           >
-            {getRankingBySlug(answer.rankingSlug)?.title ?? "Rankings"}
+            {related.label}
           </Link>
         </div>
         {sameCategory.length > 0 ? (

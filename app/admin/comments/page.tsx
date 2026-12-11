@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { siteConfig } from "@/config/site";
 import { CommentModerationList } from "@/components/admin/CommentModerationList";
 import { listAllComments } from "@/lib/data/comments";
 import { buildPageMetadata } from "@/lib/seo";
@@ -8,7 +7,7 @@ import type { Comment } from "@/types/comment";
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: `Comments — Admin — ${siteConfig.name}`,
+  title: "Comments — Admin",
   description: "Moderate community comments on robots and news.",
   path: "/admin/comments",
 });

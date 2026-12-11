@@ -29,6 +29,6 @@ Security agencies argue connected foreign robots can collect data, open cybersec
 
 ## What this means for HomeBotRadar
 
-This is a **policy and availability story**, not a new catalog row. We are **not** changing prices or readiness scores on a headline alone. Pain points land on Chinese humanoids already in our database, including **Unitree G1**, **Atom**, **CASBOT 01**, **Kuavo 5**, **PM01**, and **UWORLD U1**. US-leaning paths such as **Figure 02**, **Optimus Gen 2**, and **NEO Gamma** sit on the other side of the supply-chain fence for now.
+This is a **policy and availability story**, not a new catalog row. We are **not** changing prices or readiness scores on a headline alone. Pain points land on Chinese humanoids already in our database, including **Unitree G1**, **Atom**, **CASBOT 01**, **Kuavo 5**, **PM01**, and **UWORLD U1**. US-leaning paths such as **Figure 02**, **Optimus**, and **NEO Gamma** sit on the other side of the supply-chain fence for now.
 
 If you were eyeing a China-made biped for a US home or lab buy, treat **new** model arrivals as blocked until a vendor publishes Conditional Approval or a US build plan. Units already authorized or already owned keep their path. Open **Unitree G1** and **Figure 02** on [Compare](/compare), then verify FCC and vendor channel notes before you treat any third-party quote as shippable.

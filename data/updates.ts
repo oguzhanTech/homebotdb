@@ -2,6 +2,57 @@ import type { Update } from "@/types/update";
 
 export const updates: Update[] = [
   {
+    id: "upd-090",
+    title: "KAMOMO now ships beyond the US",
+    slug: "kamomo-now-ships-beyond-the-us",
+    type: "availability_update",
+    authorId: "maya-chen",
+    robotSlug: "ropet-kamomo",
+    summary:
+      "Ropet's shipping policy now covers Canada, 16 European countries, Singapore, Taiwan, Thailand, Australia and New Zealand. In September it was the contiguous US only.",
+    content:
+      "Ropet KAMOMO is no longer a US-only plush. The standard shipping list on ropetai.com now runs from the 48 contiguous states and eligible Canadian addresses to Austria, Belgium, Czechia, Finland, France, Germany, Greece, Italy, Latvia, Lithuania, the Netherlands, Norway, Slovakia, Spain, Sweden and Switzerland, plus Singapore, Taiwan, Thailand, Australia and New Zealand.\n\nThe gaps are worth reading before checkout. Alaska, Hawaii, Puerto Rico, PO boxes and military addresses are outside standard service, and so are Yukon, the Northwest Territories and Nunavut. The UK and Japan are not on the list. Saudi Arabia orders go through customer service first.\n\nThe KAMOMO Pro list price stays $349. The store is running a holiday sale at $329.99, so treat the lower number as temporary.",
+    coverImage: "/images/updates/kamomo-now-ships-beyond-the-us.jpg",
+    change: { label: "Ships to", from: "Contiguous US", to: "23 countries" },
+    sourceUrl: "https://ropetai.com/policies/shipping-policy",
+    createdAt: "2026-12-11T17:10:00Z",
+    updatedAt: "2026-12-11T17:10:00Z",
+  },
+  {
+    id: "upd-089",
+    title: "Misa is sold out in both colors",
+    slug: "misa-sold-out-in-both-colors",
+    type: "availability_update",
+    authorId: "maya-chen",
+    robotSlug: "misa",
+    summary:
+      "The official Misa store still shows $399, but Blue and Pink are both marked sold out. There is no restock date.",
+    content:
+      "You can see the price, but you cannot add Misa to a cart right now. On the official heymisa Shopify page, Blue and Pink both read sold out, while the $399 sale price and the $799 compare-at line are still shown. In September both colors were in stock.\n\nNothing on heymisa.com says the robot is discontinued, and nothing promises a restock. HomeBotRadar keeps Misa as Buy Now with availability set to Unavailable until the store moves one way or the other. If you want a family robot with a screen face that ships today, EBO X and Loona both have live carts.",
+    coverImage: "/images/updates/misa-sold-out-in-both-colors.jpg",
+    change: { label: "Stock", from: "Blue and Pink in stock", to: "Both sold out" },
+    sourceUrl: "https://heymisa.myshopify.com/products/misa",
+    createdAt: "2026-12-11T17:05:00Z",
+    updatedAt: "2026-12-11T17:05:00Z",
+  },
+  {
+    id: "upd-088",
+    title: "Microduck now ships after April 2027",
+    slug: "microduck-ships-after-april-2027",
+    type: "availability_update",
+    authorId: "maya-chen",
+    robotSlug: "microduck",
+    summary:
+      "Pollen's store now tells Microduck pre-order buyers to expect shipping after April 2027. The August launch target was before Christmas 2026.",
+    content:
+      "Microduck will not be under the tree this year. Pollen Robotics' store page now says current pre-orders ship after April 2027, on a first ordered, first shipped basis. When pre-orders opened in August, the target was first deliveries before Christmas 2026.\n\nThe $399 pre-order price before tax and shipping has not moved, and the launch countries are the same eight markets. If you need a Pollen desk robot sooner, Reachy Mini has a live cart that ships within 90 days; /compare/microduck-vs-reachy-mini puts the two side by side.",
+    coverImage: "/images/updates/microduck-ships-after-april-2027.jpg",
+    change: { label: "Ships", from: "Before Christmas 2026", to: "After April 2027" },
+    sourceUrl: "https://store.pollen-robotics.com/products/microduck",
+    createdAt: "2026-12-11T17:00:00Z",
+    updatedAt: "2026-12-11T17:00:00Z",
+  },
+  {
     id: "upd-087",
     title: "Casio Moflin is $429 in the US",
     slug: "moflin-added-to-catalog",
@@ -452,7 +503,7 @@ export const updates: Update[] = [
     summary:
       "XPENG IRON walked off a Guangzhou line on September 8. Mass production is targeted for late 2026. Deliveries are 2027. No public MSRP.",
     content:
-      "There is no XPENG IRON cart. On September 8, 2026 XPENG said a Guangzhou production line is commissioned and a unit walked off it without remote control. Mass production is targeted by the end of 2026. First placements are XPENG stores and campuses. China and overseas deliveries are planned for 2027.\n\nThe official English note lists 76 degrees of freedom across the body, 21 in each hand, and three Turing chips rated up to 2,250 TOPS. November 2025 AI Day cited 82 DoF and 3,000 TOPS. We follow the September production-line release for the current hardware. Height, weight, battery hours, and payload are not in that release. Ignore $150,000 aggregator guesses. There is no list price.\n\nXPENG IRON sits next to Optimus Gen 2 if you are stacking unbuyable humanoids. Unitree G1 is a developer biped you can actually order. NEO Gamma is the home pre-order with a published Early Access price. Read the line announcement on xpeng.com. There is still no checkout.",
+      "There is no XPENG IRON cart. On September 8, 2026 XPENG said a Guangzhou production line is commissioned and a unit walked off it without remote control. Mass production is targeted by the end of 2026. First placements are XPENG stores and campuses. China and overseas deliveries are planned for 2027.\n\nThe official English note lists 76 degrees of freedom across the body, 21 in each hand, and three Turing chips rated up to 2,250 TOPS. November 2025 AI Day cited 82 DoF and 3,000 TOPS. We follow the September production-line release for the current hardware. Height, weight, battery hours, and payload are not in that release. Ignore $150,000 aggregator guesses. There is no list price.\n\nXPENG IRON sits next to Optimus if you are stacking unbuyable humanoids. Unitree G1 is a developer biped you can actually order. NEO Gamma is the home pre-order with a published Early Access price. Read the line announcement on xpeng.com. There is still no checkout.",
     coverImage: "/images/updates/xpeng-iron-added-to-catalog.jpg",
     sourceUrl: "https://www.xpeng.com/news/01a080371029a057bc8e8a02a2c6012b",
     createdAt: "2026-09-09T21:15:00Z",
@@ -701,15 +752,15 @@ export const updates: Update[] = [
   },
   {
     id: "upd-044",
-    title: "Optimus Gen 2 price set to Musk $20K-$30K target estimate",
+    title: "Optimus price set to Musk $20K-$30K target estimate",
     slug: "optimus-gen2-price-estimate-musk-target",
     type: "price_update",
     authorId: "maya-chen",
     robotSlug: "optimus-gen2",
     summary:
-      "Optimus Gen 2 moves from Unknown to a $20,000-$30,000 estimate band. Treat it as Musk's at-scale target, not a store price. Still coming soon.",
+      "Optimus moves from Unknown to a $20,000-$30,000 estimate band. Treat it as Musk's at-scale target, not a store price. Still coming soon.",
     content:
-      "We refreshed Optimus Gen 2 on HomeBotRadar after a freshness pass. Tesla still has no public Optimus checkout or reservation page as of late July 2026. Commercial status stays coming soon.\n\nPrice was Unknown. We now show $20,000-$30,000 as an estimate, matching Elon Musk's repeated at-scale consumer target (including the We, Robot era framing). Treat this as an estimate, not a store price. There is still no executable MSRP and no verified consumer shipments.\n\nOpen /robots/optimus-gen2 or /compare/optimus-gen2-vs-unitree-g1 if you are stacking Tesla's roadmap against robots you can actually order today. Start with Tesla's AI page for program context, not a buy button.",
+      "We refreshed Optimus on HomeBotRadar after a freshness pass. Tesla still has no public Optimus checkout or reservation page as of late July 2026. Commercial status stays coming soon.\n\nPrice was Unknown. We now show $20,000-$30,000 as an estimate, matching Elon Musk's repeated at-scale consumer target (including the We, Robot era framing). Treat this as an estimate, not a store price. There is still no executable MSRP and no verified consumer shipments.\n\nOpen /robots/optimus-gen2 or /compare/optimus-gen2-vs-unitree-g1 if you are stacking Tesla's roadmap against robots you can actually order today. Start with Tesla's AI page for program context, not a buy button.",
     coverImage: "/images/updates/optimus-gen2-price-estimate-musk-target.jpg",
     sourceUrl: "https://deploy.report/explainers/tesla-optimus-price",
     createdAt: "2026-07-26T19:00:00Z",
@@ -1309,14 +1360,14 @@ export const updates: Update[] = [
   },
   {
     id: "upd-008",
-    title: "Optimus Gen 2 home data status unchanged",
+    title: "Optimus home data status unchanged",
     slug: "optimus-gen2-home-data-unchanged",
     type: "data_update",
     authorId: "oguzhan-aydin",
     robotSlug: "optimus-gen2",
     summary: "No new home-use specs from Tesla this cycle.",
     content:
-      "Tesla did not publish new home deployment specs for Optimus Gen 2. Status stays Coming Soon and our confidence score for consumer home use remains low.",
+      "Tesla did not publish new home deployment specs for Optimus. Status stays Coming Soon and our confidence score for consumer home use remains low.",
     createdAt: "2026-04-10T10:00:00Z",
     updatedAt: "2026-04-10T10:00:00Z",
   },

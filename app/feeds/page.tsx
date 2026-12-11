@@ -9,7 +9,7 @@ import { TopBar } from "@/components/layout/TopBar";
 import { SocialFeedGrid } from "@/components/home/SocialFeedGrid";
 
 const pageMeta = buildPageMetadata({
-  title: `${uiCopy.homepage.socialFeed.pageTitle} — ${siteConfig.name}`,
+  title: uiCopy.homepage.socialFeed.pageTitle,
   description: uiCopy.homepage.socialFeed.pageLead,
   path: "/feeds",
 });

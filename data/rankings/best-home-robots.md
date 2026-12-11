@@ -1,5 +1,5 @@
 ---
-title: "Best home robots you can buy in 2026"
+title: "Best Home Robots You Can Actually Buy in {year}"
 slug: best-home-robots
 description: "Buy Now and Pre-order home robots, ranked by readiness and reality. Companions lead. The first cart humanoid is Unitree G1."
 summary: "The robots you can order today, ranked by readiness and reality. Companions lead. Unitree G1 is the first humanoid with a cart."
@@ -14,12 +14,12 @@ faqs:
   - q: "What is the best home robot you can buy in 2026?"
     a: "LOVOT leads the Buy Now and Pre-order list on readiness and reality. It is a companion, not a chore humanoid. Reachy Mini and EMO are the next two, and both cost far less."
   - q: "Can I buy a humanoid for my house?"
-    a: "Unitree G1 is Buy Now at $13,500. NEO Gamma is a $20,000 pre-order. Optimus Gen 2 is not on this list because it is still Coming Soon."
+    a: "Unitree G1 is Buy Now at $13,500. NEO Gamma is a $20,000 pre-order. Optimus is not on this list because it is still Coming Soon."
   - q: "Are the top robots expensive?"
     a: "Not all of them. Reachy Mini lists at $399+ and EMO at $279. mirumi is $149.99. LOVOT lists at $3,850+."
 ---
 
-LOVOT, Reachy Mini, and EMO lead the robots you can order. Unitree G1 is the first humanoid with a cart, at $13,500. NEO Gamma is a $20,000 pre-order. Optimus Gen 2 is still Coming Soon, so it stays off this list.
+LOVOT, Reachy Mini, and EMO lead the robots you can order. Unitree G1 is the first humanoid with a cart, at $13,500. NEO Gamma is a $20,000 pre-order. Optimus is still Coming Soon, so it stays off this list.
 
 ## LOVOT, Reachy Mini, and EMO
 
@@ -31,4 +31,4 @@ Unitree G1 is $13,500 and often backordered. NEO Gamma is the US pre-order at $2
 
 ## Buy Now and Pre-order only
 
-The table sorts by the two scores added together. Coming Soon, Limited, and Discontinued stay off, so Figure 02 is absent. A high score is not a promise that the robot will do chores. The lowest confirmed prices are on /rankings/cheapest-home-robots. The Robot Matchmaker is at /wizard, and the catalog starts at /robots.
+The table sorts by the two scores added together. Coming Soon, Limited, and Discontinued stay off, so Figure 02 is absent. A high score is not a promise that the robot will do chores. The lowest confirmed prices are on /lists/cheapest-home-robots. The Robot Matchmaker is at /wizard, and the catalog starts at /robots.

@@ -43,6 +43,6 @@ Unitree G1 is Buy Now at $13,500. It is about 132 cm tall and sold mainly for re
 
 ## Not a hidden Figure checkout
 
-Figure has talked about a newer generation. That robot is not a HomeBotRadar row with a price and a status you can order against, so this answer does not send you there. Waiting on Figure 02 itself will not turn into a shipment. Optimus Gen 2 is also not the replacement: it is Coming Soon, with an estimate instead of a store price. That question is at /knowledge/can-you-buy-tesla-optimus.
+Figure has talked about a newer generation. That robot is not a HomeBotRadar row with a price and a status you can order against, so this answer does not send you there. Waiting on Figure 02 itself will not turn into a shipment. Optimus is also not the replacement: it is Coming Soon, with an estimate instead of a store price. That question is at /knowledge/can-you-buy-tesla-optimus.
 
 Robots you can buy or pre-order, including the non-humanoids, are on /rankings/best-home-robots. This page sits with the other cart answers at /knowledge/buying. Open /wizard when the task matters more than the brand you searched for.

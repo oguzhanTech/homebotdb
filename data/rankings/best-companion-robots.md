@@ -1,5 +1,5 @@
 ---
-title: "Best companion robots for the home in 2026"
+title: "Best Companion Robots for the Home ({year})"
 slug: best-companion-robots
 description: "Conversation robots ordered by readiness plus reality. EMO leads and is Buy Now. Loona is the animal-shaped row you can buy today."
 summary: "EMO leads the conversation robots and is Buy Now at $279. Loona is next at $409. Limited and Discontinued rows stay on the list."

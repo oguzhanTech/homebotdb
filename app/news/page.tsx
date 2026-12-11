@@ -8,7 +8,7 @@ import { TopBar } from "@/components/layout/TopBar";
 import { NewsCard } from "@/components/robot/UpdatesSection";
 
 const pageMeta = buildPageMetadata({
-  title: `Robot News — ${siteConfig.name}`,
+  title: "Robot News",
   description:
     "Home robot industry news, product launches, weekly digests, and market moves.",
   path: "/news",

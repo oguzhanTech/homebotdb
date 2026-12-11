@@ -22,6 +22,7 @@ import {
   RobotCategoryLanding,
 } from "@/components/robot/RobotCategoryLanding";
 import { listComments } from "@/lib/data/comments";
+import { listPath, listsForRobot } from "@/lib/lists";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -87,6 +88,12 @@ export default async function RobotSlugPage({
           similarRobots={similarRobots}
           updates={updates}
           reviewCount={comments.length}
+          listAppearances={listsForRobot(robot.slug).map(({ list, position, total }) => ({
+            href: listPath(list.slug),
+            title: list.h1,
+            position,
+            total,
+          }))}
           reviewsSection={
             <CommentSection
               target={{ type: "robot", slug: robot.slug }}

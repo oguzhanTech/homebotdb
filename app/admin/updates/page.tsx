@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { getDataUpdates, getNewsUpdates } from "@/lib/data/repository";
 import { getEditorById } from "@/lib/editors";
@@ -8,7 +7,7 @@ import { formatDate } from "@/lib/utils";
 import { UPDATE_TYPE_LABELS, isNewsUpdate } from "@/types/update";
 
 export const metadata = buildPageMetadata({
-  title: `Updates — Admin — ${siteConfig.name}`,
+  title: "Updates — Admin",
   description: "Manage robot updates and news entries.",
   path: "/admin/updates",
 });

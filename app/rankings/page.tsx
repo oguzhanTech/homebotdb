@@ -1,5 +1,5 @@
+import Link from "next/link";
 import type { Metadata } from "next";
-import { siteConfig } from "@/config/site";
 import { uiCopy } from "@/config/ui-copy";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRankings } from "@/lib/rankings";
@@ -7,9 +7,9 @@ import { TopBar } from "@/components/layout/TopBar";
 import { RankingCard } from "@/components/rankings/RankingTable";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: `Robot rankings | ${siteConfig.name}`,
+  title: "Robot rankings",
   description:
-    "Home-robot rankings from the HomeBotRadar catalog. Best lists add readiness and reality. The cheap list is confirmed price only.",
+    "Home-robot rankings from the HomeBotRadar catalog. Each best list adds readiness and reality. Price tables and release trackers live under Lists.",
   path: "/rankings",
 });
 
@@ -25,7 +25,11 @@ export default function RankingsPage() {
         </div>
         <h1 className="mt-1 text-3xl font-medium tracking-tight">Robot rankings</h1>
         <p className="mt-2 text-sm leading-relaxed text-[#565f6b]">
-          These lists are cuts of the catalog. On a best list, the order is readiness plus reality. The cheap list is confirmed price only. Status stays on the row, so a high score is not a cart.
+          These rankings are cuts of the catalog. On a best list, the order is readiness plus reality. Status stays on the row, so a high score is not a cart. Price tables and release trackers with no scoring are under{" "}
+          <Link href="/lists" className="cursor-pointer font-semibold text-blue hover:underline">
+            {uiCopy.nav.lists}
+          </Link>
+          .
         </p>
       </div>
       <div className="grid items-stretch gap-3 sm:grid-cols-2 xl:grid-cols-4">

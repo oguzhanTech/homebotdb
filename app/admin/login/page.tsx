@@ -5,7 +5,7 @@ import { buildPageMetadata } from "@/lib/seo";
 import { AdminLoginForm } from "@/components/admin/AdminLoginForm";
 
 export const metadata = buildPageMetadata({
-  title: `Admin sign in — ${siteConfig.name}`,
+  title: "Admin sign in",
   description: "Password-protected admin access.",
   path: "/admin/login",
 });

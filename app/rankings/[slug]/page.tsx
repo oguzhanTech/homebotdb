@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!article) return {};
 
   return buildPageMetadata({
-    title: `${article.title} | ${siteConfig.name}`,
+    title: article.title,
     description: article.description,
     path: `/rankings/${article.slug}`,
   });
@@ -112,7 +112,7 @@ export default async function RankingDetailPage({ params }: PageProps) {
           ← {uiCopy.nav.rankings}
         </Link>
         <h1 className="mt-4 text-3xl font-medium tracking-tight sm:text-4xl">
-          {article.title}
+          {article.h1 ?? article.title}
         </h1>
         <p className="mt-3 text-sm text-muted">
           Updated{" "}

@@ -69,6 +69,8 @@ export interface RobotReview {
 export interface Robot {
   id: string;
   name: string;
+  /** Name people type into Google when looking for this robot (may differ from `name`). */
+  searchName?: string;
   slug: string;
   brand: string;
   type: RobotType;
@@ -94,6 +96,8 @@ export interface Robot {
   availabilityStatus: AvailabilityStatus;
   countriesAvailable: string[];
   firstAnnounced: string;
+  /** ISO date (or YYYY-MM) sales ended. Set only when a source states it; leave empty otherwise. */
+  discontinuedAt?: string;
   lastUpdated: string;
   imageUrl: string;
   imageUrls?: string[];

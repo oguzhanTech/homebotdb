@@ -23,6 +23,7 @@ export const NON_INDEXABLE_NEWS_SLUGS = [
   "uss-walker-tienkung-quechua-speech",
   "mit-epfl-faav-puffin-robot-swim-fly",
   "kaist-stanford-swag-self-dressing-vine-robot",
+  "norinco-humanoid-robot-soldier-zhuhai-airshow",
   // Medical or industrial-only
   "mashable-ucsd-humanoid-surgeon-visit",
   "ucsd-surgie-unitree-g1-teleoperated-surgery",

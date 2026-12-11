@@ -36,4 +36,4 @@ The store and the launch post both say the software stack is open source: contro
 
 Reachy Mini stays on a desk and talks. Microduck is the one that leaves the desk. The side-by-side is /compare/microduck-vs-reachy-mini. Reachy Mini's two kits are at /knowledge/how-much-is-reachy-mini. They are not the same product. One is a tethered or wireless head you assemble. The other is a biped you pre-order. The table on each page is that robot's catalog price.
 
-Robots that are not in a cart yet are on /rankings/home-robots-coming-soon. This page is with the other price answers at /knowledge/price. Open /wizard if you want a robot that walks a short distance on the floor rather than a face that stays on the table. The wizard will not move Christmas 2026 forward.
+Robots that are not in a cart yet are on /lists/home-robots-coming-soon. This page is with the other price answers at /knowledge/price. Open /wizard if you want a robot that walks a short distance on the floor rather than a face that stays on the table. The wizard will not move Christmas 2026 forward.

@@ -8,7 +8,7 @@ import { TopBar } from "@/components/layout/TopBar";
 import { UpdateCard } from "@/components/robot/UpdatesSection";
 
 const pageMeta = buildPageMetadata({
-  title: `Radar Feed — ${siteConfig.name}`,
+  title: "Radar Feed",
   description:
     "Radar feed: spec changes, score revisions, price updates, and availability checks for home robots.",
   path: "/updates",

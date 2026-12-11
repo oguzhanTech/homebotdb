@@ -41,6 +41,7 @@ export const robots: Robot[] = [
     availabilityStatus: "discontinued",
     countriesAvailable: ["United States"],
     firstAnnounced: "2024",
+    discontinuedAt: "2026-09-30",
     lastUpdated: "2026-10-27",
     imageUrl: "/images/figure-02/figure-02-front.png",
     imageUrls: [
@@ -121,6 +122,7 @@ export const robots: Robot[] = [
   {
     id: "unitree-g1",
     name: "Unitree G1",
+    searchName: "Unitree G1",
     slug: "unitree-g1",
     brand: "Unitree",
     type: "humanoid",
@@ -241,7 +243,8 @@ export const robots: Robot[] = [
   },
   {
     id: "optimus-gen2",
-    name: "Optimus Gen 2",
+    name: "Optimus",
+    searchName: "Tesla Optimus",
     slug: "optimus-gen2",
     brand: "Tesla",
     type: "humanoid",
@@ -249,7 +252,7 @@ export const robots: Robot[] = [
     shortDescription:
       "Tesla humanoid prototype with a $20,000-$30,000 Musk price target; no public order path or home ship date yet.",
     longDescription:
-      "Optimus Gen 2 is Tesla's human-shaped robot. It has a head, two arms, and two legs. Tesla trains it with the same kind of AI work used in its cars and factory software.\n\nMost public videos show Optimus in factories, carrying boxes and walking on test floors. As of October 2026 there is still no consumer checkout, reservation queue, or published MSRP. Tesla's July 22, 2026 update says Fremont lines are being installed and production is anticipated later in 2026, with the first robots kept for an internal training academy. Elon Musk has repeatedly floated a $20,000-$30,000 at-scale target; treat that as an estimate, not a store price. Tesla has also talked about helping in homes someday, but there is no normal home trial program yet.\n\nOn paper it is roughly person-height (about 173 cm) and can lift heavy loads for a robot. Many specs are still unconfirmed because Tesla shares little detail outside staged demos.\n\nHomeBotRadar lists Optimus so you can compare it to robots you can pre-order or buy today, like Unitree G1 or Figure 02. Status here is Coming Soon, not available for home delivery.",
+      "Optimus is Tesla's human-shaped robot. It has a head, two arms, and two legs. Tesla trains it with the same kind of AI work used in its cars and factory software.\n\nMost public videos show Optimus in factories, carrying boxes and walking on test floors. As of October 2026 there is still no consumer checkout, reservation queue, or published MSRP. Tesla's July 22, 2026 update says Fremont lines are being installed and production is anticipated later in 2026, with the first robots kept for an internal training academy. Elon Musk has repeatedly floated a $20,000-$30,000 at-scale target; treat that as an estimate, not a store price. Tesla has also talked about helping in homes someday, but there is no normal home trial program yet.\n\nOn paper it is roughly person-height (about 173 cm) and can lift heavy loads for a robot. Many specs are still unconfirmed because Tesla shares little detail outside staged demos.\n\nHomeBotRadar lists Optimus so you can compare it to robots you can pre-order or buy today, like Unitree G1 or Figure 02. Status here is Coming Soon, not available for home delivery.",
     price: "$20,000-$30,000",
     priceStatus: "estimate",
     batteryLife: "8 h",
@@ -337,6 +340,7 @@ export const robots: Robot[] = [
   {
     id: "emo-companion",
     name: "EMO",
+    searchName: "EMO Robot",
     slug: "emo-companion",
     brand: "Living AI",
     type: "desktop",
@@ -425,6 +429,7 @@ export const robots: Robot[] = [
   {
     id: "neo-gamma",
     name: "NEO Gamma",
+    searchName: "1X NEO Gamma",
     slug: "neo-gamma",
     brand: "1X",
     type: "humanoid",
@@ -557,6 +562,7 @@ export const robots: Robot[] = [
   {
     id: "vector-2",
     name: "Vector 2.0",
+    searchName: "Vector Robot",
     slug: "vector-2",
     brand: "Digital Dream Labs",
     type: "desktop",
@@ -1062,6 +1068,7 @@ export const robots: Robot[] = [
   {
     id: "aibo-ers1000",
     name: "aibo",
+    searchName: "Sony aibo",
     slug: "aibo-ers1000",
     brand: "Sony",
     type: "zoomorphic",
@@ -1183,6 +1190,7 @@ export const robots: Robot[] = [
   {
     id: "loona",
     name: "Loona",
+    searchName: "Loona Robot",
     slug: "loona",
     brand: "KEYi Tech",
     type: "zoomorphic",
@@ -1571,6 +1579,7 @@ export const robots: Robot[] = [
   {
     id: "moxie",
     name: "Moxie",
+    searchName: "Moxie Robot",
     slug: "moxie",
     brand: "Embodied",
     type: "specialty",
@@ -1730,6 +1739,7 @@ export const robots: Robot[] = [
   {
     id: "spot",
     name: "Spot",
+    searchName: "Boston Dynamics Spot",
     slug: "spot",
     brand: "Boston Dynamics",
     type: "zoomorphic",
@@ -1885,6 +1895,7 @@ export const robots: Robot[] = [
   {
     id: "elliq",
     name: "ElliQ",
+    searchName: "ElliQ",
     slug: "elliq",
     brand: "Intuition Robotics",
     type: "desktop",
@@ -2033,6 +2044,7 @@ export const robots: Robot[] = [
   {
     id: "ebo-x",
     name: "EBO X",
+    searchName: "Enabot EBO X",
     slug: "ebo-x",
     brand: "Enabot",
     type: "mobile",
@@ -2561,6 +2573,7 @@ export const robots: Robot[] = [
   {
     id: "buddy",
     name: "Buddy",
+    searchName: "Buddy Robot",
     slug: "buddy",
     brand: "Blue Frog Robotics",
     type: "mobile",
@@ -2710,6 +2723,7 @@ export const robots: Robot[] = [
   {
     id: "lovot",
     name: "LOVOT",
+    searchName: "LOVOT",
     slug: "lovot",
     brand: "GROOVE X",
     type: "zoomorphic",
@@ -2862,6 +2876,7 @@ export const robots: Robot[] = [
   {
     id: "misa",
     name: "Misa",
+    searchName: "Misa Robot",
     slug: "misa",
     brand: "Misa Robotics",
     type: "mobile",
@@ -2887,7 +2902,7 @@ export const robots: Robot[] = [
     dataFreshnessScore: 0,
     dataConfidenceScore: 0,
     commercialStatus: "buy_now",
-    availabilityStatus: "available",
+    availabilityStatus: "unavailable",
     countriesAvailable: [
       "United States",
       "United Kingdom",
@@ -2898,7 +2913,7 @@ export const robots: Robot[] = [
       "United Arab Emirates",
     ],
     firstAnnounced: "2020",
-    lastUpdated: "2026-09-18",
+    lastUpdated: "2026-12-11",
     imageUrl: "/images/misa/misa-front.jpg",
     imageUrls: [
       "/images/misa/misa-front.png",
@@ -2966,8 +2981,13 @@ export const robots: Robot[] = [
       },
       price: {
         status: "confirmed",
-        updatedAt: "2026-09-18",
-        note: "Official Shopify still $399 (compare-at $799). Blue and Pink in stock on Sep 18 check",
+        updatedAt: "2026-12-11",
+        note: "Official Shopify still lists $399 (compare-at $799). Blue and Pink both marked sold out on Dec 11, 2026",
+      },
+      commercialStatus: {
+        status: "confirmed",
+        updatedAt: "2026-12-11",
+        note: "Shopify product page shows Sold out for Blue and Pink on Dec 11, 2026. No restock or discontinued notice on heymisa.com. Order path kept as buy_now until the store says otherwise",
       },
     },
     priceHistory: [
@@ -3017,7 +3037,7 @@ export const robots: Robot[] = [
     availabilityStatus: "limited",
     countriesAvailable: ["China"],
     firstAnnounced: "2024",
-    lastUpdated: "2026-09-18",
+    lastUpdated: "2026-12-11",
     imageUrl: "/images/pm01/pm01-front.jpg",
     imageUrls: [
       "/images/pm01/pm01-front.png",
@@ -3082,8 +3102,8 @@ export const robots: Robot[] = [
       },
       price: {
         status: "confirmed",
-        updatedAt: "2026-09-18",
-        note: "¥188,000 on engineai.com.cn purchase page (~$26,000 at the same yuan band as the old $12,000 / ¥88,000 list)",
+        updatedAt: "2026-12-11",
+        note: "¥188,000 still on engineai.com.cn purchase page Dec 11, 2026; buy button opens a JD.com listing (~$26,000 at the same yuan band as the old $12,000 / ¥88,000 list)",
       },
       batteryLife: {
         status: "confirmed",
@@ -3145,9 +3165,33 @@ export const robots: Robot[] = [
     dataConfidenceScore: 0,
     commercialStatus: "buy_now",
     availabilityStatus: "available",
-    countriesAvailable: ["United States"],
+    countriesAvailable: [
+      "United States",
+      "Canada",
+      "Austria",
+      "Belgium",
+      "Czechia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Netherlands",
+      "Norway",
+      "Slovakia",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "Singapore",
+      "Taiwan",
+      "Thailand",
+      "Australia",
+      "New Zealand",
+    ],
     firstAnnounced: "2025",
-    lastUpdated: "2026-09-24",
+    lastUpdated: "2026-12-11",
     imageUrl: "/images/ropet-kamomo/ropet-kamomo-front.png",
     imageUrls: [
       "/images/ropet-kamomo/ropet-kamomo-front.png",
@@ -3230,13 +3274,13 @@ export const robots: Robot[] = [
       },
       price: {
         status: "confirmed",
-        updatedAt: "2026-09-24",
-        note: "KAMOMO Pro $349 in stock on ropetai.com (compare-at $469). Fur bundles $359. Basic $299 without dock is listed but unavailable",
+        updatedAt: "2026-12-11",
+        note: "KAMOMO Pro list $349 on ropetai.com; holiday sale shows $329.99 (Save 5%). Fur and panda bundles $339.99 to $359.99 on sale",
       },
       commercialStatus: {
         status: "confirmed",
-        updatedAt: "2026-09-24",
-        note: "Official shop ships to non-remote US only. Canada, Japan, and the EU are planned expansion, not current checkout",
+        updatedAt: "2026-12-11",
+        note: "Shipping policy now covers the contiguous US, Canada, 16 European countries, Singapore, Taiwan, Thailand, Australia and New Zealand. Excludes Alaska, Hawaii, PO boxes and remote areas. Saudi Arabia by request",
       },
     },
     priceHistory: [
@@ -3257,6 +3301,7 @@ export const robots: Robot[] = [
   {
     id: "romi",
     name: "Romi",
+    searchName: "Romi Robot",
     slug: "romi",
     brand: "MIXI",
     type: "desktop",
@@ -3285,7 +3330,7 @@ export const robots: Robot[] = [
     availabilityStatus: "limited",
     countriesAvailable: ["Japan"],
     firstAnnounced: "2024",
-    lastUpdated: "2026-09-24",
+    lastUpdated: "2026-12-11",
     imageUrl: "/images/romi/romi-front.png",
     imageUrls: [
       "/images/romi/romi-side.png",
@@ -3366,8 +3411,8 @@ export const robots: Robot[] = [
       },
       price: {
         status: "confirmed",
-        updatedAt: "2026-09-24",
-        note: "List remains ¥98,780 tax included (~$658). Official store cart is ¥88,902 (10% off) through 2026-09-27. Required cloud ¥1,958/mo (~$13) or ¥19,580/yr (~$131)",
+        updatedAt: "2026-12-11",
+        note: "List remains ¥98,780 tax included (~$658). Store runs 20% off (¥79,024) Dec 10 to Dec 25, 2026; page shows a sold-out label next to an active cart. Monthly fee still required after delivery",
       },
     },
     priceHistory: [
@@ -3421,7 +3466,7 @@ export const robots: Robot[] = [
       "European Union",
     ],
     firstAnnounced: "2025",
-    lastUpdated: "2026-09-28",
+    lastUpdated: "2026-12-11",
     imageUrl: "/images/reachy-mini/reachy-mini-front.png",
     imageUrls: [
       "/images/reachy-mini/reachy-mini-front.png",
@@ -3499,13 +3544,13 @@ export const robots: Robot[] = [
       },
       price: {
         status: "confirmed",
-        updatedAt: "2026-09-28",
-        note: "Lite $399, Wireless $499 on pollen-robotics.com and the Hugging Face order table, before tax and shipping",
+        updatedAt: "2026-12-11",
+        note: "Lite $399, Wireless $499 on pollen-robotics.com (rechecked Dec 11, 2026), before tax and shipping",
       },
       commercialStatus: {
         status: "confirmed",
-        updatedAt: "2026-09-28",
-        note: "Direct store ships to EU, UK, US, and Canada. Other countries via Seeed Studio. Lead time up to 90 days",
+        updatedAt: "2026-12-11",
+        note: "Direct store ships to EU, UK, US, and Canada. Other countries via Seeed Studio. Ships within 90 days of purchase, often sooner",
       },
     },
     priceHistory: [
@@ -4261,6 +4306,7 @@ export const robots: Robot[] = [
   {
     id: "kiki",
     name: "Kiki",
+    searchName: "Kiki Robot",
     slug: "kiki",
     brand: "Zoetic AI",
     type: "desktop",
@@ -4289,6 +4335,7 @@ export const robots: Robot[] = [
     availabilityStatus: "discontinued",
     countriesAvailable: ["United States"],
     firstAnnounced: "2019",
+    discontinuedAt: "2021-08",
     lastUpdated: "2026-10-06",
     imageUrl: "/images/kiki/kiki-front.png",
     imageUrls: [
@@ -4982,6 +5029,7 @@ export const robots: Robot[] = [
   {
     id: "lg-q9",
     name: "Self-Driving AI Home Hub",
+    searchName: "LG AI Home Hub (Q9)",
     slug: "lg-q9",
     brand: "LG",
     type: "mobile",
@@ -5103,6 +5151,7 @@ export const robots: Robot[] = [
   {
     id: "corleo",
     name: "CORLEO",
+    searchName: "Kawasaki CORLEO",
     slug: "corleo",
     brand: "Kawasaki Heavy Industries",
     type: "zoomorphic",
@@ -5343,6 +5392,7 @@ export const robots: Robot[] = [
   {
     id: "doova",
     name: "Doova",
+    searchName: "Doova Robot",
     slug: "doova",
     brand: "Tuya Smart",
     type: "mobile",
@@ -5484,7 +5534,7 @@ export const robots: Robot[] = [
     shortDescription:
       "XPENG's full-size humanoid: hardware mass production targeted January 2027, store training in Q1, public sales aimed at Q2. No firm MSRP yet.",
     longDescription:
-      "You cannot buy XPENG IRON today. At AI Day 2026 on November 25, XPENG said hardware mass production is scheduled to begin in January 2027. Store-assistant training in XPENG retail shops starts in Q1 2027, with a public commercial push aimed at Q2 2027. Earlier in September, XPENG had commissioned a Guangzhou line and shown a unit walking off it without a remote operator. Homes still come after retail and service work, not before.\n\nIt is a person-shaped robot with two legs, two arms, and a fully enclosed flexible lattice XPENG treats as both look and padding. The November English pressroom note keeps 76 degrees of freedom across the body and 21 in each hand, more than 1,500 tactile sensing points, 3D vision with 360-degree perception, and three in-house Turing AI chips rated up to 2,250 TOPS so onboard models can run on the robot.\n\nAI Day coverage from CN EV Post and Gasgoo puts IRON at about 170 cm and 62 kg. Those figures are not restated on the English pressroom page, so they stay marked unconfirmed on the catalog table. He Xiaopeng told TechNode the robot would cost over RMB 300,000 (about $45,000), comparable to XPENG's high-end GX cars. That is a floor from an interview, not a store sticker.\n\nThere is no consumer cart. Ignore aggregator prices. Compare XPENG IRON with Optimus Gen 2 if you are stacking unbuyable humanoids, Unitree G1 if you want a biped you can order, or NEO Gamma for a home pre-order with a published Early Access price.",
+      "You cannot buy XPENG IRON today. At AI Day 2026 on November 25, XPENG said hardware mass production is scheduled to begin in January 2027. Store-assistant training in XPENG retail shops starts in Q1 2027, with a public commercial push aimed at Q2 2027. Earlier in September, XPENG had commissioned a Guangzhou line and shown a unit walking off it without a remote operator. Homes still come after retail and service work, not before.\n\nIt is a person-shaped robot with two legs, two arms, and a fully enclosed flexible lattice XPENG treats as both look and padding. The November English pressroom note keeps 76 degrees of freedom across the body and 21 in each hand, more than 1,500 tactile sensing points, 3D vision with 360-degree perception, and three in-house Turing AI chips rated up to 2,250 TOPS so onboard models can run on the robot.\n\nAI Day coverage from CN EV Post and Gasgoo puts IRON at about 170 cm and 62 kg. Those figures are not restated on the English pressroom page, so they stay marked unconfirmed on the catalog table. He Xiaopeng told TechNode the robot would cost over RMB 300,000 (about $45,000), comparable to XPENG's high-end GX cars. That is a floor from an interview, not a store sticker.\n\nThere is no consumer cart. Ignore aggregator prices. Compare XPENG IRON with Optimus if you are stacking unbuyable humanoids, Unitree G1 if you want a biped you can order, or NEO Gamma for a home pre-order with a published Early Access price.",
     price: "$45,000+",
     priceStatus: "estimate",
     batteryLife: "Unknown",
@@ -5660,7 +5710,7 @@ export const robots: Robot[] = [
       "South Korea",
     ],
     firstAnnounced: "2026",
-    lastUpdated: "2026-09-18",
+    lastUpdated: "2026-12-11",
     imageUrl: "/images/microduck/microduck-front.png",
     imageUrls: [
       "/images/microduck/microduck-front.png",
@@ -5717,8 +5767,8 @@ export const robots: Robot[] = [
       }),
       price: {
         status: "confirmed",
-        updatedAt: "2026-09-18",
-        note: "$399 introductory pre-order before tax and shipping on store.pollen-robotics.com",
+        updatedAt: "2026-12-11",
+        note: "$399 pre-order before tax and shipping on store.pollen-robotics.com (rechecked Dec 11, 2026)",
       },
       batteryLife: {
         status: "confirmed",
@@ -5752,8 +5802,8 @@ export const robots: Robot[] = [
       },
       commercialStatus: {
         status: "confirmed",
-        updatedAt: "2026-09-18",
-        note: "Paid pre-order. First deliveries targeted before Christmas 2026. Launch countries listed on the store",
+        updatedAt: "2026-12-11",
+        note: "Paid pre-order. Store now says pre-orders ship after April 2027, first ordered first shipped (was before Christmas 2026). Launch countries unchanged",
       },
       readinessScore: {
         status: "confirmed",

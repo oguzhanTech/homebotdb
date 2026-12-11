@@ -1,11 +1,10 @@
-import { siteConfig } from "@/config/site";
 import { uiCopy } from "@/config/ui-copy";
 import { buildPageMetadata } from "@/lib/seo";
 import { TopBar } from "@/components/layout/TopBar";
 import { TrackedLandingView } from "@/components/tracked/TrackedLandingView";
 
 export const metadata = buildPageMetadata({
-  title: `${uiCopy.tracked.pageTitle} — ${siteConfig.name}`,
+  title: uiCopy.tracked.pageTitle,
   description: uiCopy.tracked.pageLead,
   path: "/tracked",
 });

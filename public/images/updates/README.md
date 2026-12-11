@@ -8,6 +8,9 @@ coverImage: "/images/updates/{slug}.jpg",
 
 Path `{slug}` must match the update `slug`. Save a real photo of that robot here: official product image, company press photo, or the photo on the source article. About 1200×630 px or 16:9. If no honest photo exists, leave the path declared and pass on the binary.
 
+- `kamomo-now-ships-beyond-the-us.jpg` — Ropet KAMOMO product photo on a light field. Photo: Ropet AI, from the catalog set.
+- `misa-sold-out-in-both-colors.jpg` — Misa product photo (pink) on a light field. Photo: Misa Robotics, from the catalog set.
+- `microduck-ships-after-april-2027.jpg` — Microduck product photo on a light field. Photo: Pollen Robotics, from the catalog set.
 - `moflin-added-to-catalog.jpg` — Casio America Pink Moflin press photo (PE-M11PK). Source: Casio America via PR Newswire, Oct 14, 2026.
 - `moxie-sunlight-ended-june-30.jpg` — Moxie product photo on a light field. Photo: Embodied / catalog set.
 - `buddy-pro-europe-quote-is-2500.jpg` — Buddy product photo on a light field. Photo: Blue Frog Robotics / catalog set.

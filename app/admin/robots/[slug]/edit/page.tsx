@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { getAllRobotSlugs, getRobotBySlug } from "@/lib/data/repository";
 import { RobotForm } from "@/components/admin/RobotForm";
@@ -18,7 +17,7 @@ export async function generateMetadata({ params }: PageProps) {
   const robot = getRobotBySlug(slug);
   if (!robot) return {};
   return buildPageMetadata({
-    title: `Edit ${robot.name} — Admin — ${siteConfig.name}`,
+    title: `Edit ${robot.name} — Admin`,
     description: `Edit robot data for ${robot.name}.`,
     path: `/admin/robots/${slug}/edit`,
   });

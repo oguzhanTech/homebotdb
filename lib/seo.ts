@@ -13,6 +13,8 @@ import { groupCommentsByThread } from "@/lib/data/comments";
 import {
   buildRobotSeoDescription,
   buildRobotSeoTitle,
+  currentYear,
+  getRobotSearchName,
 } from "@/lib/robot-seo";
 import {
   absoluteAssetUrl,
@@ -42,24 +44,35 @@ function canonicalPath(path: string = ""): string {
   return path.startsWith("/") ? path : `/${path}`;
 }
 
+const MAX_TITLE_LENGTH = 60;
+
+/** Appends " | HomeBotRadar" only when the result still fits Google's ~60-char title. */
+export function withBrand(title: string): string {
+  const branded = `${title} | ${siteConfig.name}`;
+  return branded.length <= MAX_TITLE_LENGTH ? branded : title;
+}
+
 export function buildPageMetadata({
   title,
   description,
   path = "",
   image,
   authors,
+  brand = true,
 }: {
   title: string;
   description: string;
   path?: string;
   image?: string;
   authors?: { name: string }[];
+  /** Homepage passes false: its title already leads with the site name. */
+  brand?: boolean;
 }): Metadata {
   const pagePath = canonicalPath(path);
   const ogImage = image ?? siteConfig.defaultOgImage;
 
   return {
-    title,
+    title: brand ? withBrand(title) : title,
     description,
     ...(authors ? { authors } : {}),
     alternates: { canonical: pagePath },
@@ -90,18 +103,20 @@ export function buildRobotMetadata(robot: Robot): Metadata {
   });
 }
 
+function buildCompareTitle(names: string): string {
+  const year = currentYear();
+  const full = `${names}: Which Should You Buy? (${year})`;
+  return full.length <= MAX_TITLE_LENGTH ? full : `${names} (${year})`;
+}
+
 export function buildCompareMetadata(
   robots: Robot[],
-  descriptionOverride?: string,
   options?: { indexable?: boolean },
 ): Metadata {
-  const names = robots.map((robot) => robot.name).join(" vs ");
-  const description =
-    descriptionOverride ??
-    `Compare ${names} side by side. Specs, scores, availability, and home capabilities on ${siteConfig.name}.`;
+  const names = robots.map(getRobotSearchName).join(" vs ");
   const metadata = buildPageMetadata({
-    title: `${names} — Home Robot Comparison`,
-    description,
+    title: buildCompareTitle(names),
+    description: `${names} side by side: price, availability, specs and scores. See which one fits your home.`,
     path: `/compare/${robots.map((r) => r.slug).sort().join("-vs-")}`,
   });
 

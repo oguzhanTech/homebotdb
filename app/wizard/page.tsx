@@ -1,11 +1,10 @@
-import { siteConfig } from "@/config/site";
 import { uiCopy } from "@/config/ui-copy";
 import { buildPageMetadata } from "@/lib/seo";
 import { TopBar } from "@/components/layout/TopBar";
 import { Button } from "@/components/ui/Button";
 
 export const metadata = buildPageMetadata({
-  title: `Which robot fits your home? — ${siteConfig.name}`,
+  title: "Which robot fits your home?",
   description:
     "Coming soon: personalized home robot recommendations based on budget, space, and needs.",
   path: "/wizard",

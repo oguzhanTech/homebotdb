@@ -1,5 +1,5 @@
 ---
-title: "Best home robots for an apartment in 2026"
+title: "Best home robots for an apartment in {year}"
 slug: best-apartment-home-robots
 description: "Buy Now and Pre-order robots that are not humanoids, Stretch 4, or Isaac 1. LOVOT leads. The order is readiness plus reality."
 summary: "Robots you can order for a flat. Humanoids, Stretch 4, and Isaac 1 are off. LOVOT leads. Reachy Mini is the desk kit at $399+."

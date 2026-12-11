@@ -23,4 +23,4 @@ The same account says Meta wants a humanoid as a body for Muse, its AI assistant
 
 Pictures traveling with the story are easy to misread. The Next Web's photo is Fourier's GR-3, a 165 cm companion the company showed in August 2025. It is not Max. Other write-ups have used a factory line of white humanoids on wheeled stands, or a living-room render with a Muse logo on the back. None of those is a published photo of this prototype. Until Meta or Fourier releases one, treat the pictures as stand-ins.
 
-Max is not going into the HomeBotRadar catalog. There is no price and no cart, and Meta's line is that these units are not for sale. If you want a home humanoid with a public order page, NEO Gamma is still $20,000 to own or $499 a month. Unitree G1 lists from $13,500 and is often backordered. Optimus Gen 2 still has no checkout.
+Max is not going into the HomeBotRadar catalog. There is no price and no cart, and Meta's line is that these units are not for sale. If you want a home humanoid with a public order page, NEO Gamma is still $20,000 to own or $499 a month. Unitree G1 lists from $13,500 and is often backordered. Optimus still has no checkout.

@@ -13,12 +13,15 @@ import { HomeDashboard } from "@/components/home/HomeDashboard";
 import { SocialSignalSection } from "@/components/home/SocialSignalSection";
 import { UpdatesSection, NewsSection } from "@/components/robot/UpdatesSection";
 import { RankingsHome } from "@/components/rankings/RankingsHome";
+import { ListsHome } from "@/components/lists/ListsHome";
+import { getPublishedLists } from "@/lib/lists";
 import { EmailAlertPlaceholder } from "@/components/marketing/EmailAlertPlaceholder";
 
 export const metadata = buildPageMetadata({
   title: `${siteConfig.name} — ${siteConfig.tagline}`,
   description: siteConfig.description,
   path: "/",
+  brand: false,
 });
 
 export default async function HomePage() {
@@ -43,6 +46,8 @@ export default async function HomePage() {
       <HomeDashboard robots={robots} />
 
       <RankingsHome articles={rankings} />
+
+      <ListsHome lists={getPublishedLists()} />
 
       <NewsSection updates={newsUpdates} />
 

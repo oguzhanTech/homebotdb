@@ -26,4 +26,4 @@ Analysts still circle a $20,000 to $30,000 unit-cost band if Tesla hits serious 
 
 ## Still not a home checkout
 
-The home signal is a factory ramp, not a preorder. HomeBotRadar still tracks this program as Optimus Gen 2, because that is the public row we can score. This note does not change that listing. Availability for a home buyer is still Coming Soon.
+The home signal is a factory ramp, not a preorder. HomeBotRadar tracks this program as one Optimus row, because Tesla has not confirmed which generation is on the line. This note does not change that listing. Availability for a home buyer is still Coming Soon.

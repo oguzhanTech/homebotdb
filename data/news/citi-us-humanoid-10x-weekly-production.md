@@ -31,6 +31,6 @@ The stock hook is upstream, not the robot on the box. Citi flags three Chinese s
 
 Citi left the US plant unnamed. Separate China reporting the same week did not. [TrendForce](https://www.trendforce.com/news/2026/09/21/news-tesla-reportedly-audits-china-suppliers-for-optimus-gen-3-ramp-eyes-20000-price-target/), citing *21st Century Business Herald* and Bloomberg, said a Tesla team reached **Ningbo** on **September 16** and started supplier audits the next day for an **Optimus** ramp. Those names (Tuopu, Joyson, Sanhua) are Tesla car-parts houses, not the three Citi stocks. The Herald also repeated a **~50,000** Optimus build target for 2026 and a **$20,000** unit-cost goal. That is still a target, not a shop price.
 
-**Optimus Gen 2** stays Coming Soon on HomeBotRadar. There is no consumer checkout. Musk has talked about selling robots to people as early as late 2027. Factory work comes first.
+**Optimus** stays Coming Soon on HomeBotRadar. There is no consumer checkout. Musk has talked about selling robots to people as early as late 2027. Factory work comes first.
 
 We are not moving Optimus or Figure 02 scores on a bank note plus a supplier-audit recap. **Unitree G1** is still the two-legged kit you can actually order. If the 1,500-a-week figure shows up on an official Tesla or Figure production page, that is when the catalog row changes.

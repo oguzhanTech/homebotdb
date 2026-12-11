@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { legalConfig, legalLinks } from "@/config/legal";
-import { siteConfig } from "@/config/site";
 import type { LegalSection } from "@/config/legal";
 import { cn } from "@/lib/utils";
 
@@ -79,5 +78,5 @@ export function LegalPageShell({
 }
 
 export function legalPageTitle(page: string) {
-  return `${page} — ${siteConfig.name}`;
+  return page;
 }

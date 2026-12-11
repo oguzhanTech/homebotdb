@@ -1,5 +1,5 @@
 ---
-title: "Best home assistant robots in 2026"
+title: "Best home assistant robots in {year}"
 slug: best-home-assistant-robots
 description: "Home-assistant robots ordered by readiness plus reality. Unitree G1 leads. EBO X is the first row that is not a humanoid."
 summary: "Unitree G1 leads and is Buy Now at $13,500. EBO X is next at $789. NEO Gamma is the home pre-order at $20,000."
@@ -33,4 +33,4 @@ NEO Gamma early access is $20,000 to own, or $499 a month, with a $200 refundabl
 
 ## Stretch 4 and the rows without a cart
 
-Stretch 4 is Buy Now at $29,950 and is aimed at labs. XPENG IRON and Optimus Gen 2 are Coming Soon and have no public checkout. Humanoids of every task are on /rankings/best-humanoid-robots. The home-assistant shelf is /robots/home-assistant, and the Robot Matchmaker is at /wizard.
+Stretch 4 is Buy Now at $29,950 and is aimed at labs. XPENG IRON and Optimus are Coming Soon and have no public checkout. Humanoids of every task are on /rankings/best-humanoid-robots. The home-assistant shelf is /robots/home-assistant, and the Robot Matchmaker is at /wizard.

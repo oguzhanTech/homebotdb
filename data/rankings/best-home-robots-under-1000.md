@@ -1,5 +1,5 @@
 ---
-title: "Best home robots under $1000 in 2026"
+title: "Best home robots under $1000 in {year}"
 slug: best-home-robots-under-1000
 description: "Buy Now and Pre-order robots with a confirmed price under $1,000, ordered by readiness plus reality. Reachy Mini leads."
 summary: "Reachy Mini leads at $399+. EMO is next at $279. mirumi is the lowest hardware price on the page, at $149.99."
@@ -33,4 +33,4 @@ mirumi is Buy Now in the catalog at $149.99. The US store page for that color no
 
 ## ElliQ and the price cap
 
-ElliQ is on this list at $250. The membership page bills $249 to start, then a monthly plan. Microduck is a $399 pre-order, so it clears the cap. Robots above $1,000, including LOVOT, are on /rankings/best-home-robots. The price sort with no cap is /rankings/cheapest-home-robots. Browse /robots, or start at /wizard.
+ElliQ is on this list at $250. The membership page bills $249 to start, then a monthly plan. Microduck is a $399 pre-order, so it clears the cap. Robots above $1,000, including LOVOT, are on /rankings/best-home-robots. The price sort with no cap is /lists/cheapest-home-robots. Browse /robots, or start at /wizard.

@@ -1,4 +1,3 @@
-import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRobots } from "@/lib/data/repository";
 import { getFeaturedComparisonsToday } from "@/lib/featured-comparisons";
@@ -6,7 +5,7 @@ import { CompareLandingView } from "@/components/compare/CompareLandingView";
 import { TopBar } from "@/components/layout/TopBar";
 
 export const metadata = buildPageMetadata({
-  title: `Compare Robots — ${siteConfig.name}`,
+  title: "Compare Robots",
   description:
     "Pick up to 3 home robots and compare specs, scores, and availability side by side.",
   path: "/compare",

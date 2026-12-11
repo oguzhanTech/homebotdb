@@ -5,6 +5,10 @@ import { filterRobots } from "@/lib/data/repository";
 export interface RobotCategoryHub {
   slug: string;
   title: string;
+  /** Search-facing `<title>`; the on-page heading keeps `title`. */
+  seoTitle?: string;
+  /** List pages linked above the category table. */
+  listSlugs?: string[];
   description: string;
   icon: string;
   filterType: "type" | "task";
@@ -15,6 +19,8 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   {
     slug: "humanoid",
     title: "Humanoid Robots",
+    seoTitle: "Humanoid Robots for the Home: All Models & Prices",
+    listSlugs: ["humanoid-robot-prices"],
     description: "Bipedal home and companion robots with arms and mobility.",
     icon: uiCopy.categoryMissionIcons.humanoid,
     filterType: "type",
@@ -23,6 +29,7 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   {
     slug: "home-assistant",
     title: "Home Assistant Robots",
+    seoTitle: "Home Assistant Robots: Prices & Availability",
     description: "Robots built for daily help, presence, and household tasks.",
     icon: uiCopy.categoryMissionIcons.homeAssistant,
     filterType: "task",
@@ -31,6 +38,7 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   {
     slug: "elder-care",
     title: "Elder Care Robots",
+    seoTitle: "Elder Care Robots: Companions for Seniors Compared",
     description: "Companions and assistants focused on aging in place.",
     icon: uiCopy.categoryMissionIcons.elderCare,
     filterType: "task",
@@ -39,6 +47,7 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   {
     slug: "conversation",
     title: "Conversation Robots",
+    seoTitle: "AI Companion Robots That Talk: All Models Compared",
     description: "Social bots tuned for chat, memory, and emotional presence.",
     icon: uiCopy.categoryMissionIcons.conversation,
     filterType: "task",
@@ -47,6 +56,7 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   {
     slug: "zoomorphic",
     title: "Robot Pets & Animal-like Companions",
+    seoTitle: "Robot Pets: Every AI Robot Dog, Cat & Companion",
     description:
       "Robot pets and animal-like companions you can compare by price, readiness, and availability.",
     icon: uiCopy.categoryMissionIcons.zoomorphic,
@@ -56,6 +66,7 @@ export const ROBOT_CATEGORY_HUBS: RobotCategoryHub[] = [
   {
     slug: "desktop",
     title: "Desktop Robots",
+    seoTitle: "AI Desk Robots: Every Desktop Companion Compared",
     description: "Tabletop assistants, kits, and compact desk companions.",
     icon: uiCopy.categoryMissionIcons.desktop,
     filterType: "type",

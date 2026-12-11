@@ -1,5 +1,6 @@
-import { siteConfig } from "@/config/site";
+import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
+import { getListBySlug, listPath } from "@/lib/lists";
 import {
   getCategoryLockedFilters,
   getCategoryRobotCount,
@@ -21,7 +22,7 @@ export function buildCategoryPageMetadata(
   const count = getCategoryRobotCount(category);
 
   return buildPageMetadata({
-    title: `${category.title} | ${siteConfig.name}`,
+    title: category.seoTitle ?? category.title,
     description: `${category.description} Browse ${count} tracked robots with specs, readiness scores, and availability.`,
     path: `/robots/${category.slug}`,
   });
@@ -34,6 +35,9 @@ export async function RobotCategoryLanding({
   const count = getCategoryRobotCount(category);
   const lockedFilters = getCategoryLockedFilters(category);
   const defaultParams = getCategorySearchParams(category);
+  const lists = (category.listSlugs ?? [])
+    .map(getListBySlug)
+    .filter((list) => list !== undefined);
 
   const breadcrumbLd = buildBreadcrumbJsonLd([
     { name: "Home", path: "/" },
@@ -61,6 +65,19 @@ export async function RobotCategoryLanding({
             {category.description} Compare specs, readiness scores, and
             availability across {count} tracked units in this segment.
           </p>
+          {lists.length > 0 ? (
+            <div className="mt-4 flex flex-wrap gap-2">
+              {lists.map((list) => (
+                <Link
+                  key={list.slug}
+                  href={listPath(list.slug)}
+                  className="inline-flex cursor-pointer items-center rounded-full border border-line bg-white px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#4d5662] transition-colors hover:border-blue/30 hover:text-blue"
+                >
+                  {list.h1} →
+                </Link>
+              ))}
+            </div>
+          ) : null}
         </section>
 
         <RobotMatrixSection

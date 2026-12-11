@@ -9,10 +9,8 @@ export type RankingListKey =
   | "buyable"
   | "humanoid"
   | "pets"
-  | "cheapest"
   | "elder"
   | "desktop500"
-  | "coming"
   | "apartment"
   | "companion"
   | "assistant"
@@ -26,6 +24,8 @@ export interface RankingFaq {
 
 export interface RankingArticle {
   title: string;
+  /** On-page heading when it should differ from the SEO `title`. */
+  h1?: string;
   slug: string;
   description: string;
   summary: string;
@@ -38,14 +38,93 @@ export interface RankingArticle {
   content: string;
 }
 
-const articles = rankingArticles as RankingArticle[];
+interface RankingSource extends RankingArticle {
+  /** Replaces `title` in November and December. */
+  holidayTitle?: string;
+  /** Appended to the first paragraph in November and December. */
+  holidayIntro?: string;
+}
+
+/** Pages are static, so year and season only move on a new build (see README). */
+const buildDate = new Date();
+const isHolidaySeason = buildDate.getMonth() >= 10;
+
+function formatNameList(names: string[]): string {
+  if (names.length <= 1) return names[0] ?? "none";
+  if (names.length === 2) return `${names[0]} and ${names[1]}`;
+  return `${names.slice(0, -1).join(", ")}, and ${names[names.length - 1]}`;
+}
+
+/**
+ * Catalog-driven tokens for ranking copy, so intros stay true when prices move.
+ * "Buyable" means Buy Now or Pre-order with a confirmed price.
+ */
+function rankingTokens(list: RankingListKey): Record<string, string> {
+  const robots = robotsForRanking(list);
+  const buyable = robots
+    .filter(
+      (robot) =>
+        isBuyable(robot) &&
+        robot.priceStatus === "confirmed" &&
+        parseUsdPrice(robot.price) !== null,
+    )
+    .sort(byPrice);
+  const cheapest = buyable[0];
+  const priciest = buyable[buyable.length - 1];
+
+  return {
+    year: String(buildDate.getFullYear()),
+    count: String(robots.length),
+    cheapestBuyable: cheapest ? `${cheapest.name} at ${cheapest.price}` : "none",
+    priciestBuyable: priciest ? `${priciest.name} at ${priciest.price}` : "none",
+    unpricedNames: formatNameList(
+      robots.filter((robot) => !hasAnnouncedPrice(robot)).map((robot) => robot.name),
+    ),
+  };
+}
+
+function fillTokens(text: string, tokens: Record<string, string>): string {
+  return text.replace(/\{(\w+)\}/g, (token, key: string) => tokens[key] ?? token);
+}
+
+function resolveRanking({
+  holidayTitle,
+  holidayIntro,
+  ...article
+}: RankingSource): RankingArticle {
+  const tokens = rankingTokens(article.list);
+  const fill = (text: string) => fillTokens(text, tokens);
+  const title = isHolidaySeason && holidayTitle ? holidayTitle : article.title;
+  const content =
+    isHolidaySeason && holidayIntro
+      ? article.content.replace(/\n\n|$/, (breakAfterIntro) => ` ${holidayIntro}${breakAfterIntro}`)
+      : article.content;
+
+  return {
+    ...article,
+    title: fill(title),
+    ...(article.h1 ? { h1: fill(article.h1) } : {}),
+    description: fill(article.description),
+    summary: fill(article.summary),
+    faqs: article.faqs.map((faq) => ({ q: fill(faq.q), a: fill(faq.a) })),
+    content: fill(content),
+  };
+}
+
+let resolvedArticles: RankingArticle[] | null = null;
+
+/** Resolved on first use: tokens read the catalog through `robotsForRanking`. */
+function getArticles(): RankingArticle[] {
+  resolvedArticles ??= (rankingArticles as RankingSource[]).map(resolveRanking);
+  return resolvedArticles;
+}
 
 export function getRankings(): RankingArticle[] {
-  return [...articles].sort((a, b) => a.order - b.order);
+  return [...getArticles()].sort((a, b) => a.order - b.order);
 }
 
 export function getRankingBySlug(slug: string): RankingArticle | undefined {
-  return articles.find((article) => article.slug === slug);
+  return getArticles().find((article) => article.slug === slug);
 }
 
 export function parseUsdPrice(price: string): number | null {
@@ -64,7 +143,19 @@ function byScore(a: Robot, b: Robot): number {
   );
 }
 
-function isBuyable(robot: Robot): boolean {
+/** False for "TBA", "Unknown", and other prices with no figure. */
+export function hasAnnouncedPrice(robot: Robot): boolean {
+  return parseUsdPrice(robot.price) !== null;
+}
+
+/** Lowest figure first; a range sorts by its starting number. Unpriced rows go last. */
+function byPrice(a: Robot, b: Robot): number {
+  const priceA = parseUsdPrice(a.price) ?? Number.POSITIVE_INFINITY;
+  const priceB = parseUsdPrice(b.price) ?? Number.POSITIVE_INFINITY;
+  return priceA - priceB || a.name.localeCompare(b.name);
+}
+
+export function isBuyable(robot: Robot): boolean {
   return (
     robot.commercialStatus === "buy_now" ||
     robot.commercialStatus === "pre_order"
@@ -80,10 +171,6 @@ function isDesktopUnder500(robot: Robot): boolean {
   return price !== null && price < 500;
 }
 
-export function rankingUsesScore(list: RankingListKey): boolean {
-  return list !== "cheapest";
-}
-
 export function robotsForRanking(list: RankingListKey): Robot[] {
   const robots = getRobots();
 
@@ -97,21 +184,6 @@ export function robotsForRanking(list: RankingListKey): Robot[] {
       .sort(byScore);
   }
 
-  if (list === "cheapest") {
-    return robots
-      .filter(
-        (robot) =>
-          isBuyable(robot) &&
-          robot.priceStatus === "confirmed" &&
-          parseUsdPrice(robot.price) !== null,
-      )
-      .sort((a, b) => {
-        const priceDelta =
-          (parseUsdPrice(a.price) ?? 0) - (parseUsdPrice(b.price) ?? 0);
-        return priceDelta || a.name.localeCompare(b.name);
-      });
-  }
-
   if (list === "elder") {
     return robots
       .filter((robot) => robot.primaryTask === "elder_care")
@@ -120,12 +192,6 @@ export function robotsForRanking(list: RankingListKey): Robot[] {
 
   if (list === "desktop500") {
     return robots.filter(isDesktopUnder500).sort(byScore);
-  }
-
-  if (list === "coming") {
-    return robots
-      .filter((robot) => robot.commercialStatus === "coming_soon")
-      .sort(byScore);
   }
 
   if (list === "apartment") {
@@ -179,6 +245,6 @@ export function rankingCategoryPath(list: RankingListKey): string | null {
   if (list === "desktop500") return "/robots/desktop";
   if (list === "companion") return "/robots/conversation";
   if (list === "assistant") return "/robots/home-assistant";
-  if (list === "coming" || list === "under1000") return null;
+  if (list === "under1000") return null;
   return "/robots";
 }

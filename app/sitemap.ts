@@ -16,6 +16,7 @@ import {
 } from "@/lib/data/repository";
 import { isNewsSlugIndexable } from "@/data/news-index";
 import { getRankings } from "@/lib/rankings";
+import { getPublishedLists, listPath } from "@/lib/lists";
 import {
   getKnowledgeAnswers,
   getKnowledgeCategoriesWithAnswers,
@@ -74,6 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const robots = getRobots();
   const robotsBySlug = new Map(robots.map((robot) => [robot.slug, robot]));
   const rankings = getRankings();
+  const lists = getPublishedLists();
   const knowledgeAnswers = getKnowledgeAnswers();
   const newsUpdates = getNewsUpdates();
   const dataUpdates = getDataUpdates();
@@ -81,6 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const robotsModified = latestRobotDay(robots.map((robot) => robot.lastUpdated));
   const rankingsModified = latestFromIso(rankings.map((article) => article.updatedAt));
+  const listsModified = latestRobotDay(lists.map((list) => list.lastModified));
   const knowledgeModified = latestFromIso(
     knowledgeAnswers.map((answer) => answer.updatedAt),
   );
@@ -110,6 +113,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/", homeModified, "daily", 1),
     entry("/robots", robotsModified, "daily", 0.95),
     entry("/rankings", rankingsModified, "weekly", 0.9),
+    ...(lists.length > 0 ? [entry("/lists", listsModified, "weekly", 0.9)] : []),
     entry("/knowledge", knowledgeModified, "weekly", 0.85),
     entry("/compare", compareModified, "weekly", 0.8),
     entry("/updates", updatesModified, "daily", 0.9),
@@ -164,6 +168,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry(`/rankings/${article.slug}`, isoStamp(article.updatedAt), "weekly", 0.85),
   );
 
+  const listRoutes = lists.map((list) =>
+    entry(listPath(list.slug), dayStamp(list.lastModified), "weekly", 0.85),
+  );
+
   const knowledgeCategoryRoutes = getKnowledgeCategoriesWithAnswers().map(
     (category) => {
       const stamps = knowledgeAnswers
@@ -192,6 +200,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...robotRoutes,
     ...categoryRoutes,
     ...rankingRoutes,
+    ...listRoutes,
     ...knowledgeCategoryRoutes,
     ...knowledgeRoutes,
     ...newsRoutes,

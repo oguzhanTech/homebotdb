@@ -54,7 +54,6 @@ export interface CompareVerdict {
   winsByRobot: CompareRobotWins[];
   headline: string;
   detail: string;
-  summaryForMeta: string;
 }
 
 export interface CompareChooseEntry {
@@ -231,25 +230,11 @@ export function buildCompareVerdict(
 
   const detail = detailParts.join(" ");
 
-  const summaryParts = sorted
-    .filter((entry) => entry.winCount > 0)
-    .map((entry) => {
-      const top = entry.categories.slice(0, 3);
-      return `${entry.robotName} leads on ${formatCategoryList(top)}`;
-    });
-
-  const names = robots.map((r) => r.name).join(" vs ");
-  const summaryForMeta =
-    summaryParts.length > 0
-      ? `${summaryParts.join(". ")}. Compare ${names} specs and scores on HomeBotRadar.`
-      : `Compare ${names} side by side. Specs, scores, availability, and home capabilities on HomeBotRadar.`;
-
   return {
     comparableRowCount,
     winsByRobot,
     headline,
     detail,
-    summaryForMeta,
   };
 }
 

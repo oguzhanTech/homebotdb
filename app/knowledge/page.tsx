@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { siteConfig } from "@/config/site";
 import { uiCopy } from "@/config/ui-copy";
 import { buildPageMetadata } from "@/lib/seo";
 import {
@@ -11,7 +10,7 @@ import { TopBar } from "@/components/layout/TopBar";
 import { KnowledgeCard } from "@/components/knowledge/KnowledgeCard";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: `${uiCopy.nav.answers} | ${siteConfig.name}`,
+  title: uiCopy.nav.answers,
   description:
     "Short answers on buying and pricing home robots, each tied to a catalog robot and one compare.",
   path: "/knowledge",

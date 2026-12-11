@@ -1,11 +1,10 @@
 import Link from "next/link";
-import { siteConfig } from "@/config/site";
 import { buildPageMetadata } from "@/lib/seo";
 import { getRobots } from "@/lib/data/repository";
 import { COMMERCIAL_STATUS_LABELS } from "@/types/robot";
 
 export const metadata = buildPageMetadata({
-  title: `Admin Robots — ${siteConfig.name}`,
+  title: "Admin Robots",
   description: "Manage robot listings.",
   path: "/admin/robots",
 });
